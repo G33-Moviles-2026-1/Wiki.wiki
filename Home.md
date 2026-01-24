@@ -7,7 +7,7 @@
 | Juan Esteban Álvarez |  | Flutter |
 | Juan David Roa |  | Kotlin |
 | Mateo |  | Kotlin |
-| Gabriel Aritizabal |  | Kotlin |
+| Gabriel Aritizabal | g.aristizabal@uniandes.edu.co | Kotlin |
 
 ## Quick links:
 - Documentation and deliverables can be found on the Wiki: https://github.com/G33-Moviles-2026-1/Wiki
