@@ -1,0 +1,27 @@
+# Team 33
+
+| Nombre| Correo | Tecnología |
+|---|---|---|
+| Daniel Felipe Ortiz | df.ortizv1@uniandes.edu.co | Flutter |
+| Cesar Avellaneda | c.avellanedac@uniandes.edu.co | Flutter |
+| Juan Esteban Álvarez |  | Flutter |
+| Juan David Roa |  | Kotlin |
+| Mateo |  | Kotlin |
+| Gabriel Aritizabal |  | Kotlin |
+
+## Quick links:
+- Documentation and deliverables can be found on the Wiki: https://github.com/G33-Moviles-2026-1/Wiki
+- The product backlog can be found in the Kanban board, which applies for all repos: https://github.com/orgs/G33-Moviles-2026-1/projects/1
+- Repo for Flutter development: 
+- Repo for Kotlin development: 
+
+# [Sprint 1]()
+
+* [MS1]()
+* [MS2]()
+
+# [Sprint 2]()
+
+# [Sprint 3]()
+
+# [Sprint 4]()
