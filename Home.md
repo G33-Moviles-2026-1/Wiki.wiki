@@ -1,6 +1,6 @@
 # Team 33
 
-| Nombre| Correo | Tecnología |
+| Name | Mail | Technology |
 |---|---|---|
 | Daniel Felipe Ortiz | df.ortizv1@uniandes.edu.co | Flutter |
 | Cesar Avellaneda | c.avellanedac@uniandes.edu.co | Flutter |
