@@ -4,4 +4,4 @@
 3. University Marketplace/bartering app
 4. Andespace
 
-All the problems are explained in the next [padlet](https://padlet.com/uniandes/problems-202610-wq8afakyavg40457)
+All the problems are explained in the [padlet](https://padlet.com/uniandes/problems-202610-wq8afakyavg40457)
