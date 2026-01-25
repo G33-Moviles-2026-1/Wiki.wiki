@@ -6,7 +6,7 @@
 | Cesar Avellaneda | c.avellanedac@uniandes.edu.co | Flutter |
 | Juan Esteban Álvarez |  | Flutter |
 | Juan David Roa |  | Kotlin |
-| Mateo | m.rubioh@uniandes.edu.co | Kotlin |
+| Mateo Rubio | m.rubioh@uniandes.edu.co | Kotlin |
 | Gabriel Aritizabal | g.aristizabal@uniandes.edu.co | Kotlin |
 
 ## Quick links:
