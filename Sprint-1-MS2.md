@@ -5,3 +5,31 @@
 4. Andespace
 
 All the problems are explained in the [padlet](https://padlet.com/uniandes/problems-202610-wq8afakyavg40457)
+
+## Interview Structure:
+
+* [Interview 1-2 Gastronomic Offer] ()
+* [Interview 3 Clothes in Bogotá] ()
+* [Interview 4-5 Andespace] ()
+* [Interview 6 Marketplace] ()
+
+## Interview Deliverables:
+
+* [Interview 1: Cesar Avellaneda] ()
+* [Interview 2: Juan David Roa] ()
+* [Interview 3: Mateo Rubio] ()
+* [Interview 4: Daniel Ortiz] ()
+* [Interview 5: Juan Esteban Álvarez] ()
+* [Interview 6: Gabriel Aritizabal] ()
+
+## Journey Maps:
+
+* Journey map 1: 
+* Journey map 2:
+
+## BrainStorming:
+* [Transcript and Audio]()
+* [Summary]()
+# Solution prototype
+* [**Presentation**]()
+* [**Video Presentation**]()
