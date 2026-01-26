@@ -8,7 +8,7 @@ All the problems are explained in the [padlet](https://padlet.com/uniandes/probl
 
 ## Interview Structure:
 
-* [Interview 1-2 Gastronomic Offer]()
+* [Interview 1-2 Gastronomic Offer](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Interview-Structure-Gastronomic-Offer)
 * [Interview 3 Clothes in Bogotá]()
 * [Interview 4-5 Andespace]()
 * [Interview 6 Marketplace]()
