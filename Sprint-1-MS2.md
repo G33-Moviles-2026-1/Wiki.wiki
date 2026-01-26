@@ -15,7 +15,7 @@ All the problems are explained in the [padlet](https://padlet.com/uniandes/probl
 
 ## Interview Deliverables:
 
-* [Interview 1: Cesar Avellaneda]()
+* [Interview 1: Cesar Avellaneda](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Interview-Deliverables-Cesar-Avellaneda)
 * [Interview 2: Juan David Roa]()
 * [Interview 3: Mateo Rubio]()
 * [Interview 4: Daniel Ortiz]()
