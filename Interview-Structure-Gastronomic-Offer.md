@@ -13,14 +13,14 @@ Perfecto, comencemos.
 
 | # | Pregunta |
 |-------|-----------|
-|1|Normalmente, cuando quieres comer o tomar algo cerca de la universidad, ¿Cómo decides a dónde ir?, ¿Sueles ir siempre a los mismos sitios o intentas descubrir lugares nuevos?|
-|2| ¿Qué problemas o dificultades sueles tener cuando intentas encontrar un sitio nuevo para comer o tomar algo cerca de la universidad?, ¿Tiene más que ver con la falta de información, los precios, el tiempo, o con otra cosa?|
-|3|¿Crees que es fácil para los estudiantes conocer todas las opciones de comida y café que hay cerca de la universidad?, ¿Por qué sí o por qué no?|
-|4|¿Alguna vez te ha pasado que ibas a tu sitio habitual, o a un tipo de restaurante en concreto, y después descubriste que había una opción mejor o más interesante muy cerca, pero demasiado tarde?, ¿Cómo te hizo sentir esa situación?|
-|5|Muchos estudiantes usan redes sociales como Instagram para descubrir restaurantes, por ejemplo páginas como “Restaurandes”. ¿Qué tan fácil o difícil te resulta usar este tipo de cuentas para encontrar un sitio que realmente te apetezca?, ¿Crees que el hecho de no poder filtrar por precio, tipo de comida o ubicación, y tener que hacer mucho scroll, lo hace más lento o frustrante?|
-|6|¿Qué factores influyen más en tu decisión de probar un sitio nuevo?. Por ejemplo: precio, recomendaciones de amigos, cercanía, redes sociales, promociones o descuentos. ¿Cuál dirías que es el más importante para ti?
-|7| Si existiera una plataforma o app que mostrara todos los bares, cafeterías y restaurantes cercanos pensados para estudiantes, ¿la usarías?, ¿Qué tipo de información o funciones debería tener para que te resultara realmente útil?
-|8|¿Crees que una plataforma así podría ayudar a los estudiantes a ahorrar tiempo o dinero? ¿En qué situaciones crees que sería más útil?
+|1|Normalmente, cuando quieres comer o tomar algo cerca de la universidad, ¿Cómo decides a dónde ir?<br>¿Sueles ir siempre a los mismos sitios o intentas descubrir lugares nuevos?|
+|2| ¿Qué problemas o dificultades sueles tener cuando intentas encontrar un sitio nuevo para comer o tomar algo cerca de la universidad?<br>¿Tiene más que ver con la falta de información, los precios, el tiempo, o con otra cosa?|
+|3|¿Crees que es fácil para los estudiantes conocer todas las opciones de comida y café que hay cerca de la universidad?<br>¿Por qué sí o por qué no?|
+|4|¿Alguna vez te ha pasado que ibas a tu sitio habitual, o a un tipo de restaurante en concreto, y después descubriste que había una opción mejor o más interesante muy cerca, pero demasiado tarde?<br>¿Cómo te hizo sentir esa situación?|
+|5|Muchos estudiantes usan redes sociales como Instagram para descubrir restaurantes, por ejemplo páginas como “Restaurandes”<br>¿Qué tan fácil o difícil te resulta usar este tipo de cuentas para encontrar un sitio que realmente te apetezca?<br>¿Crees que el hecho de no poder filtrar por precio, tipo de comida o ubicación, y tener que hacer mucho scroll, lo hace más lento o frustrante?|
+|6|¿Qué factores influyen más en tu decisión de probar un sitio nuevo?<br>Por ejemplo: precio, recomendaciones de amigos, cercanía, redes sociales, promociones o descuentos<br>¿Cuál dirías que es el más importante para ti?|
+|7| Si existiera una plataforma o app que mostrara todos los bares, cafeterías y restaurantes cercanos pensados para estudiantes, ¿la usarías?<br>¿Qué tipo de información o funciones debería tener para que te resultara realmente útil?|
+|8|¿Crees que una plataforma así podría ayudar a los estudiantes a ahorrar tiempo o dinero?<br>¿En qué situaciones crees que sería más útil?|
 
 Cierre:
 
