@@ -4,19 +4,20 @@
 
 ## Spanish:
 
-|Parte|Contenido|
-
 Introducción:
 
 Gracias por tomarte el tiempo para esta entrevista. Queremos entender mejor cómo los estudiantes eligen dónde comer o tomar algo cerca de la universidad.
 Antes que nada, ¿consientes que se grabe la entrevista que vamos a hacer?
 Perfecto, comencemos.
 
-Pregunta 1:
 
-Normalmente, cuando quieres comer o tomar algo cerca de la universidad, ¿Cómo decides a dónde ir?
+| # | Pregunta |
+|-------|-----------|
+|1|Normalmente, cuando quieres comer o tomar algo cerca de la universidad, ¿Cómo decides a dónde ir?
 
-¿Sueles ir siempre a los mismos sitios o intentas descubrir lugares nuevos?
+¿Sueles ir siempre a los mismos sitios o intentas descubrir lugares nuevos?|
+
+
 
 Pregunta 2:
 
