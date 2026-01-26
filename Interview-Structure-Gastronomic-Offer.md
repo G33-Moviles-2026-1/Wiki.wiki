@@ -5,6 +5,7 @@
 ## Spanish:
 
 |Parte|Contenido|
+
 Introducción:
 
 Gracias por tomarte el tiempo para esta entrevista. Queremos entender mejor cómo los estudiantes eligen dónde comer o tomar algo cerca de la universidad.
