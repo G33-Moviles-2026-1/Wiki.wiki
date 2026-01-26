@@ -33,7 +33,9 @@ Muchas gracias por tu tiempo, ha sido de mucha ayuda.
 Introduction:
 
 Thank you for taking the time to participate in this interview. We want to better understand how students choose where to eat or grab a drink around the university.
+
 First of all, do you consent to this interview being recorded?
+
 Perfect, let’s get started.
 
 | # | Question | Purpose / Justification |
