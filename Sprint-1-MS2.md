@@ -2,7 +2,7 @@
 1. University Gastronomic Offer
 2. Clothes in Bogota (Reuse)
 3. University Marketplace/bartering app
-4. Andespace
+4. Classroom/study space availability
 
 All the problems are explained in [here](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Problems-Description)
 
