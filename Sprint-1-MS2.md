@@ -4,7 +4,7 @@
 3. University Marketplace/bartering app
 4. Andespace
 
-All the problems are explained in the [padlet](https://padlet.com/uniandes/problems-202610-wq8afakyavg40457)
+All the problems are explained in [here](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Problems-Description)
 
 ## Interview Structure:
 
