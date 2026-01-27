@@ -5,7 +5,7 @@
 | Daniel Felipe Ortiz | df.ortizv1@uniandes.edu.co | Flutter |
 | Cesar Avellaneda | c.avellanedac@uniandes.edu.co | Flutter |
 | Juan Esteban Álvarez |  | Flutter |
-| Juan David Roa |  | Kotlin |
+| Juan David Roa | jd.roa@uniandes.edu.co | Kotlin |
 | Mateo Rubio | m.rubioh@uniandes.edu.co | Kotlin |
 | Gabriel Aritizabal | g.aristizabal@uniandes.edu.co | Kotlin |
 
