@@ -11,6 +11,6 @@ A large amount of clothing in good condition ends up discarded, contributing to 
 
 Within university communities, course-specific materials (books, lab tools, supplies) are often purchased for a single semester and then wasted, stored, or thrown away. Students also face high costs and difficulty finding second-hand items, while current options (social media groups or general marketplaces) are disorganized, unreliable, and not tailored to academic needs.
 
-**Classroom/study space availability (AndeSpace problem)**
+**Classroom/study space availability**
 
 Students frequently waste time and energy trying to find empty classrooms or quiet spaces between classes because there is no reliable, real-time visibility of which rooms are actually free. This creates stress, inefficiency, and overcrowding in common areas, while other spaces may remain underused simply because people can’t easily identify them.
