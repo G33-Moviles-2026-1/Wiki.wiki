@@ -1,5 +1,13 @@
 ## Summary of the interview:
-# [Audio of the summary]()
+
+The interviewee explains that when choosing where to eat or drink near the university, they usually prioritize proximity, price, and habit, often returning to places they already know. The decision also depends on who they are with; when eating in a group, they tend to agree with suggestions made by others.
+
+One of the main problems when trying to discover new places is the lack of clear information, especially regarding location and prices, which creates uncertainty. Distance is another important factor: if a place is too far or inconvenient, the interviewee prefers not to go.
+
+The interviewee believes that it is not easy for students to be aware of all the food and coffee options near the university, as many new places go unnoticed unless they have a large opening event. Although they have used social media platforms such as Instagram to discover restaurants, they find them inefficient due to information overload, poor menu visualization, and lack of trust in reviews.
+
+Regarding a potential app, the interviewee states they would use it if it allowed filtering by type of food, showed simple ratings focused on food quality, highlighted newly opened places, and displayed menus with prices, since price is the most important factor when trying a new place.
+
 ## Transcript of the interview:
 # [Audio of the interview in spanish]()
 
@@ -99,7 +107,41 @@ I feel that the food options around the university are quite extensive, so I don
 
 ## Situations:
 # Situation 1:
+
+What: Students repeatedly go to the same places to eat.
+
+Why: They lack clear and reliable information about new food options.
+
+How: By avoiding exploration and choosing familiar or nearby places.
+
+Who: University students.
+
 # Situation 2:
+
+What: Students feel hesitant about trying new restaurants.
+
+Why: They do not know the prices or quality beforehand.
+
+How: They decide not to visit places without prior information or that appear empty.
+
+Who: Students looking for places to eat near the university.
+
 # Situation 3:
+
+What: Social media is not an effective tool for discovering restaurants.
+
+Why: Information is disorganized, menus are hard to view, and reviews are not trustworthy.
+
+How: Students stop following food pages and rely mainly on friends’ recommendations.
+
+Who: Students who use social media platforms like Instagram.
+
 # Situation 4:
 
+What: Students struggle to discover newly opened food places.
+
+Why: New restaurants lack visibility unless they run large marketing campaigns.
+
+How: These places go unnoticed, reinforcing students’ habit of visiting the same restaurants.
+
+Who: University students and new food businesses near the campus.
