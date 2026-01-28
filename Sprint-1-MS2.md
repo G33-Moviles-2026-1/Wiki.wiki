@@ -9,7 +9,7 @@ All the problems are explained in [here](https://github.com/G33-Moviles-2026-1/W
 ## Interview Structure:
 
 * [Interview 1-2 Gastronomic Offer](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Interview-Structure-Gastronomic-Offer)
-* [Interview 3 Clothes in Bogotá](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Interview-3-Structure-Clothes-in-Bogot%C3%A1)
+* [Interview 3 Clothes in Bogotá](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Interview-Structure-Clothes-in-Bogot%C3%A1)
 * [Interview 4-5-6 Andespace]()
 
 ## Interview Deliverables:
