@@ -19,7 +19,7 @@ All the problems are explained in [here](https://github.com/G33-Moviles-2026-1/W
 * [Interview 3: Mateo Rubio]()
 * [Interview 4: Daniel Ortiz]()
 * [Interview 5: Juan Esteban Álvarez]()
-* [Interview 6: Gabriel Aritizabal]()
+* [Interview 6: Gabriel Aritizabal](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Interview-Deliverables-Aristizabal-Gabriel)
 
 ## Journey Maps:
 
