@@ -10,8 +10,7 @@ All the problems are explained in [here](https://github.com/G33-Moviles-2026-1/W
 
 * [Interview 1-2 Gastronomic Offer](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Interview-Structure-Gastronomic-Offer)
 * [Interview 3 Clothes in Bogotá]()
-* [Interview 4-5 Andespace]()
-* [Interview 6 Marketplace]()
+* [Interview 4-5-6 Andespace]()
 
 ## Interview Deliverables:
 
