@@ -51,12 +51,3 @@ Interviewee: The criteria I use is: if it’s in good condition and someone else
 Interviewer: Understood. Thank you very much for your time.
 
 Interviewee: You’re welcome, young man.
-
-## Situations:
-
-| Situation | 1. What | 2. How | 3. Why | 4. Who |
-| :--- | :--- | :--- | :--- | :--- |
-| Direct Peer Donation | Handing over clean, wearable clothing directly to acquaintances or people in need. | He acts with confidence and satisfaction. The process is smooth and positive, avoiding the bureaucracy of formal institutions. | He assumes direct giving ensures immediate use. He believes personal handovers are more effective than donating through a middleman or organization. | A decisive, community-oriented resident. |
-| Pragmatic Quality Sorting | Inspecting garments to separate functional items from those that are physically worn out. | He behaves in a detached, efficient manner. There is no emotional struggle; it is a binary, logical decision-making process. | He is driven by functional dignity. He assumes that giving away items in poor condition is unhelpful, so he discards them instead. | A rational individual with high standards of utility. |
-| Routine Wardrobe Purge | Performing a semi-annual sweep of the closet to identify items that are taking up space. | The behavior is disciplined and routine. He is not stressed or disoriented; it is a calm and organized maintenance task. | He values physical order and efficiency. By purging every six months, he prevents accumulation and maintains a manageable, clutter-free lifestyle. | An organized, non-sentimental person who manages their household with a practical philosophy. |
-| Skeptical Rejection of Guidance | Dismissing the need for educational tools or government campaigns regarding how to handle old clothing. | He behaves with strong conviction and skepticism. He views hoarding as a personal character flaw rather than a lack of information. | He assumes common sense is sufficient. He believes those who accumulate do so by choice, making external education or tools unnecessary. | A self-reliant individual with a traditionalist worldview. |
