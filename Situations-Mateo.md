@@ -1,5 +1,3 @@
-## Situations:
-
 | Situation | 1. What | 2. How | 3. Why | 4. Who |
 | :--- | :--- | :--- | :--- | :--- |
 | Direct Peer Donation | Handing over clean, wearable clothing directly to acquaintances or people in need. | He acts with confidence and satisfaction. The process is smooth and positive, avoiding the bureaucracy of formal institutions. | He assumes direct giving ensures immediate use. He believes personal handovers are more effective than donating through a middleman or organization. | A decisive, community-oriented resident. |
