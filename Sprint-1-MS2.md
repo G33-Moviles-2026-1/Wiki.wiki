@@ -38,7 +38,7 @@ All the problems are explained in [here](https://github.com/G33-Moviles-2026-1/W
 * Journey map 2:
 
 ## BrainStorming:
-* [Transcript and Audio]()
+* [Transcript and Audio](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Trancript-and-Audio-of-Brainstorm)
 * [Summary](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Summary-Brainstorming)
 # Solution prototype
 * [**Presentation**]()
