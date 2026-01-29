@@ -34,7 +34,7 @@ All the problems are explained in [here](https://github.com/G33-Moviles-2026-1/W
 
 ## Journey Maps:
 
-* Journey map 1: 
+* [Journey map 1](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Journey-Map-1)
 * Journey map 2:
 
 ## BrainStorming:
