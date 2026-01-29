@@ -20,7 +20,7 @@ All the problems are explained in [here](https://github.com/G33-Moviles-2026-1/W
 * [Interview 3: Mateo Rubio](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Interview-Deliverables-Mateo-Rubio)
 * [Interview 4: Gabriel Aritizabal](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Interview-Deliverables-Aristizabal-Gabriel)
 * [Interview 5: Juan Esteban Álvarez]()
-* [Interview 6: Daniel F. Ortiz]()
+* [Interview 6: Daniel F. Ortiz](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Interview-6-%E2%80%90-Space-Availability-%E2%80%90-Daniel-Felipe-Ortiz)
 
 ## Journey Maps:
 
