@@ -30,7 +30,7 @@ All the problems are explained in [here](https://github.com/G33-Moviles-2026-1/W
 * [Interview 3: Mateo Rubio]()
 * [Interview 4: Gabriel Aritizabal]()
 * [Interview 5: Juan Esteban Álvarez]()
-* [Interview 6: Daniel F. Ortiz]()
+* [Interview 6: Daniel F. Ortiz](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Interview-6-Situations-%E2%80%90-Daniel-F.-Ortiz)
 
 ## Journey Maps:
 
