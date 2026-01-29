@@ -15,7 +15,7 @@ All the problems are explained in [here](https://github.com/G33-Moviles-2026-1/W
 ## Interview Deliverables:
 
 * [Interview 1: Cesar Avellaneda](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Interview-Deliverables-Cesar-Avellaneda)
-* [Interview 2: Juan David Roa]()
+* [Interview 2: Juan David Roa](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Interview-Deliverables-Juan-David-Roa)
 * [Interview 3: Mateo Rubio]()
 * [Interview 4: Daniel Ortiz]()
 * [Interview 5: Juan Esteban Álvarez]()
