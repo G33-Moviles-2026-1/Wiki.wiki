@@ -42,9 +42,6 @@ Interviewee: I believe it is not a relevant problem for society, and therefore, 
 
 Interviewer: I see, I see. Do you consider that clothing donation should be part of the cycle for unused garments?
 
-
-
-
 Interviewee: Yes, I think it contributes to the planet. I believe giving second chances to the garments one uses—which are surely in good condition on many occasions and can be worn—also contributes to the environment.
 
 Interviewer: And do you have any specific criteria to decide whether the clothes are donated or thrown away?
@@ -54,3 +51,12 @@ Interviewee: The criteria I use is: if it’s in good condition and someone else
 Interviewer: Understood. Thank you very much for your time.
 
 Interviewee: You’re welcome, young man.
+
+## Situations:
+
+| Situation | 1. What (Descriptive Action) | 2. How (Behavior and State) | 3. Why (Motivations and Assumptions) | 4. Who (Profile and Personality) |
+| :--- | :--- | :--- | :--- | :--- |
+| **Direct Peer Donation** | Handing over a bundle of gently used, clean, and wearable garments directly to a specific person or acquaintance. | He acts with practical altruism and high confidence. The process is smooth and positive; he feels satisfied because he avoids the friction of formal institutions. | He assumes that formal organizations are unnecessary intermediaries. He believes direct giving ensures the clothes reach a "better use" immediately and transparently. | A decisive, community-oriented Bogotá resident who values direct impact and tangible results over institutional charity. |
+| **Pragmatic Quality Sorting** | Inspecting each garment meticulously to separate the "useful" from the "garbage" based on physical wear and tear. | He behaves in a pragmatic, detached, and efficient manner. There is no emotional pain or hesitation; it is a binary, logical, and unsentimental decision-making process. | He is driven by a sense of functional dignity. He assumes that giving away "trash" is unhelpful, so he filters items to ensure the recipient receives something of actual value. | A rational individual with high standards of utility; someone who views objects through the lens of their remaining lifespan. |
+| **Routine Wardrobe Purge** | Performing a thorough, semi-annual sweep of the closet to identify items that are "stumbling blocks" or simply taking up space. | The behavior is disciplined and routine-based. He is not disoriented or stressed; it is a low-frequency, calm, and highly organized maintenance task. | He values physical order and domestic efficiency. By doing this every six months, he avoids becoming an "accumulator," a state he views negatively. | An organized, non-sentimental person who manages their household with a "less is more" philosophy regarding physical clutter. |
+| **Skeptical Rejection of Guidance** | Firmly dismissing the need for educational tools or government-led campaigns regarding clothing disposal. | He behaves with strong conviction and slight skepticism. He views "hoarding" as a personal character flaw rather than a lack of available information or tools. | He assumes that common sense is universal. He likely believes that those who don't purge their closets simply lack the "willpower" to detach from objects, making education useless. | A self-reliant individual with a traditionalist worldview who is skeptical of institutional intervention and prioritizes personal responsibility. |
