@@ -7,7 +7,11 @@ When searching for a workspace, the student prioritizes quality over speed, spec
 Interestingly, the student shows a high level of openness toward using empty classrooms, viewing them as a practical and communal alternative when libraries are full. She does not feel a sense of "trespassing" or anxiety regarding these spaces; her mindset is pragmatic—if a professor arrives to start a class, she simply relocates. This confirms that there is a low psychological barrier for your target audience to adopt a tool that identifies available classrooms, as long as it helps them avoid the noise and overcrowding of traditional hubs.
 
 ## Transcript of the interview:
-# [Audio of the interview in spanish]()
+# [Audio of the interview in spanish](
+
+https://github.com/user-attachments/assets/814aa022-9832-4bc6-84f8-badc850bc9c8
+
+)
 
 Transcript:
 
