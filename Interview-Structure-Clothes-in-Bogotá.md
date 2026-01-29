@@ -5,6 +5,7 @@ Introducción:
 Hola mi nombre es Mateo y qusiera entender qué hacen los bogotanos con su ropa vieja o ropa para sacar. Esto con el fin de identificar problemas de los bogotanos que aún no tienen solución. Para ello, me gustaría entrevistarlo y grabar la entrevista ¿usted da el consentimiento para que sus respuestas sean grabadas? 
 Perfecto, comencemos.
 
+---
 
 | # | Pregunta |
 |:---|:---|
