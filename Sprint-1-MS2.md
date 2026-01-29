@@ -10,7 +10,8 @@ All the problems are explained in [here](https://github.com/G33-Moviles-2026-1/W
 
 * [Interview 1-2 Gastronomic Offer](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Interview-Structure-Gastronomic-Offer)
 * [Interview 3 Clothes in Bogotá](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Interview-Structure-Clothes-in-Bogot%C3%A1)
-* [Interview 4-5 Space Availability](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Interview-Structure-Andespace)
+* [Interview 4 Space Availability](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Interview-Structure-Andespace)
+* [Interview 5 Space Availability](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Interview-6-Space-Availability-%E2%80%90-Daniel-F.-Ortiz)
 * [Interview 6 Space Availability - Daniel F. Ortiz](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Interview-6-Space-Availability-%E2%80%90-Daniel-F.-Ortiz)
 
 ## Interview summary and audios/transcripts:
@@ -19,7 +20,7 @@ All the problems are explained in [here](https://github.com/G33-Moviles-2026-1/W
 * [Interview 2: Juan David Roa](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Interview-Deliverables-Juan-David-Roa)
 * [Interview 3: Mateo Rubio](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Interview-Deliverables-Mateo-Rubio)
 * [Interview 4: Gabriel Aritizabal](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Interview-Deliverables-Aristizabal-Gabriel)
-* [Interview 5: Juan Esteban Álvarez]()
+* [Interview 5: Juan Esteban Álvarez](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Interview-Deliverables-Juan-Esteban-%C3%81lvarez)
 * [Interview 6: Daniel F. Ortiz](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Interview-6-%E2%80%90-Space-Availability-%E2%80%90-Daniel-Felipe-Ortiz)
 
 ## Journey Maps:
