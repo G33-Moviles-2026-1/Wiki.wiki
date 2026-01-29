@@ -1,7 +1,3 @@
-# Project: Gastronomic Offer.
-
-# Interview Structure:
-
 ## Spanish:
 
 Introducción:
