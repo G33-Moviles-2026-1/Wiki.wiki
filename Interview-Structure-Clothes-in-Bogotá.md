@@ -15,11 +15,9 @@ Perfecto, comencemos.
 |5| ¿Se ha sentido desorientado a la hora de decidir qué hacer con la ropa para sacar? | 
 |6| ¿Cree que hace falta educación y/o herramientas para guiar a las personas sobre qué hacer con su ropa vieja o no usada? |
 |7| ¿Considera que la donación de ropa debería ser parte del ciclo de las prendas no usadas?¿Por qué? |
-|8| ¿Qué criterios tiene para decidir cuándo se dona ropa y cuándo se desecha? |
+|8| ¿Qué criterios tiene para decidir si se dona ropa o se desecha? |
 
 Cierre:
-
-¿Hay algo más que te gustaría añadir sobre tu experiencia buscando sitios para comer cerca de la universidad?
 
 Muchas gracias por tu tiempo, ha sido de mucha ayuda.
 
@@ -27,26 +25,25 @@ Muchas gracias por tu tiempo, ha sido de mucha ayuda.
 
 Introduction:
 
-Thank you for taking the time to participate in this interview. We want to better understand how students choose where to eat or grab a drink around the university.
+Hello, my name is Mateo. I would like to understand what people in Bogota do with their old or unwanted clothes to identify problems that don't yet have a solution. To do this, I would like to interview you and record the conversation. Do you give your consent for your responses to be recorded? 
 
-First of all, do you consent to this interview being recorded?
+Perfect, let’s begin.
 
-Perfect, let’s get started.
+---
 
-| # | Question | Purpose / Justification |
-|---|----------|-------------------------|
-| 1 | Normally, when you want to eat or grab a drink around the university, how do you decide where to go?<br>Do you usually go to the same places, or do you try to discover new ones? | To understand students’ current habits and decision-making process when choosing where to eat or drink. |
-| 2 | What problems or difficulties do you usually face when trying to find a new place to eat or drink nearby?<br>Is it more related to lack of information, prices, time, or something else? | To identify pain points and barriers students experience when looking for new food options. |
-| 3 | Do you think it’s easy for students to know all the food and coffee options available near the university?<br>Why or why not? | To evaluate how visible and accessible the local food offer is for students. |
-| 4 | Have you ever been on your way to your usual place, or to a specific type of restaurant, and then discovered a better or more interesting option nearby, but only when it was already too late?<br>How did that situation make you feel? | To understand frustration caused by late discovery of better alternatives and missed opportunities. |
-| 5 | Many students use social media like Instagram to discover restaurants, for example pages like “Restaurandes”.<br>How easy or difficult is it for you to use these kinds of accounts to find a place you actually want to go to?<br>Do you think the lack of filters (price, type of food, location) and having to scroll a lot makes the process slower or more frustrating? | To assess limitations of social media as a discovery tool and identify the need for better filtering and organization. |
-| 6 | What factors influence your decision to try a new place the most?<br>For example: price, recommendations from friends, location, social media, promotions, or discounts.<br>Which one would you say is the most important for you? | To identify the key criteria that drive students’ choices when trying new places. |
-| 7 | If there were a platform or app that showed all nearby bars, cafés, and restaurants specifically for students, would you use it?<br>What kind of information or features would make it really useful for you? | To validate interest in the proposed solution and gather requirements for a potential platform. |
-| 8 | Do you think a platform like this could help students save time or money?<br>In what situations do you think it would be most helpful? | To understand the perceived value and impact of the solution in terms of efficiency and savings. |
+| # | Question | Purpose/Justification |
+|:---|:---|:---|
+| 1 | What do you do with clothes you no longer use or that are in your way? How do you get rid of your old/unused clothes? | Aims to identify current habits and "default" behaviors. It helps define the user persona by seeing if they are proactive givers, hoarders, or casual discarders. |
+| 2 | Have you had any experience donating clothes to a charity or nonprofit? If so, please tell me what the process of contacting them was like. | Explores friction in the current donation journey. It uncovers specific pain points regarding logistics, communication, and accessibility that a dedicated app could solve. |
+| 3 | Roughly how often do you encounter the problem of having to clear out your clothes? | Determines the recurrence of the need. This helps identify if the persona is a seasonal cleaner or someone who faces clutter issues on a more frequent, monthly basis. |
+| 4 | Are you satisfied with the ways you have disposed of clothes in the past? Why or why not? | Gauges emotional satisfaction. If users feel guilty or frustrated with current methods, it validates the market need for a more ethical or convenient alternative. |
+| 5 | Have you ever felt disoriented when deciding what to do with clothes you want to get rid of? | Focuses on the "mental load" and confusion. It validates whether there is a lack of information or a clear, guided path for users to follow when decluttering. |
+| 6 | Do you think there is a lack of education and/or tools to guide people on what to do with their old or unused clothes? | Directly tests if the user perceives a gap in the market. This justifies whether the app should include educational content or remain strictly a logistical tool. |
+| 7 | Do you believe that clothing donation should be part of the lifecycle of unused garments? Why? | Identifies the user's ethical alignment. This helps in "putting on their shoes" to understand if they prioritize sustainability and social impact or simply desire convenience. |
+| 8 | What criteria do you use to decide whether to donate clothes or throw them away? | Reveals the user’s decision-making process. Understanding these "quality thresholds" is crucial for designing the app’s sorting instructions and managing charity expectations. |
 
+---
 
-Closing:
+## Closing:
 
-Is there anything else you would like to add about your experience finding places to eat around the university?
-
-Thank you very much for your time, this has been very helpful.
+Thank you very much for your time; this has been very helpful.
