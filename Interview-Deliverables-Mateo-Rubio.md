@@ -1,3 +1,9 @@
+## Summary of the interview:
+
+The interviewee explains that their primary method for managing unused clothing is through direct donation to individuals who can benefit from the items. They prefer this personal approach over donating to formal organizations or charities and report doing so about twice a year. The participant expresses a high level of confidence in their process, stating they have never felt confused or disoriented when deciding what to discard. Their decision-making process is based on a simple quality assessment where items in good condition are given away, while those in poor condition are thrown away.
+
+Regarding the social and environmental aspects of clothing waste, the participant acknowledges that giving garments a second life is a positive practice for the environment. However, they do not believe that clothing disposal is a significant social issue that requires public education or specialized tools. In their view, the tendency to accumulate clothes is more of a personal difficulty in letting go of possessions rather than a lack of guidance. Consequently, they feel that society does not need to be formally educated on this topic, as the current informal methods of disposal are sufficient.
+
 # [Audio of the interview in spanish](https://github.com/user-attachments/assets/e73b8ce3-bd16-4aa2-bdb2-f763f6f5497d)
 
 ## Transcript of the interview: 
