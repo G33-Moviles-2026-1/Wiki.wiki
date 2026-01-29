@@ -39,7 +39,7 @@ All the problems are explained in [here](https://github.com/G33-Moviles-2026-1/W
 
 ## BrainStorming:
 * [Transcript and Audio]()
-* [Summary]()
+* [Summary](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Summary-Brainstorming)
 # Solution prototype
 * [**Presentation**]()
 * [**Video Presentation**]()
