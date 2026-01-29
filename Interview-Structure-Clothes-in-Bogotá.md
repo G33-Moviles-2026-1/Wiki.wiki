@@ -7,7 +7,7 @@ Perfecto, comencemos.
 
 
 | # | Pregunta |
-|-------|-----------|
+|:---|:---|
 |1| ¿Qué hace con la ropa que no usa o le estorba?¿De qué forma usted se desentiende de su ropa vieja/no usada? |
 |2| ¿Ha tenido alguna experiencia donando ropa a una organización benefica y/o a la caridad? En caso de tenerla por favor cuenteme cómo fue el proceso para contactar con esta organización |
 |3| ¿Más o menos cada cuánto se topa con el problema de sacar ropa? |
