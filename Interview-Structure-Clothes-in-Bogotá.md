@@ -17,6 +17,8 @@ Perfecto, comencemos.
 |7| ¿Considera que la donación de ropa debería ser parte del ciclo de las prendas no usadas?¿Por qué? |
 |8| ¿Qué criterios tiene para decidir si se dona ropa o se desecha? |
 
+---
+
 Cierre:
 
 Muchas gracias por tu tiempo, ha sido de mucha ayuda.
@@ -44,6 +46,6 @@ Perfect, let’s begin.
 
 ---
 
-## Closing:
+Closing:
 
 Thank you very much for your time; this has been very helpful.
