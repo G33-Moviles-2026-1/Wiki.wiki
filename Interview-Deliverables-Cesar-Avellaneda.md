@@ -1,6 +1,6 @@
 ## Summary of the interview:
 
-The interviewee explains that when choosing where to eat or drink near the university, they usually prioritize proximity, price, and habit, often returning to places they already know. The decision also depends on who they are with; when eating in a group, they tend to agree with suggestions made by others.
+The interviewee is a 21 year old student in Los Andes University and he explains that when choosing where to eat or drink near the university, they usually prioritize proximity, price, and habit, often returning to places they already know. The decision also depends on who they are with; when eating in a group, they tend to agree with suggestions made by others.
 
 One of the main problems when trying to discover new places is the lack of clear information, especially regarding location and prices, which creates uncertainty. Distance is another important factor: if a place is too far or inconvenient, the interviewee prefers not to go.
 
