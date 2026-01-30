@@ -23,7 +23,7 @@ All the problems are explained in [here](https://github.com/G33-Moviles-2026-1/W
 * [Interview 5: Juan Esteban Álvarez](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Interview-Deliverables-Juan-Esteban-%C3%81lvarez)
 * [Interview 6: Daniel F. Ortiz](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Interview-6-%E2%80%90-Space-Availability-%E2%80%90-Daniel-Felipe-Ortiz)
 
-## Situations
+## Situations and Insights
 
 * [Interview 1: Cesar Avellaneda]
 * [Interview 2: Juan David Roa]
