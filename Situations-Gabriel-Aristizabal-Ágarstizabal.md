@@ -39,7 +39,7 @@ How: By delaying studying tasks or choosing to read casually instead of working.
 
 Who: University students.
 
-### Insights
+## Insights
 1.The main problem is the lack of real-time visibility, not the absence of spaces.
 The interviewee perceives that free spaces exist across campus, but without clear and reliable information, students are forced to search blindly, wasting time and effort.
 
