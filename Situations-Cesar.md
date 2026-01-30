@@ -1,5 +1,5 @@
-## Situations:
-# Situation 1:
+# Situations:
+## Situation 1:
 
 What: Students repeatedly go to the same places to eat.
 
@@ -9,7 +9,7 @@ How: By avoiding exploration and choosing familiar or nearby places.
 
 Who: University students.
 
-# Situation 2:
+## Situation 2:
 
 What: Students feel hesitant about trying new restaurants.
 
@@ -19,7 +19,7 @@ How: They decide not to visit places without prior information or that appear em
 
 Who: Students looking for places to eat near the university.
 
-# Situation 3:
+## Situation 3:
 
 What: Social media is not an effective tool for discovering restaurants.
 
@@ -29,7 +29,7 @@ How: Students stop following food pages and rely mainly on friends’ recommenda
 
 Who: Students who use social media platforms like Instagram.
 
-# Situation 4:
+## Situation 4:
 
 What: Students struggle to discover newly opened food places.
 
