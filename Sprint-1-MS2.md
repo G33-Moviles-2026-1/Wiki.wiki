@@ -8,7 +8,7 @@ All the problems are explained in [here](https://github.com/G33-Moviles-2026-1/W
 
 ## Interview Structure:
 
-* [Interview 1-2 Gastronomic Offer - Cesar y Juan](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Interview-Structure-Gastronomic-Offer)
+* [Interview 1-2 Gastronomic Offer - Cesar y Juan Roa](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Interview-Structure-Gastronomic-Offer)
 * [Interview 3 Clothes in Bogotá - Mateo Rubio](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Interview-Structure-Clothes-in-Bogot%C3%A1)
 * [Interview 4 Space Availability - Gabriel Aritizabal](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Interview-Structure-Andespace)
 * [Interview 5 Space Availability - Juan E. Álvarez](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Interview-5-Structure)
