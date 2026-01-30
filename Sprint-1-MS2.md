@@ -14,7 +14,7 @@ All the problems are explained in [here](https://github.com/G33-Moviles-2026-1/W
 * [Interview 5 Space Availability - Juan E. Álvarez](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Interview-5-Structure)
 * [Interview 6 Space Availability - Daniel F. Ortiz](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Interview-6-Space-Availability-%E2%80%90-Daniel-F.-Ortiz)
 
-## Interview summary and audios/transcripts:
+## Interview Summary and Audios/Transcripts:
 
 * [Interview 1: Cesar Avellaneda](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Interview-Deliverables-Cesar-Avellaneda)
 * [Interview 2: Juan David Roa](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Interview-Deliverables-Juan-David-Roa)
