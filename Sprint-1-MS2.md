@@ -41,5 +41,5 @@ All the problems are explained in [here](https://github.com/G33-Moviles-2026-1/W
 * [Transcript and Audio](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Trancript-and-Audio-of-Brainstorm)
 * [Summary](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Summary-Brainstorming)
 # Solution prototype
-* [**Blueprint - Figma**](https://www.figma.com/design/sbEYZSRUBIbvyqKYSDmvAa/AndeSpace?node-id=0-1&t=kvbJblNF7OlrHEKb-1)
+* [**Blueprint - Mockup with Figma**](https://www.figma.com/design/sbEYZSRUBIbvyqKYSDmvAa/AndeSpace?node-id=0-1&t=kvbJblNF7OlrHEKb-1)
 * [**Video Presentation**]
