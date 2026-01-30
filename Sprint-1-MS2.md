@@ -25,10 +25,10 @@ All the problems are explained in [here](https://github.com/G33-Moviles-2026-1/W
 
 ## Situations
 
-* [Interview 1: Cesar Avellaneda]()
-* [Interview 2: Juan David Roa]()
+* [Interview 1: Cesar Avellaneda]
+* [Interview 2: Juan David Roa]
 * [Interview 3: Mateo Rubio](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Situations-Mateo)
-* [Interview 4: Gabriel Aritizabal]()
+* [Interview 4: Gabriel Aritizabal]
 * [Interview 5: Juan Esteban Álvarez](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Situations-Juan-Esteban-%C3%81lvarez)
 * [Interview 6: Daniel F. Ortiz](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Interview-6-Situations-%E2%80%90-Daniel-F.-Ortiz)
 
@@ -41,5 +41,5 @@ All the problems are explained in [here](https://github.com/G33-Moviles-2026-1/W
 * [Transcript and Audio](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Trancript-and-Audio-of-Brainstorm)
 * [Summary](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Summary-Brainstorming)
 # Solution prototype
-* [**Presentation**]()
-* [**Video Presentation**]()
+* [**Blueprint - Figma**](https://www.figma.com/design/sbEYZSRUBIbvyqKYSDmvAa/AndeSpace?node-id=0-1&t=kvbJblNF7OlrHEKb-1)
+* [**Video Presentation**]
