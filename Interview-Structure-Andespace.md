@@ -1,6 +1,6 @@
 # Project: Study Spaces Availability (Andespace)    
 
-# Interview 6 Structure:
+# Interview 4 Structure:
 
 ## Spanish:
 
