@@ -1,15 +1,15 @@
 ## Summary of the interview:
 
-The interviewee is a 21 year old student in Los Andes University and he explains that when choosing where to eat or drink near the university, they usually prioritize proximity, price, and habit, often returning to places they already know. The decision also depends on who they are with; when eating in a group, they tend to agree with suggestions made by others.
+The interviewee is a 21 year old student in Los Andes University and he explains that when choosing where to eat or drink near the university, he usually prioritize proximity, price, and habit, often returning to places they already know. The decision also depends on who he is with; when eating in a group, he tends to agree with suggestions made by others.
 
 One of the main problems when trying to discover new places is the lack of clear information, especially regarding location and prices, which creates uncertainty. Distance is another important factor: if a place is too far or inconvenient, the interviewee prefers not to go.
 
-The interviewee believes that it is not easy for students to be aware of all the food and coffee options near the university, as many new places go unnoticed unless they have a large opening event. Although they have used social media platforms such as Instagram to discover restaurants, they find them inefficient due to information overload, poor menu visualization, and lack of trust in reviews.
+The interviewee believes that it is not easy for students to be aware of all the food and coffee options near the university, as many new places go unnoticed unless they have a large opening event. Although they have used social media platforms such as Instagram to discover restaurants, he finds them inefficient due to information overload, poor menu visualization, and lack of trust in reviews.
 
-Regarding a potential app, the interviewee states they would use it if it allowed filtering by type of food, showed simple ratings focused on food quality, highlighted newly opened places, and displayed menus with prices, since price is the most important factor when trying a new place.
+Regarding a potential app, the interviewee states he would use it if it allowed filtering by type of food, showed simple ratings focused on food quality, highlighted newly opened places, and displayed menus with prices, since price is the most important factor when trying a new place.
 
 ## Transcript of the interview:
-# [Audio of the interview in spanish]()
+# [Audio of the interview in spanish (enter with a Uniandes mail)](https://uniandes-my.sharepoint.com/:v:/g/personal/c_avellanedac_uniandes_edu_co/IQBjm-TVx1WoRYmN2oV5h80EAXJrubwR2lrqqXDd4ITFdhE?e=zfRhDO)
 
 Transcript:
 
