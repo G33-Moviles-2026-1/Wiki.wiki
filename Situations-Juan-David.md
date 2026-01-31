@@ -4,6 +4,7 @@
 | Difficulty Discovering New Food Options | A student tries to discover new food options near the university. | He relies on personal experience and recommendations from friends. | There is no easy way to know all available options, and convenience discourages exploration. | Students who prioritize efficiency and familiarity over experimentation. |
 | Using Social Media for Food Discovery | A student uses social media to find new places to eat. | He scrolls through content without filters and feels it is inefficient. | Social media does not allow filtering by price, location, or food type and is used mainly for special occasions. | Students looking for occasional experiences rather than daily meals. |
 | Imagining a Student Food Platform | A student imagines using a dedicated food-discovery platform. | He would search using filters such as price, location, categories, and student reviews. | It would save time and money and help vary daily meals without exceeding budget limits. | University students and nearby restaurants targeting the student population. |
+
 --
 ## Insights
 ### **1. Routine Reduces Risk for Students**
