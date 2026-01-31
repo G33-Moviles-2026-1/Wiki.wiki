@@ -16,6 +16,9 @@ All the problems are explained in [here](https://github.com/G33-Moviles-2026-1/W
 
 ## Interview Summary and Audios/Transcripts:
 
+### Main Summary:
+[Summary.mp3](https://github.com/user-attachments/files/24977301/Summary.mp3)
+
 * [Interview 1: Cesar Avellaneda](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Interview-Deliverables-Cesar-Avellaneda)
 * [Interview 2: Juan David Roa](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Interview-Deliverables-Juan-David-Roa)
 * [Interview 3: Mateo Rubio](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Interview-Deliverables-Mateo-Rubio)
