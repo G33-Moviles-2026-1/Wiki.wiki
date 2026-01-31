@@ -4,3 +4,12 @@
 | Pragmatic Quality Sorting | Inspecting garments to separate functional items from those that are physically worn out. | He behaves in a detached, efficient manner. There is no emotional struggle; it is a binary, logical decision-making process. | He is driven by functional dignity. He assumes that giving away items in poor condition is unhelpful, so he discards them instead. | A rational individual with high standards of utility. |
 | Routine Wardrobe Purge | Performing a semi-annual sweep of the closet to identify items that are taking up space. | The behavior is disciplined and routine. He is not stressed or disoriented; it is a calm and organized maintenance task. | He values physical order and efficiency. By purging every six months, he prevents accumulation and maintains a manageable, clutter-free lifestyle. | An organized, non-sentimental person who manages their household with a practical philosophy. |
 | Skeptical Rejection of Guidance | Dismissing the need for educational tools or government campaigns regarding how to handle old clothing. | He behaves with strong conviction and skepticism. He views hoarding as a personal character flaw rather than a lack of information. | He assumes common sense is sufficient. He believes those who accumulate do so by choice, making external education or tools unnecessary. | A self-reliant individual with a traditionalist worldview. |
+
+## Insights
+
+1. Clothing disposal relies on informal, direct-to-person networks rather than formal institutions. This reality makes structured organizations appear unnecessary, as citizens prioritize the immediate, visible impact of giving clothes to people they know over utilizing centralized charitable or recycling systems.
+2. Waste management is governed by a strict utility binary where garments are either wearable or trash. Without a middle ground for textile recovery or upcycling, any item deemed physically worn out is discarded directly into the traditional waste stream.
+
+3. Accumulation is viewed as a personal character flaw rather than a lack of public infrastructure. This reality suggests that educational tools or systemic solutions face rejection because the problem is perceived as an individual failure of willpower instead of a social gap.
+
+4. Disposal is treated as a low-frequency, satisfactory household routine rather than a complex problem. Because existing semi-annual habits function smoothly for many, any new intervention must prove it is more efficient than a process already perceived as friction-free.
