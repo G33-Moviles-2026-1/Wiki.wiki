@@ -26,7 +26,7 @@ All the problems are explained in [here](https://github.com/G33-Moviles-2026-1/W
 ## Situations and Insights
 
 * [Interview 1: Cesar Avellaneda](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Situations-Cesar)
-* [Interview 2: Juan David Roa]
+* [Interview 2: Juan David Roa](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Situations-Juan-David)
 * [Interview 3: Mateo Rubio](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Situations-Mateo)
 * [Interview 4: Gabriel Aritizabal](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Situations-Gabriel-Aristizabal-%C3%81garstizabal)
 * [Interview 5: Juan Esteban Álvarez](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Situations-Juan-Esteban-%C3%81lvarez)
