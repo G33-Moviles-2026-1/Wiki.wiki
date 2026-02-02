@@ -1,13 +1,13 @@
-# Brainstorming Process
+## Brainstorming Process
 [Brainstorming Process]()
 
-# Decision Process
+## Decision Process
 [Process]()
 
-# Empathy Maps
+## Empathy Maps
 [Empathy Maps]()
 
-# Personas
+## Personas
 [Personas]()
 
-# Solution
+## Solution
