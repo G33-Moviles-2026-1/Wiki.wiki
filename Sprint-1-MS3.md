@@ -1,13 +1,21 @@
 ## Brainstorming Process
-[Brainstorming Process]()
+* [Transcript and Audio]()
+* [Summary]()
 
 ## Decision Process
-[Process]()
+* [Process]()
 
 ## Empathy Maps
-[Empathy Maps]()
+* [Empathy Map 1]()
+* [Empathy Map 2]()
+* [Empathy Map 3]()
+* [Empathy Map 4]()
+* [Empathy Map 5]()
 
-## Personas
-[Personas]()
+## Personas Maps
+* [Persona 1]()
+* [Persona 2]()
+* [Persona 3]()
 
-## Solution
+## Solution for the Problem
+* [Solution]()
