@@ -17,5 +17,5 @@
 * [Persona 2]()
 * [Persona 3]()
 
-## Solution for the Problem
+## Solution of the Problem
 * [Solution](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Solution-of-the-Problem)
