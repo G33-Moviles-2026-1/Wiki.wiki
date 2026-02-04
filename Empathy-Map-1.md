@@ -1,1 +1,1 @@
-![Customer Journey Mapping Whiteboard](https://github.com/user-attachments/assets/c0dcdec5-7e85-4611-8456-24e0b3ca8a93)
+<img alt="Mapa de empatia 1" src="https://github.com/user-attachments/assets/d91986ae-3f78-4523-85fc-3e59fb83f11b" />
