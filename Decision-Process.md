@@ -1,6 +1,6 @@
 ## Decision Process to Select the Mobile App Idea
 
-### 1) Divergence: Collecting and Expanding Ideas (C2 Brainstorming)
+### 1) Divergence: Collecting and Expanding Ideas (Brainstorming)
 We started with a **divergent phase** to generate as many ideas as possible without judging feasibility. Using the **“Yes, and…”** technique from class, each team member proposed features and needs related to the problem of finding available spaces on campus. This helped us quickly expand from a basic idea (knowing which rooms are empty) into multiple angles: reliability through reporting, room details (capacity/outlets/projector), filtering by location, schedule-based suggestions, sharing, favorites, and reservations.
 
 ### 2) Convergence: Organizing and Reducing Options
