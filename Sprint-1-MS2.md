@@ -43,6 +43,6 @@ All the problems are explained in [here](https://github.com/G33-Moviles-2026-1/W
 ## BrainStorming:
 * [Transcript and Audio](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Trancript-and-Audio-of-Brainstorm)
 * [Summary](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Summary-Brainstorming)
-# Solution prototype
+## Solution prototype
 * [**Blueprint - Mockup with Figma**](https://www.figma.com/design/sbEYZSRUBIbvyqKYSDmvAa/AndeSpace?node-id=0-1&t=kvbJblNF7OlrHEKb-1)
 * [**Video Presentation**](https://uniandes-my.sharepoint.com/:v:/g/personal/c_avellanedac_uniandes_edu_co/IQAuCslCsRjOTYluk7ihs2gtAZbFbF6LNX0p2WE-3a5zHXc?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=CISkjR)
