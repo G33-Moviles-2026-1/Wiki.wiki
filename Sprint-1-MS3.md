@@ -3,7 +3,7 @@
 * [Summary]()
 
 ## Decision Process
-* [Process]()
+* [Process](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Decision-Process)
 
 ## Empathy Maps
 * [Empathy Map 1](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Empathy-Map-1)
