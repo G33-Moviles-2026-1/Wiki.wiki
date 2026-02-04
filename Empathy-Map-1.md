@@ -1,1 +1,1 @@
-<img alt="empatia1" src="https://github.com/user-attachments/assets/65c24dbc-5abb-4400-afcb-494b8a03911e" />
+![Customer Journey Mapping Whiteboard](https://github.com/user-attachments/assets/c0dcdec5-7e85-4611-8456-24e0b3ca8a93)
