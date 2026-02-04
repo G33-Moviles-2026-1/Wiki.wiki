@@ -6,8 +6,8 @@
 * [Process]()
 
 ## Empathy Maps
-* [Empathy Map 1]()
-* [Empathy Map 2]()
+* [Empathy Map 1](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Empathy-Map-1)
+* [Empathy Map 2](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Empathy-Map-2)
 * [Empathy Map 3]()
 * [Empathy Map 4]()
 * [Empathy Map 5]()
