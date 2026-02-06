@@ -1,1 +1,1 @@
-<img width="1521" height="1636" alt="Persona" src="https://github.com/user-attachments/assets/63215e38-6eb3-4f31-858d-57ae2e8cdb6c" />
+<img width="1658" height="2342" alt="Persona" src="https://github.com/user-attachments/assets/cfad4795-8506-4d0a-b997-3dc43f606e01" />
