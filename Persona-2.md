@@ -1,1 +1,1 @@
-![Persona](https://github.com/user-attachments/assets/163d2f09-8786-4c0b-8859-126bc92105fe)
+![Persona](https://github.com/user-attachments/assets/2bba980d-a51d-434c-9b3b-2916f30606ed)
