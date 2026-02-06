@@ -14,7 +14,7 @@
 
 ## Personas Maps
 * [Persona 1]()
-* [Persona 2]()
+* [Persona 2](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Persona-2)
 * [Persona 3]()
 
 ## Solution of the Problem
