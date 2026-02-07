@@ -3,7 +3,7 @@
 * [Summary]()
 
 ## Decision Process
-* [Process](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Decision-Process)
+* [Process](hhttps://github.com/G33-Moviles-2026-1/Wiki/wiki/Process-Brainstorming-MS3)
 
 ## Empathy Maps
 * [Empathy Map 1](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Empathy-Map-1)
