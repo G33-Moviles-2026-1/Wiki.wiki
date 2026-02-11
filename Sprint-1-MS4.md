@@ -16,7 +16,7 @@
 
 ## Business Questions
 
-* [Business Questions](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Business Questions)
+* [Business Questions](https://github.com/G33-Moviles-2026-1/Wiki/wiki/BusinessQuestions)
 
 ## VD Map
 
