@@ -12,7 +12,7 @@
 
 ## Context Canvas
 
-* [Canvas]()
+* [Canvas](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Context-Canvas)
 
 ## Business Questions
 
