@@ -8,7 +8,7 @@
 
 ## Problems-Alternative-Solutions
 
-* [PAS]
+* [PAS](https://github.com/G33-Moviles-2026-1/Wiki/wiki/PAS)
 
 ## Context Canvas
 
