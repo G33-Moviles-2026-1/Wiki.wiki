@@ -18,4 +18,4 @@
 - Which are the most used tags (chilling, studing, teaching)? 
 ## Type 5
 - How accurate is the user-reported occupancy (According to the data base + booking system)? (Type 2 + 3)
-- Where in the app do students spend the most time browsing to implements ads? (Type 1 + 3 + 4)
+- Where in the app do students spend the most time browsing to implements ads? (Type 3 + 4)
