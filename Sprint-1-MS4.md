@@ -1,14 +1,14 @@
 ## Problem and Solution
 
-* [Description]()
+* [Description](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Problem-and-Solution)
 
 ## Analytic Persona
 
-* [Persona]()
+* [Persona]
 
 ## Problems-Alternative-Solutions
 
-* [PAS]()
+* [PAS]
 
 ## Context Canvas
 
@@ -20,4 +20,4 @@
 
 ## VD Map
 
-* [Map]()
+* [Map]
