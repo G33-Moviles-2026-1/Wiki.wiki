@@ -4,7 +4,7 @@
 
 ## Analytic Persona
 
-* [Persona]
+* [Persona](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Analytic-Persona)
 
 ## Problems-Alternative-Solutions
 
