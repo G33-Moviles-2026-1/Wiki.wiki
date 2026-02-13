@@ -43,7 +43,7 @@ Through room profiles that include capacity and classroom type, AndeSpace enable
 For presentations, group review sessions, or multimedia-based study, a videobeam or projector is sometimes necessary. Access to multimedia equipment is unpredictable outside of formal class hours, making it difficult for students to rehearse presentations or collaborate visually.
 
 **Current Alternatives**
-Students attempt to reserve multimedia-enabled study-rooms, often unsuccessfully. Some rely on laptops or tablets to share screens in small groups, which limits visibility and collaboration.
+Students attempt to reserve multimedia-enabled study-rooms or wander around looking for one, often unsuccessfully. Some rely on laptops or tablets to share screens in small groups, which limits visibility and collaboration.
 
 **AndeSpace Solution & Value**
 By indicating whether a classroom includes multimedia equipment such as a projector, AndeSpace allows students to intentionally choose rooms that support presentation or collaborative needs. This provides a structured and predictable alternative to improvised screen-sharing, increasing preparedness and academic performance.
