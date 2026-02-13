@@ -1,22 +1,12 @@
-## Problem and Solution
+## [Problem and Solution](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Problem-and-Solution)
 
-* [Description](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Problem-and-Solution)
+## [Analytic Persona](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Analytic-Persona)
 
-## Analytic Persona
+## [Problems-Alternative-Solutions](https://github.com/G33-Moviles-2026-1/Wiki/wiki/PAS)
 
-* [Persona](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Analytic-Persona)
+## [Context Canvas](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Context-Canvas)
 
-## Problems-Alternative-Solutions
-
-* [PAS](https://github.com/G33-Moviles-2026-1/Wiki/wiki/PAS)
-
-## Context Canvas
-
-* [Canvas](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Context-Canvas)
-
-## Business Questions
-
-* [Business Questions](https://github.com/G33-Moviles-2026-1/Wiki/wiki/BusinessQuestions)
+## [Business Questions](https://github.com/G33-Moviles-2026-1/Wiki/wiki/BusinessQuestions)
 
 ## [VD Map](https://github.com/G33-Moviles-2026-1/Wiki/wiki/VD-Map)
 
