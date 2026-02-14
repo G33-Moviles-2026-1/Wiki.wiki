@@ -1,6 +1,6 @@
 ## Brainstorming Process
-* [Transcript and Audio](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Transcript-and-Audio-Brainstorming-MS3)
-* [Summary](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Summary-Brainstorming-MS3)
+* [Transcript and Audio](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Brainstorm-Audio-and-Transcript)
+* [Summary](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Brainstorm-Process)
 
 ## Decision Process
 * [Process](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Process-Brainstorming-MS3)
