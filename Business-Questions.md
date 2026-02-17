@@ -1,6 +1,6 @@
 ## Type 1
-- Which features (search, filters, schedule suggestions, reporting, favorites) crashes the most?
-- 
+- Which feature (search, filters, schedule suggestions, reporting, favorites) generates the highest crash rate?
+- What is the average response time for classroom availability searches during peak hours?
 ## Type 2
 - Which are the users favorite rooms?
 - Which empty rooms are the closest to the user?
@@ -9,7 +9,7 @@
 ## Type 3
 - Which core features are used significantly less after schedule integration is enabled?
 - Which filters (building, floor, capacity, equipment) are most commonly applied when searching for available spaces?
-- 
+- Which are the least used functionalities?
 - Which is the most common way that the users upload thier schedule?
 ## Type 4
 - Which are the most liked (marked as favorite) rooms?
