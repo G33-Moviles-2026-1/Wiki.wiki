@@ -9,3 +9,19 @@
 ## Value Proposal:
 
 ## [Problems-Alternative-Solutions](https://github.com/G33-Moviles-2026-1/Wiki/wiki/PAS)
+
+## [Context Canvas](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Context-Canvas)
+
+## Personas
+
+## Empathy Maps
+
+## Business Questions
+
+## VD Map
+
+## Functional Scenarios
+
+## Quality Scenarios
+
+## Ethics Video
