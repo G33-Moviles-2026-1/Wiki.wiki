@@ -11,59 +11,20 @@ AndeSpace provides real-time visibility of available classrooms that can serve a
 
 ---
 
-# 2) Need a Whiteboard
+# 2) Need Classroom Utilities (Outlets, Big Tables, Whiteboard, Videobeam)
 
 **Problem Description**
-Whiteboards are essential for certain academic tasks like solving in engineering, math, economics, or group brainstorming. They allow visual thinking, diagramming, and collaborative explanation. The lack of accessible whiteboards limits the effectiveness of study sessions and group or individual preparation.
+Many academic tasks require more than an empty room: students often need reliable utilities such as power outlets, large tables for multiple materials, a whiteboard for problem-solving or explaining concepts, and sometimes a videobeam for presentations or multimedia-based collaboration. Without visibility into these utilities, students waste time walking to rooms that end up being unsuitable, which disrupts workflow and reduces productivity.
 
 **Current Alternatives**
-Students attempt to reserve official study rooms that include whiteboards, but availability is often limited. When reservations fail, they either abandon the need for visual collaboration or improvise with notebooks, tablets, or shared documents. Occasionally, they enter random classrooms hoping for a usable room with a board.
+Students try to reserve study rooms that might include these resources, but availability is limited. When reservations fail, they improvise: they hunt for outlets by scanning walls, squeeze into small tables, replace whiteboards with notebooks or tablets, or share a laptop screen instead of using a projector. Some enter random classrooms hoping the room has what they need, often discovering too late that it doesn’t.
 
 **AndeSpace Solution & Value**
-AndeSpace displays room profile information, including whether a classroom is available and has a whiteboard (among other criteria). This allows students to intentionally select spaces that match their academic needs instead of relying on luck. Compared to current alternatives, this reduces uncertainty and ensures better task-space alignment, improving the quality and efficiency of study sessions.
+AndeSpace displays room profile information that includes key utilities such as outlet availability, table suitability (via room type/capacity), presence of a whiteboard, and multimedia equipment like a videobeam. This lets students intentionally choose rooms that match the task they want to do, instead of relying on luck or trial-and-error. Compared to current workarounds, the value is less wasted time, fewer interruptions, and a more predictable and productive study or collaboration session.
 
 ---
 
-# 3) Need Big Tables
-
-**Problem Description**
-Many students work with multiple materials simultaneously—laptops, notebooks, textbooks, printed notes, and sometimes tablets. Small tables restrict workspace, forcing students to stack materials or constantly reorganize, which interrupts workflow and concentration.
-
-**Current Alternatives**
-Students wander through libraries searching for larger tables or relocate repeatedly until they find a surface big enough. In some cases, they settle for cramped desks or outdoor furniture that barely fits their materials, accepting discomfort as unavoidable.
-
-**AndeSpace Solution & Value**
-Through room profiles that include capacity and classroom type, AndeSpace enables students to identify spaces that contain larger desks or classroom-style tables. Instead of repeatedly relocating, users can directly select rooms that better match their spatial needs. The value lies in increased productivity, physical comfort, and reduced friction compared to trial-based searching.
-
----
-
-# 4) Need a Videobeam (Projector)
-
-**Problem Description**
-For presentations, group review sessions, or multimedia-based study, a videobeam or projector is sometimes necessary. Access to multimedia equipment is unpredictable outside of formal class hours, making it difficult for students to rehearse presentations or collaborate visually.
-
-**Current Alternatives**
-Students attempt to reserve multimedia-enabled study-rooms or wander around looking for one, often unsuccessfully. Some rely on laptops or tablets to share screens in small groups, which limits visibility and collaboration.
-
-**AndeSpace Solution & Value**
-By indicating whether a classroom includes multimedia equipment such as a projector, AndeSpace allows students to intentionally choose rooms that support presentation or collaborative needs. This provides a structured and predictable alternative to improvised screen-sharing, increasing preparedness and academic performance.
-
----
-
-# 5) Need Power Outlets
-
-**Problem Description**
-Modern academic work depends heavily on electronic devices. Without access to power outlets, students risk losing work time due to low battery, creating anxiety and forcing them to constantly monitor device levels. Outlet scarcity can determine whether a space is usable at all.
-
-**Current Alternatives**
-Students search specifically for walls with visible plugs, sit on floors near outlets, or relocate repeatedly until they find one. Some reduce their workload to conserve battery or leave campus earlier than planned to have a stable energy supply back home.
-
-**AndeSpace Solution & Value**
-AndeSpace includes room information about outlet availability, allowing students to select classrooms that meet their power needs from the start. Compared to physically scanning spaces for plugs, this dramatically reduces uncertainty and battery anxiety. The value lies in reliability and uninterrupted productivity.
-
----
-
-# 6) Need a Private Space for Group Work (Not Disturbing Others or Being Distracted)
+# 3) Need a Private Space for Group Work (Not Disturbing Others or Being Distracted)
 
 **Problem Description**
 Group study requires conversation, explanation, and sometimes debate. On one hand, in silent environments such as libraries, students feel restricted and worry about disturbing others, which limits effective collaboration and increases stress. On the other hand, public or open spaces are often too loud and distracting, disrupting the group’s workflow and negatively impacting performance.
@@ -75,7 +36,8 @@ Students attempt to reserve study rooms, but these are often fully booked and ty
 AndeSpace enables students to identify empty classrooms suitable for group use, providing enclosed environments where discussion is both appropriate and expected. Since classrooms are designed for speaking, presenting, and collaborative work, they naturally reduce social tension and self-consciousness. Compared to current alternatives, this solution improves comfort, freedom of interaction, and overall academic performance, without competing for limited library reservations.
 
 ---
-# 7) Need a Private Space to Socialize Without Disturbing Others
+
+# 4) Need a Private Space to Socialize Without Disturbing Others
 
 **Problem Description**
 Finding a spot to hang out or have a conversation is difficult. Students often feel shushed in libraries or find themselves competing with the noise of a bustling cafeteria. This lack of dedicated social space leads to social friction and a feeling that the campus is only for work neglecting the need for downtime and connection.
@@ -87,7 +49,8 @@ Students usually roam for empty benches, congregate in hallways where they block
 AndeSpace identifies available classrooms or designated social-friendly zones that aren't currently occupied. By providing visibility into these free-to-talk spaces, AndeSpace allows students to claim a room where they can be themselves without the fear of being shushed. The value is a more vibrant campus culture where socializing has its own designated, stress-free home.
 
 ---
-# 8) Need a Private Space to Give Extra Tutoring Sessions
+
+# 5) Need a Private Space to Give Extra Tutoring Sessions
 
 **Problem Description**
 Tutoring requires a specific environment: quiet enough to hear explanations, but vocal enough to allow for dialogue. Tutors also frequently need visual aids like whiteboards or videobeams. Finding a spot that hits this characteristics could be difficult and being interrupted mid-session by a scheduled class breaks the flow of learning.
@@ -100,7 +63,7 @@ AndeSpace allows tutors to filter for rooms that are available and equipped with
 
 ---
 
-# 9) Need a Comfy Place to Sit to Eat
+# 6) Need a Comfy Place to Sit to Eat
 
 **Problem Description**
 During peak lunch hours, cafeterias become chaotic battlegrounds for chairs. For students who bring their own food or just want a moment of peace while they eat, the lack of comfortable seating is a major daily stressor. Eating this way is physically uncomfortable and prevents a proper mental break.
@@ -113,7 +76,7 @@ AndeSpace highlights underutilized lounge areas or classrooms with soft seating 
 
 ---
 
-# 10) Need to Find the Shortest Path Between 2 Buildings
+# 7) Need to Find the Shortest Path Between 2 Buildings
 
 **Problem Description**
 Large campuses can be geographic puzzles. When a student has only 10 minutes to get from a basement lab in Building A to the top floor of Building B, every second counts.
@@ -126,7 +89,7 @@ AndeSpace offers intelligent, navigation that calculates the most efficient rout
 
 ---
 
-# 11) Want to Avoid Crowded Places During Rush Hours
+# 8) Want to Avoid Crowded Places During Rush Hours
 
 **Problem Description**
 Rush hours on campus create bottlenecks that lead to sensory overload and wasted time. Whether it’s a packed hallway or a building entrance teeming with people, high-density areas increase stress and make it impossible to move efficiently.
@@ -139,7 +102,7 @@ By utilizing real-time occupancy data, AndeSpace can provide a crowd view of dif
 
 ---
 
-# 12) Poor Campus Utilization
+# 9) Poor Campus Utilization
 
 **Problem Description**
 From an institutional perspective, many campus buildings are empty while others are full. This imbalance is inefficient: it leads to unnecessary energy costs and a perceived space shortage.
@@ -149,3 +112,16 @@ Universities typically rely on manual audits or fixed class schedules to guess a
 
 **AndeSpace Solution & Value**
 AndeSpace acts as a bridge between the physical infrastructure and the student body. By making the space visible to the user, it naturally redistributes the campus load. Students move to empty buildings, reducing the strain on over-congested places.
+
+---
+
+## 10) Need to Avoid Being Kicked Out Unexpectedly
+
+**Problem Description**
+Students using empty classrooms risk being interrupted when a scheduled class starts or when a professor arrives earlier than expected. Even if students are willing to leave, sudden interruptions break focus, disrupt group flow, and create anxiety about whether it’s worth settling in at all.
+
+**Current Alternatives**
+Students choose “safer” but crowded spaces like libraries, keep checking clocks and schedules manually, or pick outdoor/open areas where interruptions feel less awkward. Some constantly relocate as soon as they sense uncertainty.
+
+**AndeSpace Solution & Value**
+AndeSpace shows clear availability windows and can warn users when a class is approaching, helping them choose rooms that remain free for the full time they need. Compared to guessing or repeatedly checking schedules, the value is fewer disruptions, better planning, and more confidence in settling down.
