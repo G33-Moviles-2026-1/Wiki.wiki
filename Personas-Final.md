@@ -1,6 +1,6 @@
 # Persona 1:
 
-<img width="1058" height="1131" alt="image" src="https://github.com/user-attachments/assets/65dbbe0e-6f41-4145-b8c6-0624e6b9973e" />
+![Persona](https://github.com/user-attachments/assets/65dbbe0e-6f41-4145-b8c6-0624e6b9973e)
 
 # Persona 2:
 
