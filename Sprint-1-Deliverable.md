@@ -9,7 +9,7 @@ Here you can find the: Problem, Solution Description, Revenue Model and Value Pr
 
 ## Personas
 
-## Empathy Maps
+## [Empathy Maps](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Empathy-Maps)
 
 ## [Business Questions](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Business-Questions)
 
