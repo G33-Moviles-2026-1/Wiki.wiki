@@ -7,7 +7,7 @@ Here you can find the: Problem, Solution Description, Revenue Model and Value Pr
 
 ## [Context Canvas](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Context-Canvas)
 
-## Personas
+## [Personas](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Personas-Final)
 
 ## [Empathy Maps](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Empathy-Maps)
 
