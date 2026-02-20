@@ -60,3 +60,7 @@
 - Where in the app do students spend the most time browsing?
 
   **Rationale/decision:** identify most used screens on the app so they can be used to put adds and the dev team can shift the GUI to benefit that functionality or others.
+
+- How does the use of personalized room recommendations influence navigation efficiency and repeat usage under different contextual conditions (peak hours vs. off-peak)?
+
+  **Rationale/decision:** evaluate whether personalized recommendations improve efficiency and repeat usage to decide if the team should prioritize, adjust, or reduce investment in the recommendation engine based on contextual performance.
