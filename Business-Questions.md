@@ -28,8 +28,6 @@
 
 
 ## Type 4 — Benefits from data 
-- Where are the **demand hotspots** (searches/views/intent-to-reserve) by **building + time window**, and how do they compare to **official occupancy**?  
-  **Rationale/decision:** identify overcrowding, rebalance resources, and inform space policies.
 - Where in the app do students spend the most time browsing?
   **Rationale/decision:** identify most used screens on the app so they can be used to put adds.
 - Which are the most used tags (chilling, studing, teaching) in bookings (by building + time window)? 
