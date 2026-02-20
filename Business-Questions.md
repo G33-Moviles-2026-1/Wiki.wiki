@@ -5,7 +5,7 @@
   **Rationale/decision:** optimize “few taps / fast discovery” when users are walking and in a hurry.
 
 
-### Type 2 — Direct user experience improvement
+## Type 2 — Direct user experience improvement
 - For a user near a building (or with approximate location), what are the **top N “Available now” rooms** ordered by **estimated walking time**, including the room status **last-updated timestamp**?  
   **Rationale/decision:** reduces wandering time and increases trust with timestamps.
 - For a user, which **available rooms** match a specific gap based on capacity/equipment?  
@@ -16,7 +16,7 @@
   **Rationale/decision:** supports fast decisions for studying/resting/group work without “insider knowledge”.
 
 
-### Type 3 — Feature analysis 
+## Type 3 — Feature analysis 
 - Which **filters** (building, floor, capacity, equipment) are applied most often, and in what **sequence** (e.g., building → capacity → equipment)?  
   **Rationale/decision:** simplify UI (defaults, quick filters) and reduce taps when users are in a rush.
 - What characteristics do the most **favorited rooms** share (building/location, capacity, equipment, proximity to frequently visited class buildings, real availability history)?  
@@ -27,7 +27,7 @@
   **Rationale/decision:** validate whether the recommendation engine reduces time/stress or needs recalibration.
 
 
-### Type 4 — Benefits from data 
+## Type 4 — Benefits from data 
 - Where are the **demand hotspots** (searches/views/intent-to-reserve) by **building + time window**, and how do they compare to **official occupancy**?  
   **Rationale/decision:** identify overcrowding, rebalance resources, and inform space policies.
 - Where in the app do students spend the most time browsing?
