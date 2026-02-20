@@ -20,3 +20,5 @@ Here you can find the: Problem, Solution Description, Revenue Model and Value Pr
 ## [Quality Scenarios](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Quality-Scenarios)
 
 ## Ethics Video
+
+## [Prototype Feedback](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Classmates-Feedback)
