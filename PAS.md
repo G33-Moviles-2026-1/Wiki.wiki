@@ -115,7 +115,7 @@ AndeSpace acts as a bridge between the physical infrastructure and the student b
 
 ---
 
-## 10) Need to Avoid Being Kicked Out Unexpectedly
+# 10) Need to Avoid Being Kicked Out Unexpectedly
 
 **Problem Description**
 Students using empty classrooms risk being interrupted when a scheduled class starts or when a professor arrives earlier than expected. Even if students are willing to leave, sudden interruptions break focus, disrupt group flow, and create anxiety about whether it’s worth settling in at all.
