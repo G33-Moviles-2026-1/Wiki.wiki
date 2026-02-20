@@ -16,5 +16,5 @@
 - Which are the most booked rooms?
 - Which are the most used tags (chilling, studing, teaching)? 
 ## Type 5
-- How accurate is the user-reported occupancy (According to the data base + booking system)? (Type 2 + 3)
-- 
+- How accurate are user-reported occupancy signals compared to institutional schedule data, and which factors (time of day, room size, peak hours) most influence misreporting? (Type 2 + 3)
+- Which app screens generate the highest interaction friction, and how does that friction affect conversion and reliability outcomes? (Type 2 + 3 + 4)
