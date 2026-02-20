@@ -1,12 +1,15 @@
 # 1) Need a Quiet Place to Work Individually
 
 **Problem Description**
+
 Students frequently need a quiet environment to focus during gaps between classes. Concentration for intensive tasks, studying for exams, reading complex material, or writing assignments all require minimal noise and distraction. However, high-traffic areas like libraries and cafeterias are often crowded, and noise levels are unpredictable. This creates frustration, reduces productivity, and increases cognitive load, especially during peak hours.
 
 **Current Alternatives**
+
 Students typically roam libraries looking for silent corners, move between buildings hoping to find emptier areas, or settle in semi-quiet spaces like terraces or hallways. Some rely on habit, returning to the same spots and hoping they’re free. Others compromise and accept moderate noise levels, even if it affects performance.
 
 **Solution**
+
 AndeSpace provides real-time visibility of available classrooms that can serve as quiet individual workspaces. Instead of trial-and-error searching, students can identify empty rooms quickly and choose based on proximity and availability. The value lies in reducing wasted time and uncertainty while offering a higher likelihood of finding an appropriately quiet space compared to overcrowded common areas. This shifts the experience from reactive wandering to informed decision-making.
 
 ---
