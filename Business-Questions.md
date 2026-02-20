@@ -1,20 +1,41 @@
-## Type 1
-- Which feature (search, filters, schedule suggestions, reporting, favorites) generates the highest crash rate?
-- What is the average response time for classroom availability searches during peak hours?
-## Type 2
-- Which are the users favorite rooms?
-- Which empty rooms are the closest to the user?
-- How accurate are the empty rooms recomendations?
-- Does the classroom has any utilities (chargers, power outlets, proyector, computer, etc)?
-## Type 3
-- Which core features are used significantly less after schedule integration is enabled?
-- Which filters (building, floor, capacity, equipment) are most commonly applied when searching for available spaces?
-- Which are the least used functionalities?
-- Which is the most common way that the users upload thier schedule?
-## Type 4
-- Where in the app do students spend the most time browsing to implements ads? (Type 3 + 4)
-- Which are the most booked rooms?
-- Which are the most used tags (chilling, studing, teaching)? 
+## Type 1 — App telemetry 
+- Which feature/flow has the highest **crash rate** (crashes per 1,000 sessions)?
+  **Rationale/decision:** prioritize hotfixes where the app fails most and improves perceived stability.
+- On which screens/actions does **p95 latency** (response time) exceed the target threshold during **peak hours**?  
+  **Rationale/decision:** optimize “few taps / fast discovery” when users are walking and in a hurry.
+
+
+### Type 2 — Direct user experience improvement
+- For a user near a building (or with approximate location), what are the **top N “Available now” rooms** ordered by **estimated walking time**, including the room status **last-updated timestamp**?  
+  **Rationale/decision:** reduces wandering time and increases trust with timestamps.
+- For a user, which **available rooms** match a specific gap based on capacity/equipment?  
+  **Rationale/decision:** turns the users needs into actionable recommendations (“My gaps and intentions” → “Recommended Rooms”).
+- For each room shown as available, what is its **reliability level** (e.g., *Scheduled Free*, *User-validated*, *Conflicting reports*) and when was it **last validated**?  
+  **Rationale/decision:** delivers direct value by making uncertainty visible and increasing user confidence (instead of “accuracy” only for analytics).
+- For a specific room, which **verifiable utilities** does it have: **equipment** (projector/computer), **power outlets/chargers availability**, **space type**, **Big tables**?  
+  **Rationale/decision:** supports fast decisions for studying/resting/group work without “insider knowledge”.
+
+
+### Type 3 — Feature analysis 
+- Which **filters** (building, floor, capacity, equipment) are applied most often, and in what **sequence** (e.g., building → capacity → equipment)?  
+  **Rationale/decision:** simplify UI (defaults, quick filters) and reduce taps when users are in a rush.
+- What characteristics do the most **favorited rooms** share (building/location, capacity, equipment, proximity to frequently visited class buildings, real availability history)?  
+  **Rationale/decision:** improve recommendations (stronger priors) and suggest “similar rooms” that actually help users.
+- What is the most common way users **upload/import their schedule** (Google/Apple Calendar sync, ICS/PDF file, manual), and which method has the highest **drop-off** by step?  
+  **Rationale/decision:** invest in the winning method and remove friction in the losing one (permissions, formats, UX).
+- What percentage of users rely on **Recommended Rooms** (location + gaps) vs **manual search**, and which path reaches “room selected” faster (**time to success**)?  
+  **Rationale/decision:** validate whether the recommendation engine reduces time/stress or needs recalibration.
+
+
+### Type 4 — Benefits from data 
+- Where are the **demand hotspots** (searches/views/intent-to-reserve) by **building + time window**, and how do they compare to **official occupancy**?  
+  **Rationale/decision:** identify overcrowding, rebalance resources, and inform space policies.
+- Where in the app do students spend the most time browsing?
+  **Rationale/decision:** identify most used screens on the app so they can be used to put adds.
+- Which are the most used tags (chilling, studing, teaching) in bookings (by building + time window)? 
+  **Rationale/decision:** identify the common ways in which the rooms are being used.
+
+
 ## Type 5
 - How accurate are user-reported occupancy signals compared to institutional schedule data, and which factors (time of day, room size, peak hours) most influence misreporting? (Type 2 + 3)
 - Which app screens generate the highest interaction friction, and how does that friction affect conversion and reliability outcomes? (Type 2 + 3 + 4)
