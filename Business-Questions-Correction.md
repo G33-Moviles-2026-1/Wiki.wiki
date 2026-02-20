@@ -12,11 +12,11 @@
 ### Type 2 — Direct user experience improvement
 - For a user near a building (or with approximate location), what are the **top N “Available now” rooms** ordered by **estimated walking time**, including the room status **last-updated timestamp**?  
   **Rationale/decision:** reduces wandering time and increases trust with timestamps.
-- For a user who imported their schedule, what **gaps** are detected (start/end/duration) and which **available rooms** match each gap based on capacity/equipment?  
-  **Rationale/decision:** turns the schedule into actionable recommendations (“My gaps” → “Recommended Rooms”).
+- For a user, which **available rooms** match a specific gap based on capacity/equipment?  
+  **Rationale/decision:** turns the users needs into actionable recommendations (“My gaps and intentions” → “Recommended Rooms”).
 - For each room shown as available, what is its **reliability level** (e.g., *Scheduled Free*, *User-validated*, *Conflicting reports*) and when was it **last validated**?  
   **Rationale/decision:** delivers direct value by making uncertainty visible and increasing user confidence (instead of “accuracy” only for analytics).
-- For a specific room, which **verifiable attributes** can be displayed: **capacity**, **equipment** (projector/computer), **power outlets/chargers availability**, **space type**, and (if applicable) **usage/reservation rules**?  
+- For a specific room, which **verifiable utilities** does it have: **equipment** (projector/computer), **power outlets/chargers availability**, **space type**, **Big tables**?  
   **Rationale/decision:** supports fast decisions for studying/resting/group work without “insider knowledge”.
 
 ***
