@@ -1,6 +1,6 @@
 # Team 33 - Deliverable Sprint 1
 
-## [Mobile General Description:](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Mobile-Description)
+## [Mobile General Description](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Mobile-Description)
 Here you can find the: Problem, Solution Description, Revenue Model and Value Proposal
 
 ## [Problems-Alternative-Solutions](https://github.com/G33-Moviles-2026-1/Wiki/wiki/PAS)
