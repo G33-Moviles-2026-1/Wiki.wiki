@@ -28,12 +28,13 @@
 
 
 ## Type 4 — Benefits from data 
-- Where in the app do students spend the most time browsing?
-  **Rationale/decision:** identify most used screens on the app so they can be used to put adds.
+- Where are the demand hotspots (searches/views/intent-to-reserve) by building + time window, and how do they compare to official occupancy?
+Rationale/decision: identify overcrowding, rebalance resources, and inform space policies.
+
 - Which are the most used tags (chilling, studing, teaching) in bookings (by building + time window)? 
   **Rationale/decision:** identify the common ways in which the rooms are being used.
 
 
 ## Type 5
-- How accurate are user-reported occupancy signals compared to institutional schedule data, and which factors (time of day, room size, peak hours) most influence misreporting? (Type 2 + 3)
-- Which app screens generate the highest interaction friction, and how does that friction affect conversion and reliability outcomes? (Type 2 + 3 + 4)
+- Where in the app do students spend the most time browsing?
+  **Rationale/decision:** identify most used screens on the app so they can be used to put adds and the dev team can shift the GUI to benefit that functionality or others.
