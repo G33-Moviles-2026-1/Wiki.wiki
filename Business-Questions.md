@@ -12,9 +12,9 @@
 - Which are the least used functionalities?
 - Which is the most common way that the users upload thier schedule?
 ## Type 4
-- Which are the most liked (marked as favorite) rooms?
+- Where in the app do students spend the most time browsing to implements ads? (Type 3 + 4)
 - Which are the most booked rooms?
 - Which are the most used tags (chilling, studing, teaching)? 
 ## Type 5
 - How accurate is the user-reported occupancy (According to the data base + booking system)? (Type 2 + 3)
-- Where in the app do students spend the most time browsing to implements ads? (Type 3 + 4)
+- 
