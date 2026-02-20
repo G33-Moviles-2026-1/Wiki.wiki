@@ -1,7 +1,7 @@
 ## Type 1 — App telemetry 
 - Which feature/flow has the highest **crash rate** (crashes per 1,000 sessions)?
   **Rationale/decision:** prioritize hotfixes where the app fails most and improves perceived stability.
-- On which screens/actions does **p95 latency** (response time) exceed the target threshold during **peak hours**?  
+- On which screens/actions does response time exceed the target threshold during **peak hours**?  
   **Rationale/decision:** optimize “few taps / fast discovery” when users are walking and in a hurry.
 
 
