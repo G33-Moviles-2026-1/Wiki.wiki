@@ -19,6 +19,6 @@ Here you can find the: Problem, Solution Description, Revenue Model and Value Pr
 
 ## [Quality Scenarios](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Quality-Scenarios)
 
-## Ethics Video
+## [Ethics Video](https://uniandes-my.sharepoint.com/:v:/g/personal/c_avellanedac_uniandes_edu_co/IQBiqAeVAsxjR6OEo9-FTxVdAU8B0zhjBI0iR67Yb1jZmAE?e=gAxJWm)
 
 ## [Prototype Feedback](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Classmates-Feedback)
