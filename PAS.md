@@ -155,3 +155,32 @@ Students choose “safer” but crowded spaces like libraries, keep checking clo
 **AndeSpace Solution & Value**
 
 AndeSpace shows clear availability windows and can warn users when a class is approaching, helping them choose rooms that remain free for the full time they need. Compared to guessing or repeatedly checking schedules, the value is fewer disruptions, better planning, and more confidence in settling down.
+
+---
+# 11) Need to Find a Specific Room Without Manual Navigation
+
+**Problem Description**
+
+Users often feel overwhelmed when trying to locate a specific feature or section within the app, especially when they are in a hurry. Navigating through multiple filters, menus, and tabs to find where to report an issue or how to book a specific type of room can be tedious and unintuitive. This friction leads to users abandoning the app or failing to utilize its full range of tools because the path to the desired function is not immediately obvious.
+
+**Current alternatives**
+
+Users typically spend several minutes tapping through different icons and menus by trial and error to find what they need. Some might give up and resort to the basic search function, while others just use the app for its most visible features, missing out on more advanced tools like reporting room discrepancies or finding specialized equipment.
+
+**AndeSpace Solution & Value**
+
+AndeSpace integrates a smart chatbot where users can simply describe their needs in plain text to receive immediate guidance. Instead of navigating menus, a user can type what they are looking for and the chatbot will either explain the steps or provide a direct shortcut to that specific part of the app. The value is a significantly lower learning curve and a faster, more conversational way to interact with campus resources.
+---
+# 12) Need Help Finding a Better Room Based on Personal Habits
+
+**Problem Description**
+
+Students often have personal preferences for study environments, such as specific buildings, floor levels, or lighting, but finding these consistently is a matter of luck. Manually searching for a room that fits a unique set of comfort criteria every single day is time consuming. Without a system that remembers what the user likes, the search process remains repetitive and fails to improve over time, leading to a generic experience that doesn't account for individual student needs.
+
+**Current alternatives**
+
+Users rely on their own memory to recall which rooms they liked in the past and manually check if those specific rooms are free each time they need a spot. If their usual spots are taken, they have to start a brand new search from scratch, often settling for a room that doesn't actually meet their preferred comfort levels just to save time.
+
+**AndeSpace Solution & Value**
+
+AndeSpace uses a recommendation engine that analyzes the reservation history of the user to suggest rooms that are currently free or could be reserved in the future. By learning from past choices and user feedback, the system proactively offers high quality matches that align with the specific habits of the student. The value is a personalized campus experience where the app gets smarter with use, reducing the mental effort required to find the perfect workspace.
