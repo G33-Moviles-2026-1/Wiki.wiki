@@ -1,5 +1,6 @@
 # Empathy map 1: Teaching Assistant
 <img width="774" height="969" alt="image" src="https://github.com/user-attachments/assets/d18795f0-eb60-4e55-af66-4b2b4cea56f7" />
+
 # Empathy map 1: Wants a place to study
 <img width="774" height="969" alt="Mapas de empatia_5" src="https://github.com/user-attachments/assets/56a9a84f-af18-4cf5-96b1-bd5bcd76813a" />
 <img width="774" height="969 alt="545102443-d91986ae-3f78-4523-85fc-3e59fb83f11b" src="https://github.com/user-attachments/assets/93761105-b641-40a6-8f3a-982c589f554f" />
