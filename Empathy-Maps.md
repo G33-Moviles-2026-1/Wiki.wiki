@@ -9,7 +9,8 @@
 <img width="774" height="969" alt="545102443-d91986ae-3f78-4523-85fc-3e59fb83f11b" src="https://github.com/user-attachments/assets/6cbdcc52-a0fb-490d-aed0-5a35eed399d2" />
 
 # Empathy map 4: Wants a place to hang out
-<img width="774" height="969" alt="Mapas de empatia_2026-02-21_03-13-16" src="https://github.com/user-attachments/assets/79c987c5-a044-4819-a6b8-055798d16b25" />
+<img width="774" height="969" alt="Mapas de empatia_2026-02-21_03-13-16" src="https://github.com/user-attachments/assets/13858e55-7ddd-49e4-bad0-91ae6fdccf3e" />
+
 
 
 
