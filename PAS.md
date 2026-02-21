@@ -170,6 +170,7 @@ Users typically spend several minutes tapping through different icons and menus 
 **AndeSpace Solution & Value**
 
 AndeSpace integrates a smart chatbot where users can simply describe their needs in plain text to receive immediate guidance. Instead of navigating menus, a user can type what they are looking for and the chatbot will either explain the steps or provide a direct shortcut to that specific part of the app. The value is a significantly lower learning curve and a faster, more conversational way to interact with campus resources.
+
 ---
 # 12) Need Help Finding a Better Room Based on Personal Habits
 
