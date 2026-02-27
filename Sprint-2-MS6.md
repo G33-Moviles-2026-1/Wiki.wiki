@@ -31,7 +31,7 @@ Poppins was chosen for body text due to its geometric sans-serif structure, clea
 - <img width="35" height="35" alt="Group 6" src="https://github.com/user-attachments/assets/b66fcfeb-d4a6-4eb2-9fd0-0d388da3af89" />: Used to signify the history screen.
 - <img width="35" height="35" alt="Group 5" src="https://github.com/user-attachments/assets/b394a0cd-4502-4d40-a906-5d77799aee6e" />: Used to signify the schedule screen.
 - <img width="35" height="35" alt="image 40" src="https://github.com/user-attachments/assets/06bb30f6-be2d-4c89-a564-aefa39a77fbe" />: Used to signify the booking screen.
-### UI prototype[(https://www.figma.com/design/sbEYZSRUBIbvyqKYSDmvAa/AndeSpace?node-id=0-1&t=kvbJblNF7OlrHEKb-1)]
+### [UI prototype](https://www.figma.com/design/sbEYZSRUBIbvyqKYSDmvAa/AndeSpace?node-id=0-1&t=kvbJblNF7OlrHEKb-1)
 ### Navigational patterns
 
 We chose a content driven pattern to prioritize clarity and usability within the application. This approach ensures that navigation elements support the structure and purpose of the app without drawing attention away from the core content. By guiding users forward through content containers such as lists, cards, and actionable buttons, the interaction flow becomes intuitive and task-oriented. This decision aligns with the principle that navigation should feel natural and familiar, minimizing cognitive load and reducing the number of steps required to complete a reservation. As a result, users experience a smoother, more user-friendly flow that enhances efficiency and overall satisfaction within the booking process.
