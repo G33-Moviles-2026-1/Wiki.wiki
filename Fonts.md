@@ -1,0 +1,3 @@
+ADLaM Display was selected for headers because it is a display sans-serif typeface designed to create strong visual impact at large sizes, making it ideal for titles and key sections that require emphasis and personality.
+
+Poppins was chosen for body text due to its geometric sans-serif structure, clean letterforms, and high legibility, which make it well-suited for paragraphs and interface elements.
