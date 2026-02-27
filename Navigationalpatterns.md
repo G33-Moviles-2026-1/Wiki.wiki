@@ -1,4 +1,4 @@
 We chose a content driven pattern to prioritize clarity and usability within the application. This approach ensures that navigation elements support the structure and purpose of the app without drawing attention away from the core content. By guiding users forward through content containers such as lists, cards, and actionable buttons, the interaction flow becomes intuitive and task-oriented. This decision aligns with the principle that navigation should feel natural and familiar, minimizing cognitive load and reducing the number of steps required to complete a reservation. As a result, users experience a smoother, more user-friendly flow that enhances efficiency and overall satisfaction within the booking process.
 
 
-<img width="1000" height="500" alt="Screenshot 2026-02-26 210905" src="https://github.com/user-attachments/assets/abd305fd-df72-42e9-a22b-8ef4aea0f785" />
+<img width="800" height="400" alt="Screenshot 2026-02-26 210905" src="https://github.com/user-attachments/assets/abd305fd-df72-42e9-a22b-8ef4aea0f785" />
