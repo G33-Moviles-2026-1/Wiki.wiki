@@ -37,3 +37,14 @@ Poppins was chosen for body text due to its geometric sans-serif structure, clea
 We chose a content driven pattern to prioritize clarity and usability within the application. This approach ensures that navigation elements support the structure and purpose of the app without drawing attention away from the core content. By guiding users forward through content containers such as lists, cards, and actionable buttons, the interaction flow becomes intuitive and task-oriented. This decision aligns with the principle that navigation should feel natural and familiar, minimizing cognitive load and reducing the number of steps required to complete a reservation. As a result, users experience a smoother, more user-friendly flow that enhances efficiency and overall satisfaction within the booking process.
 
 <img width="600" height="300" alt="Screenshot 2026-02-26 210905" src="https://github.com/user-attachments/assets/abd305fd-df72-42e9-a22b-8ef4aea0f785" />
+
+### Classmates Feedback C3 MS5
+
+After showcasing the Figma Prototype to the classmates, this was the feedback they gave us:
+- The color palette feels too faded; consider using more saturated or vibrant colors.
+- Icons are too large across the app (navbar, top bar, buttons, and other components).
+- The bottom navigation bar should remove text labels and keep only icons.
+- There is too much empty space; the design feels overly minimalistic.
+- Not all UI elements need drop shadows; shadows should be used more selectively.
+- The typography should be changed to a different font.
+
