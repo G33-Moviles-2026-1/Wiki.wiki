@@ -1,8 +1,4 @@
-BQs for the sprint
-
-1) ~Which feature/flow has the highest *crash rate* (crashes per 1,000 sessions)?~
-   * ~*Screens:* All~
-   * ~*Developer:*~ 
+# BQs for the sprint:
 
 2) On which screens/actions does response time exceed the target threshold during *peak hours*?
    * *Screens:* All
@@ -16,9 +12,6 @@ BQs for the sprint
    * *Screens:* Results
    * *Developer:*
 
-5) For each room shown as available, what is its *reliability level* (e.g., Scheduled Free, User-validated, Conflicting reports) and when was it *last validated*?
-   * *Screens:* Detail
-   * *Developer:*
 
 6) For a specific room, which *verifiable utilities* does it have: *equipment* (projector/computer), *power outlets/chargers availability, **space type, **Big tables*?
    * *Screens:* Detail
@@ -26,15 +19,15 @@ BQs for the sprint
 
 7) Which *filters* (building, floor, capacity, equipment) are applied most often?
    * *Screens:* Homepage, Results
-   * *Developer:* Juanes
+   * *Developer:*
 
 8) What characteristics do the most *favorited rooms* share (building/location, capacity, equipment, proximity to frequently visited class buildings, real availability history)?
    * *Screens:* Favorites
-   * *Developer:* Cesarín
+   * *Developer:* Cesarín Avellaneda
 
 9) What is the most common way users *upload/import their schedule* (Google Calendar sync, ICS/PDF file, manual), and which method has the highest *drop-off* by step?
    * *Screens:* Schedule
-   * *Developer:* Daniel
+   * *Developer:* Daniel Ortiz
 
 10) What percentage of users rely on *Recommended Rooms* (location + gaps) vs *manual search, and which path reaches “room selected” faster (time to success*)?
    * *Screens:* Homepage, Schedule
@@ -46,7 +39,7 @@ BQs for the sprint
 
 12) Which are the most used tags (chilling, studing, teaching) in bookings (by building + time window)?
    * *Screens:* Bookings
-   * *Developer:* 
+   * *Developer:* Juanes Álvarez
 
 13) Where in the app do students spend the most time browsing?
    * *Screens:* All
