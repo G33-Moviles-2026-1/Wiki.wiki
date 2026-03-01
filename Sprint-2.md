@@ -43,7 +43,7 @@
 
 13) Where in the app do students spend the most time browsing?
    * *Screens:* All
-   * *Developer:*
+   * *Developer: Mateo Rubio Hernández
 
 14) How does the use of personalized room recommendations influence navigation efficiency and repeat usage under different contextual conditions (peak hours vs. off-peak)?
    * *Screens:* Results, Schedule
