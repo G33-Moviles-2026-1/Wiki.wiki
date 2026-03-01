@@ -6,9 +6,9 @@
 	* *SF:* Use-based
 	* *CA:* Nearby
 	* *Sensor:* GPS
-* *Daniel:*
-	* *BQ 9:* What is the most common way users *upload/import their schedule* (Google Calendar sync, ICS/PDF file, manual), and which method has the highest *drop-off* by step?
-	* *Screens:* Schedule, Login, Sign up
+* *Juan David:*
+	* *BQ 11:* Where are the demand hotspots (searches/views/intent-to-reserve) by building + time window, and how do they compare to official occupancy?
+	* *Screens:* Results, Bookings
 	* *SF:* Schedule-based
 	* *CA:* Light-Dark 
 	* *Sensor:* Light-Sensor 
