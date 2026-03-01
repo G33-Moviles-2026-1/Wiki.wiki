@@ -19,7 +19,7 @@
 
 7) Which *filters* (building, floor, capacity, equipment) are applied most often?
    * *Screens:* Homepage, Results
-   * *Developer:*
+   * *Developer:* Gabriel Aristizabal
 
 8) What characteristics do the most *favorited rooms* share (building/location, capacity, equipment, proximity to frequently visited class buildings, real availability history)?
    * *Screens:* Favorites
