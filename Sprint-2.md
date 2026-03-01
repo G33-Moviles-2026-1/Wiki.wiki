@@ -68,3 +68,6 @@ BQs for the sprint
 ## 6 CONTEXT AWARE (non-shared)
 1) Nearby filter
 2) Dark-light mode
+
+
+# [Development Flutter](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Sprint-2-Development-Flutter)
