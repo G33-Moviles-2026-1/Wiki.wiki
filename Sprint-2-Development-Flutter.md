@@ -1,7 +1,7 @@
 ## Developers
 
 * *Juanes:* 
-	* *BQ 7:* Which *filters* (building, floor, capacity, equipment) are applied most often?
+	* *BQ 12:* Which are the most used tags (chilling, studing, teaching) in bookings (by building + time window)?
 	* *Screens:* Header, Footer, Bookings, Homepage
 	* *SF:* Use-based
 	* *CA:* Nearby
