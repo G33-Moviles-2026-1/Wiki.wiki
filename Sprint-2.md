@@ -1,21 +1,8 @@
 # BQs for the sprint:
 
-2) On which screens/actions does response time exceed the target threshold during *peak hours*?
-   * *Screens:* All
-   * *Developer:*
-
-3) For a user near a building (or with approximate location), what are the *top N “Available now” rooms* ordered by *estimated walking time, including the room status **last-updated timestamp*?
-   * *Screens:* Results
-   * *Developer:*
-
 4) For a user, which *available rooms* match a specific gap based on capacity/equipment?
    * *Screens:* Results
    * *Developer:* Juan David Roa
-
-
-6) For a specific room, which *verifiable utilities* does it have: *equipment* (projector/computer), *power outlets/chargers availability, **space type, **Big tables*?
-   * *Screens:* Detail
-   * *Developer:*
 
 7) Which *filters* (building, floor, capacity, equipment) are applied most often?
    * *Screens:* Homepage, Results
@@ -29,14 +16,6 @@
    * *Screens:* Schedule
    * *Developer:* Daniel Ortiz
 
-10) What percentage of users rely on *Recommended Rooms* (location + gaps) vs *manual search, and which path reaches “room selected” faster (time to success*)?
-   * *Screens:* Homepage, Schedule
-   * *Developer:* 
-
-11) Where are the demand hotspots (searches/views/intent-to-reserve) by building + time window, and how do they compare to official occupancy?
-   * *Screens:* Results, Bookings
-   * *Developer:* 
-
 12) Which are the most used tags (chilling, studing, teaching) in bookings (by building + time window)?
    * *Screens:* Bookings
    * *Developer:* Juanes Álvarez
@@ -44,11 +23,6 @@
 13) Where in the app do students spend the most time browsing?
    * *Screens:* All
    * *Developer: Mateo Rubio
-
-14) How does the use of personalized room recommendations influence navigation efficiency and repeat usage under different contextual conditions (peak hours vs. off-peak)?
-   * *Screens:* Results, Schedule
-   * *Developer:* - 
-
 
 ## 6 SMART FEATURES (shared)
 1) Smart suggestions based on use
