@@ -10,7 +10,7 @@
 
 4) For a user, which *available rooms* match a specific gap based on capacity/equipment?
    * *Screens:* Results
-   * *Developer:*
+   * *Developer:* Juan David Roa
 
 
 6) For a specific room, which *verifiable utilities* does it have: *equipment* (projector/computer), *power outlets/chargers availability, **space type, **Big tables*?
@@ -35,7 +35,7 @@
 
 11) Where are the demand hotspots (searches/views/intent-to-reserve) by building + time window, and how do they compare to official occupancy?
    * *Screens:* Results, Bookings
-   * *Developer:* Juan David Roa
+   * *Developer:* 
 
 12) Which are the most used tags (chilling, studing, teaching) in bookings (by building + time window)?
    * *Screens:* Bookings
