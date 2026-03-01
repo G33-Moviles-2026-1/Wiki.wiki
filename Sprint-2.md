@@ -35,7 +35,7 @@
 
 11) Where are the demand hotspots (searches/views/intent-to-reserve) by building + time window, and how do they compare to official occupancy?
    * *Screens:* Results, Bookings
-   * *Developer:*
+   * *Developer:* Juan David Roa
 
 12) Which are the most used tags (chilling, studing, teaching) in bookings (by building + time window)?
    * *Screens:* Bookings
