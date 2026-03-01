@@ -12,7 +12,7 @@
 	* *SF:* Schedule-based
 	* *CA:* Light-Dark 
 	* *Sensor:* Light-Sensor 
-* *Cesarín:*
+* *Mateo:*
 	* *BQ 8:* What characteristics do the most *favorited rooms* share (building/location, capacity, equipment, proximity to frequently visited class buildings, real availability history)?
 	* *Screens:* Results, Detail, Favorites
 	* *SF:* Use-Based
