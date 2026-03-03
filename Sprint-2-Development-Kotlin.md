@@ -7,11 +7,10 @@
 	* *CA:* Nearby
 	* *Sensor:* GPS
 * *Juan David:*
-	* *BQ 11:* Where are the demand hotspots (searches/views/intent-to-reserve) by building + time window, and how do they compare to official occupancy?
-	* *Screens:* Results, Bookings
-	* *SF:* Schedule-based
-	* *CA:* Light-Dark 
-	* *Sensor:* Light-Sensor 
+	* *BQ 4:* For a user, which *available rooms* match a specific gap based on capacity/equipment?
+	* *Screens:* Results
+	* *SF:* Use-based
+	* *CA:* Nearby
 * *Mateo:*
 	* *BQ 8:* What characteristics do the most *favorited rooms* share (building/location, capacity, equipment, proximity to frequently visited class buildings, real availability history)?
 	* *Screens:* Results, Detail, Favorites
