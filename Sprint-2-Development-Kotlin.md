@@ -7,7 +7,7 @@
 	* *CA:* Nearby
 	* *Sensor:* GPS
 * *Juan David:*
-	* *BQ 4:* For a user, which *available rooms* match a specific gap based on capacity/equipment?
+	* *BQ 4:* For a user, which *available rooms* match a specific gap based on utilities?
 	* *Screens:* Results
 	* *SF:* Use-based
 	* *CA:* Nearby
