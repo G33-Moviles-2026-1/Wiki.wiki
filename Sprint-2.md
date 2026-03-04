@@ -1,6 +1,6 @@
 # BQs for the sprint:
 
-4) For a user, which *available rooms* match a specific gap based on equipment?
+4) For a user, which *available rooms* match a specific gap based on utilities?
    * *Screens:* Results
    * *Developer:* Juan David Roa
 
