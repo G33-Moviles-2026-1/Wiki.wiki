@@ -13,7 +13,7 @@
 	* *CA:* Light-Dark 
 	* *Sensor:* Light-Sensor 
 * *Cesarín:*
-	* *BQ 8:* What characteristics do the most *favorited rooms* share (building/location, capacity, equipment, proximity to frequently visited class buildings, real availability history)?
+	* *BQ 8:* For a user what are the best fitted rooms based on his usage (favorited, bookings)?
 	* *Screens:* Results, Detail, Favorites
 	* *SF:* Use-Based
 	* *CA:* Nearby
