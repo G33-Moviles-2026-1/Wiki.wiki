@@ -4,8 +4,8 @@
 	* *BQ 6:* Which filters (building, floor, capacity, equipment) are applied most often?
 	* *Screens:* Header, Footer, Bookings, Homepage
 	* *SF:* Use-based
-	* *CA:* Nearby
-	* *Sensor:* GPS
+	* *CA:* Nearby (Front)
+	* *Sensor:* Light - Dark
 * *Juan David:*
 	* *BQ 4:* For a user, which *available rooms* match a specific gap based on utilities?
 	* *Screens:* Results
