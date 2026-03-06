@@ -14,4 +14,4 @@ Nearby filter: Using the gps it gets classrooms near the position of the user.
 
 Dark-light mode: Using the light sensor the application switches between light and dark mode to improve the UX.
 
-# [Mockups](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Sprint-2-MS7/Mockups)
+# [Mockups](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Mockups)
