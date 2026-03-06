@@ -11,7 +11,6 @@
 	* *Screens:* Results
 	* *SF:* Use-based
 	* *CA:* Nearby
-        * *Auth*: Login/SignUp
 * *Mateo:*
 	* *BQ 8:* What characteristics do the most *favorited rooms* share (building/location, capacity, equipment, proximity to frequently visited class buildings, real availability history)?
 	* *Screens:* Results, Detail, Favorites
