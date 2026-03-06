@@ -3,7 +3,7 @@
 * *Gabriel:* 
 	* *BQ 6:* Which filters (building, floor, capacity, equipment) are applied most often?
 	* *Screens:* Header, Footer, Bookings, Homepage
-	* *SF:* Use-based
+	* *SF:* Use-based (Smart Suggestion)
 	* *CA:* Nearby (Front)
 	* *Sensor:* Light - Dark
 * *Juan David:*
