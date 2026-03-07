@@ -32,7 +32,7 @@
 1) GPS
 2) Light-sensor (light-dark mode)
 
-## 6 CONTEXT AWARE (non-shared)
+## 6 CONTEXT AWARE (shared)
 1) Nearby filter
 2) Dark-light mode
 
