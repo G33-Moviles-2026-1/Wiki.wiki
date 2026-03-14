@@ -13,7 +13,7 @@
 	* *CA:*  -
 	* *Auth*: Login/SignUp
 * ### *Cesarín:*
-	* *BQ 8:* What are the closest available rooms to the user?
+	* *BQ:* What are the closest available rooms to the user?
 	* *Screens:* Results, Detail, Favorites
 	* *SF:* Use-Based (Back)
 	* *CA:* Nearby 
