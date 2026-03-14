@@ -25,7 +25,7 @@
    * *Developer: Mateo Rubio
 
 ## 6 SMART FEATURES (shared)
-1) Smart suggestions based on use
+1) Rooms near me
 2) Smart suggestions based on schedule
 
 ## 6 SENSORS (non-shared)
