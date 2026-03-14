@@ -8,7 +8,7 @@
    * *Screens:* Homepage, Results
    * *Developer:* Gabriel Aristizabal
 
-8) For a user what are the best fitted rooms based on his usage (favorited, bookings)?
+8) What are the closest available rooms to the user?
    * *Screens:* Favorites
    * *Developer:* Cesarín Avellaneda
 
