@@ -13,7 +13,7 @@
 	* *CA:*  -
 	* *Auth*: Login/SignUp
 * ### *Cesarín:*
-	* *BQ 8:* For a user what are the best fitted rooms based on his usage (favorited, bookings)?
+	* *BQ 8:* What are the closest available rooms to the user?
 	* *Screens:* Results, Detail, Favorites
 	* *SF:* Use-Based (Back)
 	* *CA:* Nearby 
