@@ -19,3 +19,6 @@
 	* *SF:* Near-me (Back)
 	* *CA:* Nearby 
 	* *Sensor:* GPS
+
+![Diagrama de arquitectura Flutter](https://github.com/user-attachments/assets/5ec31cea-7a7b-4124-91a3-e01ca5d78503)
+
