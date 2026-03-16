@@ -15,7 +15,7 @@
 	* *Auth*: Login/SignUp
 * ### *Cesarín:*
 	* *BQ:* What are the closest available rooms to the user?
-	* *Screens:* Results, Detail, Favorites
+	* *Screens:* Results, Detail
 	* *SF:* Near-me (Back)
 	* *CA:* Nearby 
 	* *Sensor:* GPS
