@@ -3,7 +3,7 @@
 * ### *Juanes:* 
 	* *BQ 12:* Which are the most used tags (chilling, studing, teaching) in bookings (by building + time window)?
 	* *Screens:* Header, Footer, Bookings, Homepage
-	* *SF:* Use-based (Front)
+	* *SF:* Near-me (Front)
 	* *CA:* Nearby
 	* *Sensor:* Light - Dark
 * ### *Daniel:*
@@ -15,6 +15,6 @@
 * ### *Cesarín:*
 	* *BQ:* What are the closest available rooms to the user?
 	* *Screens:* Results, Detail, Favorites
-	* *SF:* Use-Based (Back)
+	* *SF:* Near-me (Back)
 	* *CA:* Nearby 
 	* *Sensor:* GPS
