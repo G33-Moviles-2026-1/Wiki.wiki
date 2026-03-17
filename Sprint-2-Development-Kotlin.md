@@ -1,7 +1,7 @@
 ## Developers
 
 * *Gabriel:* 
-	* *BQ 6:* Which filters (building, floor, capacity, equipment) are applied most often?
+	* *BQ 6:* Which filters (place, time, utilities, close to me) are applied most often?
 	* *Screens:* Header, Footer, Bookings, Homepage
 	* *SF:* Nearby (Smart Suggestion)
 	* *CA:* Nearby (Front)
