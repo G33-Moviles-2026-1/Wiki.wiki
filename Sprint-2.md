@@ -4,7 +4,7 @@
    * *Screens:* Results
    * *Developer:* Juan David Roa
 
-7) Which *filters* (building, floor, capacity, equipment) are applied most often?
+7) Which *filters* (place, time, utilities, close to me) are applied most often?
    * *Screens:* Homepage, Results
    * *Developer:* Gabriel Aristizabal
 
