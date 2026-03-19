@@ -12,8 +12,9 @@
 	* *SF:* Use-based
 	* *CA:* Nearby
 * *Mateo:*
-	* *BQ 8:* What characteristics do the most *favorited rooms* share (building/location, capacity, equipment, proximity to frequently visited class buildings, real availability history)?
-	* *Screens:* Results, Detail, Favorites
-	* *SF:* Use-Based
-	* *CA:* Nearby
-	* *Sensor:* GPS
+	* *BQ 13:* Where in the app do students spend the most time browsing?
+	* *Screens:* Schedule, Login, Sign up
+	* *SF:* Schedule-based (Front)
+	* *CA:* Light - dark theme
+	* *Sensor:* -
+        * *Auth:* Login/SignUp
