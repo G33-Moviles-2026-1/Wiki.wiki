@@ -17,4 +17,4 @@
 	* *SF:* Schedule-based (Front)
 	* *CA:* Light - dark theme
 	* *Sensor:* -
-        * *Auth:* Login/SignUp
+	* *Auth:* Login/SignUp
