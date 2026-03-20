@@ -11,6 +11,7 @@
 	* *Screens:* Results
 	* *SF:* Use-based
 	* *CA:* Nearby
+        * *Sensor:* GPS
 * *Mateo:*
 	* *BQ 13:* Where in the app do students spend the most time browsing?
 	* *Screens:* Schedule, Login, Sign up
