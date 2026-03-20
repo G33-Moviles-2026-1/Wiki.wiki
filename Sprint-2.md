@@ -22,7 +22,7 @@
 
 13) Where in the app do students spend the most time browsing?
    * *Screens:* All
-   * *Developer: Mateo Rubio
+   * *Developer:* Mateo Rubio
 
 ## 6 SMART FEATURES (shared)
 1) Rooms near me
