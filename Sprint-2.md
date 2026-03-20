@@ -52,7 +52,7 @@
 	* *Sensor:* Light - Dark
 * *Juan David:*
 	* *BQ 4:* For a user, which *available rooms* match a specific gap based on utilities?
-	* *Screens:* Results, DetailRoom
+	* *Screens:* Results, Room Detail
 	* *SF:* User-based
 	* *CA:* Nearby
 	* *Sensor:* GPS
