@@ -18,3 +18,8 @@
 	* *CA:* Light - dark theme
 	* *Sensor:* -
 	* *Auth:* Login/SignUp
+
+## Architecture Siagram
+
+![Diagrama de patrones](https://github.com/user-attachments/assets/4506ffca-a703-4b31-b803-409bf435c297)
+
