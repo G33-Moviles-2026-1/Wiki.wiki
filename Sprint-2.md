@@ -59,7 +59,8 @@
 * *Mateo:*
 
     * #### Part 1
-        * *BQ 13:* Where in the app do students spend the most time browsing?
+        * *Type 2 BQ:* Where in the app do students spend the most time browsing?.
+        * *Rationale: * identify most used screens on the app so they can be used to put adds and the dev team can shift the GUI to benefit that functionality or others.
     * #### Part 2
         * *A:* MVVM
         * *P:* Repository Pattern, 
