@@ -57,12 +57,6 @@
 	* *CA:* Nearby
 	* *Sensor:* GPS
 * *Mateo:*
-	* 
-	* *Screens:* Schedule, Login, Sign up
-	* *SF:* Schedule-based (Front)
-	* *CA:* Light - dark theme
-	* *Sensor:* -
-	* *Auth:* Login/SignUp
 
     * #### Part 1
         * *BQ 13:* Where in the app do students spend the most time browsing?
