@@ -7,11 +7,11 @@
 	* *CA:* Light - dark theme
 	* *Sensor:* Light sensor
 * ### *Daniel:*
-	* *BQ 9:* What is the most common way users *upload/import their schedule* (Google Calendar sync, ICS/PDF file, manual), and which method has the highest *drop-off* by step?
+	* *BQ 9:* What is the most common way users *upload/import their schedule* (ICS/PDF file, manual), and which method has the highest *drop-off* by step?
 	* *Screens:* Schedule, Login, Sign up
-	* *SF:* Schedule-based (Front)
+	* *SF:* Gap-based room recommendation with fixed weights (Front y Back)
 	* *CA:* Light - dark theme
-	* *Sensor:* -
+	* *Sensor:* N/A
 	* *Auth*: Login/SignUp
 * ### *Cesarín:*
 	* *BQ:* What are the closest available rooms to the user?
