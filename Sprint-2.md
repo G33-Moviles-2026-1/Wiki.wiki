@@ -68,7 +68,7 @@
 
 ![Diagrama de patrones2](https://github.com/user-attachments/assets/a91a8d16-d79c-4d5f-b5cc-c63d10cc9c8a)
 
-Rationalize:
+Rationale:
 
 This diagram presents a layered architecture following an MVVM pattern, organized from left to right to reflect the system’s data flow.
 
