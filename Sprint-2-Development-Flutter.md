@@ -21,10 +21,6 @@
         * *SF:* Gap-based room recommendation with fixed weights (Front y Back)
         * *Auth:* Sign Up and Login In
         * *ES:* Smart room recommendation based on the uploaded schedule (connected in the Backend)
-	
-	
-	
-	* *Auth*: Login/SignUp
 
 * ### *Cesarín:*
 	* *BQ:* What are the closest available rooms to the user?
