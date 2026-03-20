@@ -10,19 +10,19 @@
 
 8) What are the closest available rooms to the user?
    * *Screens:* Favorites
-   * *Developer:* Cesarín Avellaneda
+   * *Developer:* Cesar Avellaneda
 
 9) What is the most common way users *upload/import their schedule* (Google Calendar sync, ICS/PDF file, manual), and which method has the highest *drop-off* by step?
    * *Screens:* Schedule
    * *Developer:* Daniel Ortiz
 
 12) Which are the most used tags (chilling, studing, teaching) in bookings (by building + time window)?
-   * *Screens:* Bookings
-   * *Developer:* Juanes Álvarez
+     * *Screens:* Bookings
+     * *Developer:* Juanes Álvarez
 
 13) Where in the app do students spend the most time browsing?
-   * *Screens:* All
-   * *Developer:* Mateo Rubio
+     * *Screens:* All
+     * *Developer:* Mateo Rubio
 
 ## 6 SMART FEATURES (shared)
 1) Rooms near me
