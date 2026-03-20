@@ -7,12 +7,25 @@
 	* *CA:* Light - dark theme
 	* *Sensor:* Light sensor
 * ### *Daniel:*
+    * #### Part 1
 	* *BQ 9:* What is the most common way users *upload/import their schedule* (ICS/PDF file, manual), and which method has the highest *drop-off* by step?
-	* *Screens:* Schedule, Login, Sign up
-	* *SF:* Gap-based room recommendation with fixed weights (Front y Back)
-	* *CA:* Light - dark theme
-	* *Sensor:* N/A
+    * #### Part 2
+        * *A:* Clean Architecture 
+        * *P:* Repository Pattern, Use Case Pattern, Dependency Injection, Data Model Pattern (DTO), 
+    * #### Part 3
+        * *Screens:* Schedule (3), Login, Sign up
+    * #### Part 4
+        * *Sensor Used:* GPS for SF and Light Sensor for CA
+        * *Type 2 Question:* Which rooms should the app recommend to a user during their free schedule gaps, based on their daily behavior, preferred buildings/floors, and upcoming classes?
+        * *CA:* It detects when the phone's light level is low and switches the theme to dark mode.
+        * *SF:* Gap-based room recommendation with fixed weights (Front y Back)
+        * *Auth:* Sign Up and Login In
+        * *ES:* Smart room recommendation based on the uploaded schedule (connected in the Backend)
+	
+	
+	
 	* *Auth*: Login/SignUp
+
 * ### *Cesarín:*
 	* *BQ:* What are the closest available rooms to the user?
 	* *Screens:* Results, Detail
