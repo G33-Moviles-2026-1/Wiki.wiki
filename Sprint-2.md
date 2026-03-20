@@ -27,7 +27,7 @@
 
 * ### *Cesarín:*
     * #### Part 1
-        * *Type 2 Question:* What are the closest available rooms to the user?
+        * *Type 2 Question:* For a user near a building (or with approximate location), what are the top N “Available now” rooms ordered by estimated walking time, including the room status last-updated timestamp?
     * #### Part 2
         * *A:* Clean Architecture 
         * *P:* Repository Pattern, Use Case Pattern, Dependency Injection, Data Model Pattern (DTO).
