@@ -59,7 +59,7 @@
 * *Mateo:*
 
     * #### Part 1
-        * *Type 2 BQ:* Where in the app do students spend the most time browsing?.
+        * *Type 3 BQ:* Where in the app do students spend the most time browsing?.
         * *Rationale:* identify most used screens on the app so they can be used to put adds and the dev team can shift the GUI to benefit that functionality or others.
     * #### Part 2
         * *A:* MVVM
@@ -67,9 +67,7 @@
     * #### Part 3
         * *Screens:* Upload your Schedule, View your Schedule, Login, Sign up
     * #### Part 4
-        * *Type 2 Question:* Which rooms shown in the results page are available based on the user schedule?
         * *CA:* It detects when the phone's light level is low and switches the theme to dark mode.
-        * *SF:* Labeling Rooms availability for a user based on their schedule 
         * *Auth:* Sign Up and Login In (Backend and Front)
 
 ## Architecture Diagram
