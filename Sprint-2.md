@@ -57,12 +57,25 @@
 	* *CA:* Nearby
 	* *Sensor:* GPS
 * *Mateo:*
-	* *BQ 13:* Where in the app do students spend the most time browsing?
+	* 
 	* *Screens:* Schedule, Login, Sign up
 	* *SF:* Schedule-based (Front)
 	* *CA:* Light - dark theme
 	* *Sensor:* -
 	* *Auth:* Login/SignUp
+
+    * #### Part 1
+        * *BQ 13:* Where in the app do students spend the most time browsing?
+    * #### Part 2
+        * *A:* MVVM
+        * *P:* Repository Pattern, 
+    * #### Part 3
+        * *Screens:* Upload your Schedule, View your Schedule, Login, Sign up
+    * #### Part 4
+        * *Type 2 Question:* Which rooms shown in the results page are available based on the user schedule?
+        * *CA:* It detects when the phone's light level is low and switches the theme to dark mode.
+        * *SF:* Labeling Rooms availability for a user based on their schedule 
+        * *Auth:* Sign Up and Login In (Backend and Front)
 
 ## Architecture Diagram
 
