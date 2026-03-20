@@ -22,5 +22,16 @@
 
 ## Architecture Siagram
 
-![Diagrama de patrones](https://github.com/user-attachments/assets/4506ffca-a703-4b31-b803-409bf435c297)
+![Diagrama de patrones2](https://github.com/user-attachments/assets/a91a8d16-d79c-4d5f-b5cc-c63d10cc9c8a)
 
+Rationalize:
+
+This diagram presents a layered architecture following an MVVM pattern, organized from left to right to reflect the system’s data flow.
+
+On the left, the Presentation Layer contains the UI components (Screens) and their corresponding ViewModels. Screens handle user interaction, while ViewModels manage UI state and delegate operations, ensuring a clear separation between interface and logic.
+
+Moving to the center, the Data Access Layer is represented by the AppRepository, which implements the Repository pattern. This component acts as a single source of truth, centralizing data operations and decoupling the ViewModels from data sources.
+
+On the right, the Infrastructure layer provides external services and shared resources through Singleton components such as the NetworkModule and AnalyticsSessionManager. The ApiService (via Retrofit) handles communication with external APIs.
+
+The overall flow goes from Screens → ViewModels → Repository → Infrastructure services, with responses propagating back in the opposite direction. This structure ensures low coupling, clear responsibility separation, and maintainability.
