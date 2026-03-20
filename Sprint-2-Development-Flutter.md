@@ -15,7 +15,7 @@
     * #### Part 3
         * *Screens:* Schedule (3), Login, Sign up
     * #### Part 4
-        * *Sensor Used:* GPS for SF and Light Sensor for CA
+        * *Sensor Used:* Light Sensor for CA
         * *Type 2 Question:* Which rooms should the app recommend to a user during their free schedule gaps, based on their daily behavior, preferred buildings/floors, and upcoming classes?
         * *CA:* It detects when the phone's light level is low and switches the theme to dark mode.
         * *SF:* Gap-based room recommendation with fixed weights (Front y Back)
@@ -23,11 +23,18 @@
         * *ES:* Smart room recommendation based on the uploaded schedule (connected in the Backend)
 
 * ### *Cesarín:*
-	* *BQ:* What are the closest available rooms to the user?
-	* *Screens:* Results, Detail
-	* *SF:* Near-me (Back)
-	* *CA:* Nearby 
-	* *Sensor:* GPS
+    * #### Part 1
+        * *Type 2 Question:* What are the closest available rooms to the user?
+    * #### Part 2
+        * *A:* Clean Architecture 
+        * *P:* Repository Pattern, Use Case Pattern, Dependency Injection, Data Model Pattern (DTO).
+    * #### Part 3
+        * *Screens:* Room Detail, Search Results.
+    * #### Part 4
+        * *Sensor Used:* GPS for SF and CA.
+        * *CA:* Recomends Based on the current location of the user.
+        * *SF:* Location based recomendations on nearby rooms (backend development of the navigation graph and dijkstra)
+        * *ES:* Smart room recommendation based on the uploaded schedule (connected in the Backend)
 
 ![Diagrama de arquitectura Flutter](https://github.com/user-attachments/assets/5ec31cea-7a7b-4124-91a3-e01ca5d78503)
 
