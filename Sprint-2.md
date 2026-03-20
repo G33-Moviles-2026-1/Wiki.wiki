@@ -41,7 +41,4 @@
 
 ![Diagrama de arquitectura Flutter](https://github.com/user-attachments/assets/5ec31cea-7a7b-4124-91a3-e01ca5d78503)
 
-
-
-# [Development Flutter](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Sprint-2-Development-Flutter)
 # [Development Kotlin](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Sprint-2-Development-Kotlin)
