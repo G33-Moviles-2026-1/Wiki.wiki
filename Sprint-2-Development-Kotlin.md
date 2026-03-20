@@ -9,9 +9,9 @@
 * *Juan David:*
 	* *BQ 4:* For a user, which *available rooms* match a specific gap based on utilities?
 	* *Screens:* Results
-	* *SF:* Use-based
+	* *SF:* User-based
 	* *CA:* Nearby
-        * *Sensor:* GPS
+	* *Sensor:* GPS
 * *Mateo:*
 	* *BQ 13:* Where in the app do students spend the most time browsing?
 	* *Screens:* Schedule, Login, Sign up
