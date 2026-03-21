@@ -111,7 +111,7 @@
 
 ## Architecture Diagram
 
-![Diagrama de patrones2](https://github.com/user-attachments/assets/a91a8d16-d79c-4d5f-b5cc-c63d10cc9c8a)
+![Diagrama de patrones](https://github.com/user-attachments/assets/30359997-eb0e-4093-bdc3-f92df53a5306)
 
 Rationale:
 
