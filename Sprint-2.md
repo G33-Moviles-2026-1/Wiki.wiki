@@ -54,21 +54,21 @@
 
 ![Diagrama de arquitectura Flutter](https://github.com/user-attachments/assets/5ec31cea-7a7b-4124-91a3-e01ca5d78503)
 
-1. Clean Architecture + Feature-First
-    - Clean Architecture (Vertical): Divides the code into Presentation (UI/Controllers), Domain (Pure Logic/Contracts), and Data (Infrastructure/API). The golden rule is independence: the business logic remains decoupled from the framework and external tools.
+**1. Clean Architecture + Feature-First**
+- Clean Architecture (Vertical): Divides the code into Presentation (UI/Controllers), Domain (Pure Logic/Contracts), and Data (Infrastructure/API). The golden rule is independence: the business logic remains decoupled from the framework and external tools.
 
-    - Feature-First (Horizontal): Organizes the project by functionality (auth, rooms, bookings). Each feature acts as a "mini-project" containing its own Clean Architecture layers.
+- Feature-First (Horizontal): Organizes the project by functionality (auth, rooms, bookings). Each feature acts as a "mini-project" containing its own Clean Architecture layers.
 
-2. Design Patterns in AndeSpace
-    - Repository Pattern: Acts as a mediator. The Domain requests data through an interface (contract), and the Data layer decides whether it comes from Dio (Backend) or a local cache. This allows changing the data source without affecting the UI.
+**2. Design Patterns**
+- Repository Pattern: Acts as a mediator. The Domain requests data through an interface (contract), and the Data layer decides whether it comes from Dio (Backend) or a local cache. This allows changing the data source without affecting the UI.
 
-    - Use Cases (Interactors): Represent a single business action (e.g., SearchRooms). They prevent controllers from becoming bloated with logic, allowing the same action to be reused across different parts of the app.
+- Use Cases (Interactors): Represent a single business action (e.g., SearchRooms). They prevent controllers from becoming bloated with logic, allowing the same action to be reused across different parts of the app.
 
-    - Dependency Injection (DI): Implemented via Riverpod. Classes do not manually instantiate their dependencies; they receive them. This enables injecting mock versions for testing or global services (like Analytics or Session) in a clean, centralized way.
+- Dependency Injection (DI): Implemented via Riverpod. Classes do not manually instantiate their dependencies; they receive them. This enables injecting mock versions for testing or global services (like Analytics or Session) in a clean, centralized way.
 
-    - StateNotifier (Controller): Manages the UI state in a reactive and immutable manner. The controller receives user events, triggers the Use Case, and emits a new state that the UI redraws automatically.
+- StateNotifier (Controller): Manages the UI state in a reactive and immutable manner. The controller receives user events, triggers the Use Case, and emits a new state that the UI redraws automatically.
 
-    - Data Transfer Object (DTO): Classes within the Data layer that map raw JSON from the backend. They are then mapped into Entities before reaching the Domain to ensure the business logic only handles validated, typed data.
+- Data Transfer Object (DTO): Classes within the Data layer that map raw JSON from the backend. They are then mapped into Entities before reaching the Domain to ensure the business logic only handles validated, typed data.
 
 # Development Kotlin:
 ## Developers
