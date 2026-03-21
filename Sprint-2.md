@@ -4,7 +4,7 @@
 
 * ### *Juanes:* 
     * #### Part 1
-        * *Type 4 Question:* * Which are the most used tags (chilling, studing, teaching) in bookings (by building + time window)?
+        * *Type 4 Question:* Which are the most used tags (chilling, studing, teaching) in bookings (by building + time window)?
         * *Rationale:* identify the common ways in which the rooms are being used.
     * #### Part 2
         * *A:* Clean Architecture 
@@ -19,7 +19,7 @@
 
 * ### *Daniel:*
     * #### Part 1
-        * *BQ 9:* What is the most common way users *upload/import their schedule* (ICS/PDF file, manual), and which method has the highest *drop-off* by step?
+        * *BQ 9:* What is the most common way users *upload/import their schedule* (ICS file, manual), and which method has the highest *drop-off* by step?
     * #### Part 2
         * *A:* Clean Architecture 
         * *P:* Repository Pattern, Use Case Pattern, Dependency Injection, Data Model Pattern (DTO), 
