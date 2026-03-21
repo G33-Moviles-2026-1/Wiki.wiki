@@ -214,4 +214,4 @@ Even with these trade-offs, the solution is valid for the project because it sup
 
 ## Analytics Pipeline Diagram
 
-<img width="2569" height="2146" alt="mermaid-diagram" src="https://github.com/user-attachments/assets/954f764f-24d9-4555-bd07-62f3169ea3d1" />
+<img alt="mermaid-diagram" src="https://github.com/user-attachments/assets/954f764f-24d9-4555-bd07-62f3169ea3d1" />
