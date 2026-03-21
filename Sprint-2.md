@@ -54,7 +54,7 @@
     * #### Part 3
         * *Screens:* Header, Footer, Bookings, Homepage.
     * #### Part 4
-        * *Sensor Used:* GPS for CA and Light – Dark for SF.
+        * *Sensor Used:* GPS for CA and Light – Dark inplemented in Kotlin.
         * *CA:* Recomends Based on the current location of the user.
         * *SF:* Location based recomendations on nearby rooms (frontend in kotlin)
 
