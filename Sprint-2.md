@@ -50,7 +50,7 @@
         * *Rationale:* simplify UI (defaults, quick filters) and reduce taps when users are in a rush.
     * #### Part 2
         * *A:* MVVM
-        * *P:* Singleton
+        * *P:* Repository Pattern
     * #### Part 3
         * *Screens:* Header, Footer, Bookings, Homepage.
     * #### Part 4
@@ -71,7 +71,7 @@
         * *Rationale:* identify most used screens on the app so they can be used to put adds and the dev team can shift the GUI to benefit that functionality or others.
     * #### Part 2
         * *A:* MVVM
-        * *P:* Repository Pattern, 
+        * *P:* Singleton Pattern
     * #### Part 3
         * *Screens:* Upload your Schedule, View your Schedule, Login, Sign up
     * #### Part 4
@@ -93,3 +93,11 @@ Moving to the center, the Data Access Layer is represented by the AppRepository,
 On the right, the Infrastructure layer provides external services and shared resources through Singleton components such as the NetworkModule and AnalyticsSessionManager. The ApiService (via Retrofit) handles communication with external APIs.
 
 The overall flow goes from Screens → ViewModels → Repository → Infrastructure services, with responses propagating back in the opposite direction. This structure ensures low coupling, clear responsibility separation, and maintainability.
+
+* MVVM (Model-View-ViewModel): We used it because it’s the standard architectural pattern for Kotlin. It’s used to separate UI from business logic, improving testability and lifecycle management in Android.
+
+* Repository Pattern: Centralizes data access and abstracts data sources, enabling cleaner architecture and easier maintenance. For example, AppRepository talks to NetworkModule.apiService so ViewModels can call things like login, search rooms, bookings, and analytics without dealing with HTTP directly.
+
+* Singleton: Ensures a single shared instance for global resources, reducing overhead and maintaining consistency. For example, NetworkModule, so the app uses one API client.
+
+* Observer Pattern: Enables reactive UI updates by allowing ViewModels to notify the UI automatically when data changes. For example, StateFlow in the ViewModel and the screen observing it to update what you see without manual refresh.
