@@ -48,7 +48,7 @@
         * *SF:* Location based recomendations on nearby rooms (backend development of the navigation graph and dijkstra)
         * *ES:* Smart room recommendation based on the uploaded schedule (connected in the Backend)
 
-***
+
 
 ## Architectural Design and Patterns - Flutter
 
@@ -69,6 +69,8 @@
 - StateNotifier (Controller): Manages the UI state in a reactive and immutable manner. The controller receives user events, triggers the Use Case, and emits a new state that the UI redraws automatically.
 
 - Data Transfer Object (DTO): Classes within the Data layer that map raw JSON from the backend. They are then mapped into Entities before reaching the Domain to ensure the business logic only handles validated, typed data.
+
+***
 
 # Development Kotlin:
 ## Developers
