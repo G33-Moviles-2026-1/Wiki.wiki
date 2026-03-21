@@ -14,7 +14,7 @@
     * #### Part 4
         * *Sensors:* Used: GPS for CA / Inplemented: Light – Dark in Flutter.
         * *CA:* Recomends Based on the current location of the user.
-        * *SF:* Location based recomendations on nearby rooms (frontend in kotlin)
+        * *SF:* Location based recomendations on nearby rooms (frontend in flutter)
 
 
 * ### *Daniel:*
