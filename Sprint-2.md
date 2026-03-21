@@ -45,7 +45,7 @@
 ## Developers
 
 * *Gabriel:* 
-* #### Part 1
+    * #### Part 1
         * *Type 3 Question:* Which filters (place, time, utilities, close to me) are applied most often?
         * *Rationale:* simplify UI (defaults, quick filters) and reduce taps when users are in a rush.
     * #### Part 2
