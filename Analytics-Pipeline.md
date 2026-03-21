@@ -214,21 +214,4 @@ Even with these trade-offs, the solution is valid for the project because it sup
 
 ## Analytics Pipeline Diagram
 
-```mermaid
-flowchart LR
-    A[Mobile App] -->|POST /analytics/events| B[FastAPI Backend]
-    B --> C[(PostgreSQL Operational Database)]
-
-    C --> D[Analytics Aggregation Logic in Backend]
-    D --> E[GET /analytics/screen-time-stats]
-    D --> F[GET /analytics/events?event_name=...]
-    D --> G[GET /analytics/schedule-import-funnel]
-
-    E --> H[Power BI]
-    F --> H
-    G --> H
-
-    H --> I[Screen Time Dashboard]
-    H --> J[Filters Usage Dashboard]
-    H --> K[Booking Tags Dashboard]
-    H --> L[Schedule Import Funnel Dashboard]
+<img width="2569" height="2146" alt="mermaid-diagram" src="https://github.com/user-attachments/assets/954f764f-24d9-4555-bd07-62f3169ea3d1" />
