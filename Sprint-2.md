@@ -7,7 +7,7 @@
         * *Type 4 Question:* * Which are the most used tags (chilling, studing, teaching) in bookings (by building + time window)?
         * *Rationale:* identify the common ways in which the rooms are being used.
     * #### Part 2
-        * *A:* MVVM
+        * *A:* Clean Architecture 
         * *P:* Repository Pattern, Use Case Pattern, Dependency Injection, Data Model Pattern (DTO), 
     * #### Part 3
         * *Screens:* Header, Footer, Bookings, Homepage.
