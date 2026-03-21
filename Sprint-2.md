@@ -125,3 +125,6 @@ The overall flow goes from Screens → ViewModels → Repository → Infrastruct
 * Singleton: Ensures a single shared instance for global resources, reducing overhead and maintaining consistency. For example, NetworkModule, so the app uses one API client.
 
 * Observer Pattern: Enables reactive UI updates by allowing ViewModels to notify the UI automatically when data changes. For example, StateFlow in the ViewModel and the screen observing it to update what you see without manual refresh.
+
+# Ethics Video
+To watch this [video](https://uniandes-my.sharepoint.com/:v:/g/personal/m_rubioh_uniandes_edu_co/IQBh300dd_M-QKKR2sHcZp5DARNvtq7VgZ9qmufDTXX5Ck8?e=SbsLuz&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D) you have to be authenticated with an Uniandes account 
