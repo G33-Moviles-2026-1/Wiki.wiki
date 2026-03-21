@@ -45,11 +45,19 @@
 ## Developers
 
 * *Gabriel:* 
-	* *BQ 6:* Which filters (place, time, utilities, close to me) are applied most often?
-	* *Screens:* Header, Footer, Bookings, Homepage
-	* *SF:* Nearby (Smart Suggestion)
-	* *CA:* Nearby (Front)
-	* *Sensor:* Light - Dark
+* #### Part 1
+        * *Type 3 Question:* Which filters (place, time, utilities, close to me) are applied most often?
+        * *Rationale:* simplify UI (defaults, quick filters) and reduce taps when users are in a rush.
+    * #### Part 2
+        * *A:* MVVM
+        * *P:* Singleton
+    * #### Part 3
+        * *Screens:* Header, Footer, Bookings, Homepage.
+    * #### Part 4
+        * *Sensor Used:* GPS for CA and Light – Dark for SF.
+        * *CA:* Recomends Based on the current location of the user.
+        * *SF:* Location based recomendations on nearby rooms (frontend in kotlin)
+
 * *Juan David:*
 	* *BQ 4:* For a user, which *available rooms* match a specific gap based on utilities?
 	* *Screens:* Results, Room Detail
