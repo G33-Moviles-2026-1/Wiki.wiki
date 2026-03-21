@@ -20,6 +20,9 @@
 * ### *Daniel:*
     * #### Part 1
         * *BQ 9:* What is the most common way users *upload/import their schedule* (ICS file, manual), and which method has the highest *drop-off* by step?
+        * **Rationale:** Invest in the winning method and remove friction in the losing one (permissions, formats, UX).
+
+
     * #### Part 2
         * *A:* Clean Architecture 
         * *P:* Repository Pattern, Use Case Pattern, Dependency Injection, Data Model Pattern (DTO), 
