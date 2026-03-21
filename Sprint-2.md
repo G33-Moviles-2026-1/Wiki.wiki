@@ -3,11 +3,19 @@
 ## Developers
 
 * ### *Juanes:* 
-	* *BQ 12:* Which are the most used tags (chilling, studing, teaching) in bookings (by building + time window)?
-	* *Screens:* Header, Footer, Bookings, Homepage
-	* *SF:* Near-me (Front)
-	* *CA:* Light - dark theme
-	* *Sensor:* Light sensor
+    * #### Part 1
+        * *Type 4 Question:* * Which are the most used tags (chilling, studing, teaching) in bookings (by building + time window)?
+        * *Rationale:* identify the common ways in which the rooms are being used.
+    * #### Part 2
+        * *A:* MVVM
+        * *P:* Repository Pattern, Use Case Pattern, Dependency Injection, Data Model Pattern (DTO), 
+    * #### Part 3
+        * *Screens:* Header, Footer, Bookings, Homepage.
+    * #### Part 4
+        * *Sensors:* Used: GPS for CA / Inplemented: Light – Dark in Kotlin.
+        * *CA:* Recomends Based on the current location of the user.
+        * *SF:* Location based recomendations on nearby rooms (frontend in kotlin)
+
 
 * ### *Daniel:*
     * #### Part 1
