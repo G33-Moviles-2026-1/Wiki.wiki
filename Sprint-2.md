@@ -90,13 +90,20 @@
         * *SF:* Location based recomendations on nearby rooms (frontend in kotlin)
 
 * *Juan David:*
-	* *BQ 4:* For a user, which *available rooms* match a specific gap based on utilities?
-	* *Screens:* Results, Room Detail
-	* *SF:* User-based
-	* *CA:* Nearby
-	* *Sensor:* GPS
-* *Mateo:*
+	* #### Part 1
+        * *Type 2 BQ:* Where in the app do students spend the most time browsing?.
+        * *Rationale:* identify which available rooms satisfy a user’s specific time gap and required utilities to speed up decision-making.
+    * #### Part 2
+        * *A:* MVVM
+        * *P:* Repository Pattern
+    * #### Part 3
+        * *Screens:* Results, Room Detail
+    * #### Part 4
+        * *Sensors:* GPS for CA
+        * *CA:* Nearby recommendations
+        * *SF:* User-based recommendations
 
+* *Mateo:*
     * #### Part 1
         * *Type 3 BQ:* Where in the app do students spend the most time browsing?.
         * *Rationale:* identify most used screens on the app so they can be used to put adds and the dev team can shift the GUI to benefit that functionality or others.
