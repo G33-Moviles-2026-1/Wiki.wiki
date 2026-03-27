@@ -13,7 +13,7 @@
 - Documentation and deliverables can be found on the Wiki: https://github.com/G33-Moviles-2026-1/Wiki
 - The product backlog can be found in the Kanban board, which applies for all repos: https://github.com/orgs/G33-Moviles-2026-1/projects/1
 - Repo for Flutter development: https://github.com/G33-Moviles-2026-1/andespace_flutter
-- Repo for Kotlin development: 
+- Repo for Kotlin development: https://github.com/G33-Moviles-2026-1/G33-Kotlin-Moviles-2026-1.git
 
 -----
 
