@@ -40,10 +40,10 @@ Cesar: type 2: Given a location and a room what is the path to get to that room?
 
 Juanes:
 
-Daniel:
+Daniel: type 2: What are the recommended empty rooms for an specific user?
 
 Roa: type 2: Given a location and a room what is the path to get to that room?
 
-Mateo:
+Mateo: type 2: What are the recommended empty rooms for an specific user?
 
 Gabriel:
