@@ -27,7 +27,7 @@ Guardar el detalle de los salones. (Mateo y Daniel)
 
 # Cosas a Implementar y su razón:
 
-Favoritos (Pantalla) -> BQ tipo 4 (Cuales son los salones mas favoritos entre todos los estudiantes?) (Gabriel y Juanes)
+Favoritos (Pantalla) -> BQ tipo 4 (Cuales son los salones mas favoritos entre todos los estudiantes?) (Gabriel y Juanes se la tienen que pelear)
 
 User Based Recomendations (Filtro) -> BQ tipo 2 & Smart Feature. (Daniel y Mateo)
 
