@@ -14,7 +14,8 @@
 - The product backlog can be found in the Kanban board, which applies for all repos: https://github.com/orgs/G33-Moviles-2026-1/projects
 - Repo for Flutter development: https://github.com/G33-Moviles-2026-1/G33-Flutter-Moviles-2026-1.git
 - Repo for Kotlin development: https://github.com/G33-Moviles-2026-1/G33-Kotlin-Moviles-2026-1.git
-- Backend in Render: https://g33-backend-moviles-2026-1.onrender.com
+- Repo for Backend development: https://github.com/G33-Moviles-2026-1/G33-Backend-Moviles-2026-1.git
+- Backend deploy in Render: https://g33-backend-moviles-2026-1.onrender.com
 
 -----
 
