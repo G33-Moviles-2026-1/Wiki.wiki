@@ -34,9 +34,9 @@ User Based Recomendations (Filtro) -> BQ tipo 2 & Smart Feature. (Daniel y Mateo
 Near me + instrucciones de navegación -> BQ tipo 2 + Instrucciones de navegación. Cesar y Roa
 
 # Revisar:
-Implementar Report Room
-Implemetar Google Calender
-Implementar las BQ's del otro subgrupo
+- Implementar Report Room
+- Implemetar Google Calender
+- Implementar las BQ's del otro subgrupo
 
 # BQs:
 
