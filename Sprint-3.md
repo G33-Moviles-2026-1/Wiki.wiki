@@ -12,9 +12,9 @@ Bookings Activos del Usuario. (Cesar y Roa)
 
 Búsqueda de salones (Se guarde la query y se mande cuando se recupera conexión) (Cesar y Roa)
 
-Sign In y Login (Daniel y Mateo)
+Sign In, Login y 3 pantallas de Schedule (Daniel y Mateo)
 
-Eventos de analítica (se mandan apenas se recupera conexion) (Juanes y Gabriel)
+Eventos de analítica [Near By and Schedule](se mandan apenas se recupera conexion) (Juanes y Gabriel)
 
 
 # Caching:
@@ -23,7 +23,7 @@ Instrucciones de navegación que escoge el usuario de los últimos 2 salones. (C
 
 Guardar los últimos resultados de buscar salones (Paginación). (Gabriel y Juanes)
 
-Guardar el detalle de los salones. (Mateo y Daniel)
+Guardar el detalle de los salones. Guardar el Usuario. Guardar los Ultimos Resultados Schedule Based Recomendation (Mateo y Daniel)
 
 # Cosas a Implementar y su razón:
 
@@ -33,6 +33,10 @@ User Based Recomendations (Filtro) -> BQ tipo 2 & Smart Feature. (Daniel y Mateo
 
 Near me + instrucciones de navegación -> BQ tipo 2 + Instrucciones de navegación. Cesar y Roa
 
+# Revisar:
+Implementar Report Room
+Implemetar Google Calender
+Implementar las BQ's del otro subgrupo
 
 # BQs:
 
