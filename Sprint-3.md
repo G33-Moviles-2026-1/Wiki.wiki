@@ -51,3 +51,5 @@ Roa: type 2: Given a location and a room what is the path to get to that room?
 Mateo: type 2: What are the recommended empty rooms for an specific user?
 
 Gabriel: What are the most favorited rooms by the users?*
+
+# [Kotlin Deliverable](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Kotlin-Deliverable)
