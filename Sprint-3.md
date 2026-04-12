@@ -1,3 +1,5 @@
+# List of all Features Implemented(Sprint 2 and Sprint 3):
+
 # Local Storage:
 
 Datos de los salones favoritos (Toca implementar favoritos). (Juanes y Gabriel)
