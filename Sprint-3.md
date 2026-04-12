@@ -1,4 +1,4 @@
-# List of all Features Implemented(Sprint 2 and Sprint 3):
+# List of all Features Implemented (Sprint 2 and Sprint 3):
 
 # Local Storage:
 
