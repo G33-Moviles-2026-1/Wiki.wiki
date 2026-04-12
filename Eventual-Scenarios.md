@@ -1,3 +1,4 @@
+
 # Before reading Eventual Connectivity Scenarios:
 * Please check the [List of Connectivity Antipatterns](https://github.com/G33-Moviles-2026-1/Wiki/wiki/List-Connectivity-Antipatterns) numeration while reading the connectivity scenarios
 * Please take into account the Caching Retrieving Strategy Options while reading the connectivity scenarios:
@@ -27,3 +28,10 @@
 | Caching and retrieving strategy | Network falling back to cache. The app intercepts incoming cookies from successful network responses and saves them. For outgoing requests, it loads them from the cache to attach to the HTTP headers. On startup, it relies on the cached token to maintain the "logged in" state if network validation times out. |
 | Storage type | App Preferences (implemented via Android Preferences DataStore). The cache is also loaded into Cache RAM during runtime for immediate, non-blocking retrieval. |
 | Stored data type | Non-Relational Data / Key-value pairs (the session cookie saved as a formatted string). |
+
+# Borrar esto apenas esté bien descrito:
+Búsqueda de salones (Se guarde la query y se mande cuando se recupera conexión) (Cesar y Roa)
+
+Sign In, Login y 3 pantallas de Schedule (Daniel y Mateo)
+
+Eventos de analítica [Near By and Schedule](se mandan apenas se recupera conexion) (Juanes y Gabriel)
