@@ -28,6 +28,15 @@
 | Caching and retrieving strategy | 5 |
 | Storage type | 1.e |
 | Stored data type | Key-value pairs <string, string> |
+
+| Title | Network falling back to cache for Weekly Schedule |
+| :--- | :--- |
+| Event description | The user navigates to the Schedule screen to view their weekly timetable while the device lacks an active internet connection. |
+| System response | The app attempts to fetch the requested week schedule from the backend server. If the request fails due to a network error or timeout, the app falls back to the local cache. It attempts to load the exact date requested, falling back to the current week, or finally the most recently saved schedule. A snackbar informs the user they are viewing stored information. |
+| Possible antipatterns | • 4.3: Kicking the user to the upload schedule screen because the exact requested date was not in the cache instead of showing a previously saved week.<br>• 3.3: Treating a network timeout as an authentication error and telling the user their session expired.<br>• 5.4: Displaying the cached schedule without showing the snackbar alert leaving the user unaware that the network request failed and the data might be outdated. |
+| Caching and retrieving strategy | 3 |
+| Storage type | 1.e |
+| Stored data type | Non-Relational Data / Key-value pairs, the weekly schedule data object saved locally. |
 # Reunión (Borrar apenas se pueda) :
 Búsqueda de salones (Se guarde la query y se mande cuando se recupera conexión) (Cesar y Roa)
 
