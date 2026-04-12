@@ -37,9 +37,3 @@
 | Caching and retrieving strategy | 3 |
 | Storage type | 1.e |
 | Stored data type | Non-Relational Data / Key-value pairs, the weekly schedule data object saved locally. |
-# Reunión (Borrar apenas se pueda) :
-Búsqueda de salones (Se guarde la query y se mande cuando se recupera conexión) (Cesar y Roa)
-
-Sign In, Login y 3 pantallas de Schedule (Daniel y Mateo)
-
-Eventos de analítica [Near By and Schedule](se mandan apenas se recupera conexion) (Juanes y Gabriel)
