@@ -8,7 +8,7 @@ Bookings Activos del Usuario. (Cesar y Roa)
 
 
 
-# Eventual Conectivity Scenarios:
+# [Eventual Conectivity Scenarios](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Eventual%E2%80%90Scenarios)
 
 Búsqueda de salones (Se guarde la query y se mande cuando se recupera conexión) (Cesar y Roa)
 
