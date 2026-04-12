@@ -15,6 +15,25 @@
 | **Type 1** | What are the most favorited rooms by the users? | — | Gabriel |
 | — | *Pending Assignment* | Juanes | — |
 
+# Caching Strategies
+
+* Instrucciones de navegación que escoge el usuario de los últimos 2 salones. (Cesar y Roa)
+
+* Guardar los últimos resultados de buscar salones (Paginación). (Gabriel y Juanes)
+
+* Guardar el detalle de los salones. Guardar el Usuario. Guardar los Ultimos Resultados Schedule Based Recomendation (Mateo y Daniel)
+
+* Gabriel: Network-first with in-memory page cache. Each page of results returned by the backend is stored in an in-memory map keyed by page number so it can be reused when paging or shown when the request fails and the search parameters are unchanged.
+
+# Local Storage Strategies
+
+* Gabriel: DataStore Preferences. The app uses DataStore Preferences with a single JSON blob (via Gson) because it is enough to persist the room list in a simple, stable way across sessions without a relational database.
+
+# Eventual Conectivity Strategies
+
+* Gabriel: Memory Queue. Events that cannot be sent are held in an in-memory queue and retried when the system reports that a network with Internet is available through a NetworkCallback.
+[Eventual Conectivity Scenarios](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Eventual-Scenarios)
+
 # Local Storage:
 
 Datos de los salones favoritos (Toca implementar favoritos). (Juanes y Gabriel)
@@ -23,16 +42,5 @@ Horario del Usuario. (Mateo y Daniel)
 
 Bookings Activos del Usuario. (Cesar y Roa)
 
-# [Eventual Conectivity Scenarios](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Eventual-Scenarios)
-
-# Caching:
-
-Instrucciones de navegación que escoge el usuario de los últimos 2 salones. (Cesar y Roa)
-
-Guardar los últimos resultados de buscar salones (Paginación). (Gabriel y Juanes)
-
-Guardar el detalle de los salones. Guardar el Usuario. Guardar los Ultimos Resultados Schedule Based Recomendation (Mateo y Daniel)
-
-# Cosas a Implementar y su razón:
 
 # [Kotlin Deliverable](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Kotlin-Deliverable)
