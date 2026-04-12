@@ -1,4 +1,4 @@
-Based on the [Book's chapter 10](https://se4ma.gitbook.io/book/chapter10/general-approach#id-3.-non-informative-message), these are the antipatterns numbered used to describe connectivity scenarios:
+Based on the [Book's chapter 10](https://se4ma.gitbook.io/book/chapter10/general-approach#id-3.-non-informative-message), these are the antipatterns used to describe connectivity scenarios:
 ## [1. Blocked Application](https://www.google.com/search?q=https://se4ma.gitbook.io/book/chapter10/general-approach%23id-1.-blocked-application)
 
 The app becomes unresponsive due to a connectivity problem. The UI locks up, ignoring user commands, and either forces a restart or requires a long wait.
