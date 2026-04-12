@@ -8,10 +8,10 @@
 > 6. Generic fallback
 * Remember the Storage Options numeration while reading the connectivity scenarios:
 
-| 1. Android  | 2. Flutter |
-|-------|-----|
-| a. Shared Preferences | a. SQLite |
-| b. Room   | b. Cache Manager |
-| c. SQLite | c. Other |
-| d. Files | NA |
-| e. Other | NA | 
+> | 1. Android  | 2. Flutter |
+> |-------|-----|
+> | a. Shared Preferences | a. SQLite |
+> | b. Room   | b. Cache Manager |
+> | c. SQLite | c. Other |
+> | d. Files | NA |
+> | e. Other | NA | 
