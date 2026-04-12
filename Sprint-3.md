@@ -6,8 +6,6 @@ Horario del Usuario. (Mateo y Daniel)
 
 Bookings Activos del Usuario. (Cesar y Roa)
 
-
-
 # [Eventual Conectivity Scenarios](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Eventual-Scenarios)
 
 Búsqueda de salones (Se guarde la query y se mande cuando se recupera conexión) (Cesar y Roa)
@@ -15,8 +13,6 @@ Búsqueda de salones (Se guarde la query y se mande cuando se recupera conexión
 Sign In, Login y 3 pantallas de Schedule (Daniel y Mateo)
 
 Eventos de analítica [Near By and Schedule](se mandan apenas se recupera conexion) (Juanes y Gabriel)
-
-## User Session Eventual Connectivity 
 
 # Caching:
 
