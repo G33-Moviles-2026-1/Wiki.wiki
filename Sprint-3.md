@@ -1,5 +1,19 @@
 # List of all Features Implemented (Sprint 2 and Sprint 3):
 
+# Implemented BQs (Sprint 3 only):
+
+Cesar: type 2: Given a location and a room what is the path to get to that room?
+
+Juanes:
+
+Daniel: type 2: What are the recommended empty rooms for an specific user?
+
+Roa: type 2: Given a location and a room what is the path to get to that room?
+
+Mateo: type 2: What are the recommended empty rooms for an specific user?
+
+Gabriel: What are the most favorited rooms by the users?*
+
 # Local Storage:
 
 Datos de los salones favoritos (Toca implementar favoritos). (Juanes y Gabriel)
@@ -39,16 +53,6 @@ Near me + instrucciones de navegaci√≥n -> BQ tipo 2 + Instrucciones de navegaci√
 
 # BQs:
 
-Cesar: type 2: Given a location and a room what is the path to get to that room?
 
-Juanes:
-
-Daniel: type 2: What are the recommended empty rooms for an specific user?
-
-Roa: type 2: Given a location and a room what is the path to get to that room?
-
-Mateo: type 2: What are the recommended empty rooms for an specific user?
-
-Gabriel: What are the most favorited rooms by the users?*
 
 # [Kotlin Deliverable](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Kotlin-Deliverable)
