@@ -18,7 +18,7 @@
 > | d. Files | NA |
 > | e. Other | NA | 
 
-# Eventual Connectivity Scenarios:
+# Managed Eventual Connectivity Scenarios:
 
 | Title | Network Falling Back to Cache for User Session (Cookies) |
 | :--- | :--- |
