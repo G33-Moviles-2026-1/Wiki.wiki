@@ -19,9 +19,8 @@
 
 # Eventual Connectivity Scenarios:
 
-| Attribute | Details |
-| :--- | :--- |
 | Title | Network Falling Back to Cache for User Session (Cookies) |
+| :--- | :--- |
 | Event description | The user opens the application or attempts to navigate the app while the device has no active internet connection, or the backend server is temporarily unreachable. |
 | System response | When the app initializes, it attempts to validate the session by making a network request. If the "Network" layer fails due to lack of connectivity, it falls back to the Cache, retrieves the saved session cookie, and allows the user to access the app. Once the network is restored, subsequent requests will hit the server to ensure the session hasn't expired. |
 | Possible antipatterns | • Blind Cache Overwrite: Updating the local cache with empty data when a network request fails or returns an empty cookie list.<br>• Infinite Trust: Trusting the locally cached cookie indefinitely without ever validating it with the server when the connection returns.<br>• Premature Logout: Assuming a failed network request means "unauthorized" and instantly clearing the session. |
