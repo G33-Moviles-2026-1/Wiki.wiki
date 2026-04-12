@@ -1,12 +1,11 @@
 # List of all Features Implemented (Sprint 2 and Sprint 3):
 
 # Implemented BQs (Sprint 3 only):
-
 | Type of Question | Question | Assignee Flutter | Assignee Kotlin |
 | :--- | :--- | :--- | :--- |
 | **Type 2** | Given a location and a room, what is the path to get to that room? | Cesar | Roa |
 | **Type 2** | What are the most suitable rooms for a specific user, based on its favorites rooms, bookings history and uploaded schedule? | Daniel | Mateo |
-| **Type 1** | What are the most favorited rooms by the users? | NA | Gabriel |
+| **Type 1** | What are the most favorited rooms by the users? | — | Gabriel |
 | — | *Pending Assignment* | Juanes | — |
 
 # Local Storage:
