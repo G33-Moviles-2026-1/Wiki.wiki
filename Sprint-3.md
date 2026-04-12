@@ -2,17 +2,12 @@
 
 # Implemented BQs (Sprint 3 only):
 
-Cesar: type 2: Given a location and a room what is the path to get to that room?
-
-Juanes:
-
-Daniel: type 2: What are the recommended empty rooms for an specific user?
-
-Roa: type 2: Given a location and a room what is the path to get to that room?
-
-Mateo: type 2: What are the recommended empty rooms for an specific user?
-
-Gabriel: What are the most favorited rooms by the users?*
+| Type of Question | Question | Assignee Flutter | Assignee Kotlin |
+| :--- | :--- | :--- | :--- |
+| **Type 2** | Given a location and a room, what is the path to get to that room? | Cesar | Roa |
+| **Type 2** | What are the recommended empty rooms for a specific user? | Daniel | Mateo |
+| **Type 1** | What are the most favorited rooms by the users? | NA | Gabriel |
+| — | *Pending Assignment* | Juanes | — |
 
 # Local Storage:
 
