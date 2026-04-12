@@ -42,6 +42,3 @@ Datos de los salones favoritos (Toca implementar favoritos). (Juanes y Gabriel)
 Horario del Usuario. (Mateo y Daniel)
 
 Bookings Activos del Usuario. (Cesar y Roa)
-
-
-# [Kotlin Deliverable](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Kotlin-Deliverable)
