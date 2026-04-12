@@ -29,7 +29,7 @@
 | Storage type | App Preferences (implemented via Android Preferences DataStore). The cache is also loaded into Cache RAM during runtime for immediate, non-blocking retrieval. |
 | Stored data type | Non-Relational Data / Key-value pairs (the session cookie saved as a formatted string). |
 
-# Borrar esto apenas esté bien descrito:
+# Reunión (Borrar apenas se pueda) :
 Búsqueda de salones (Se guarde la query y se mande cuando se recupera conexión) (Cesar y Roa)
 
 Sign In, Login y 3 pantallas de Schedule (Daniel y Mateo)
