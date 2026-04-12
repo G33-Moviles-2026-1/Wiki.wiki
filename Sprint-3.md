@@ -17,6 +17,12 @@
 
 * Gabriel: Memory Queue. Events that cannot be sent are held in an in-memory queue and retried when the system reports that a network with Internet is available through a NetworkCallback.
 
+Búsqueda de salones (Se guarde la query y se mande cuando se recupera conexión) (Cesar y Roa)
+
+Sign In, Login y 3 pantallas de Schedule (Daniel y Mateo)
+
+Eventos de analítica [Near By and Schedule](se mandan apenas se recupera conexion) (Juanes y Gabriel)
+
 Please check the [Managed Eventual Conectivity Scenarios](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Eventual-Scenarios).
 
 # Local Storage Strategies
