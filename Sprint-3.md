@@ -5,7 +5,6 @@
 - Near me + instrucciones de navegación -> BQ tipo 2 + Instrucciones de navegación. Cesar y Roa
 - Implementar Report Room (Mateo dice NO)
 - Implemetar Google Calender (Mateo dice NO)
-- Implementar las BQ's del otro subgrupo (Mateo dice SI)
 
 # Implemented BQs (Sprint 3 only)
 | Type of Question | Question | Assignee Flutter | Assignee Kotlin |
