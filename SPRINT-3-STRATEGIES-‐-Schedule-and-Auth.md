@@ -1,6 +1,4 @@
-==================================================
-1. CONTEXTO GENERAL
-==================================================
+## 1. CONTEXTO GENERAL
 
 Dentro de AndeSpace, para este archivo nos enfocaremos en dos módulos:
 
@@ -14,10 +12,9 @@ Dentro de AndeSpace, para este archivo nos enfocaremos en dos módulos:
   - A partir del horario, la app detecta espacios libres
   - El horario se usa para features inteligentes como filter by schedule y recomendaciones de salones
 
+***
 
-==================================================
-2. DECISIÓN CLAVE PARA SCHEDULE
-==================================================
+## 2. DECISIÓN CLAVE PARA SCHEDULE
 
 El horario del usuario será tratado como un dato principalmente local, con sincronización posterior cuando sea necesaria.
 
@@ -29,11 +26,11 @@ Eso significa:
 - Esto permite que schedule siga siendo útil incluso con conectividad eventual o inestable.
 
 
-==================================================
-3. EVENTUAL CONNECTIVITY STRATEGY
-==================================================
+***
 
-3.1. Schedule
+## 3. EVENTUAL CONNECTIVITY STRATEGY
+
+### 3.1. Schedule
 
 Estrategia general:
 El usuario debe poder seguir consultando y usando su horario incluso cuando no haya internet.
@@ -65,7 +62,7 @@ Punto importante:
 No se debe perder ninguna acción importante del usuario por falta de internet.
 
 
-3.2. Filter by schedule / recomendaciones inteligentes
+### 3.2. Filter by schedule / recomendaciones inteligentes
 
 Estrategia general:
 Si no hay internet, la app no puede asegurar una recomendación en tiempo real, pero sí puede seguir siendo útil mostrando el último resultado disponible.
@@ -91,7 +88,7 @@ Punto importante:
 Nunca presentar el resultado offline como si fuera información actual y verificada en tiempo real.
 
 
-3.3. Authentication
+### 3.3. Authentication
 
 Estrategia general:
 El login inicial requiere conexión, pero una sesión ya validada debe persistir aunque la app se cierre.
@@ -115,11 +112,11 @@ Importante:
 No presentar autenticación offline si nunca hubo una validación previa contra el servidor.
 
 
-==================================================
-4. LOCAL STORAGE STRATEGY
-==================================================
+***
 
-4.1. Schedule
+## 4. LOCAL STORAGE STRATEGY
+
+### 4.1. Schedule
 
 Se guardará localmente información del horario del usuario para soportar uso offline y acelerar la experiencia.
 
@@ -135,7 +132,7 @@ Objetivo:
 Que el horario y sus datos derivados más importantes sigan disponibles incluso sin conexión.
 
 
-4.2. Authentication
+### 4.2. Authentication
 
 Se guardará localmente la sesión autenticada del usuario para permitir persistencia de sesión.
 
@@ -148,9 +145,9 @@ Objetivo:
 Que el usuario no tenga que autenticarse otra vez cada vez que abre la app, siempre que su sesión siga siendo válida.
 
 
-==================================================
-5. CACHING STRATEGY
-==================================================
+***
+
+## 5. CACHING STRATEGY
 
 La caché se usará principalmente para resultados temporales o derivados, no para confundirla con persistencia principal.
 
@@ -167,9 +164,9 @@ Regla importante:
 El cache sirve como fallback, no como garantía de disponibilidad actual.
 
 
-==================================================
-6. PENDING ACTIONS / SINCRONIZACIÓN DIFERIDA
-==================================================
+***
+
+## 6. PENDING ACTIONS / SINCRONIZACIÓN DIFERIDA
 
 Para schedule, cuando una acción ocurra sin internet y deba reflejarse también en backend, se manejará con una cola o registro de acciones pendientes.
 
@@ -196,9 +193,9 @@ Objetivo:
 Evitar pérdida de acciones del usuario y permitir eventual consistency sin bloquear la app.
 
 
-==================================================
-7. MULTI-THREADING / CONCURRENCY STRATEGY
-==================================================
+***
+
+## 7. MULTI-THREADING / CONCURRENCY STRATEGY
 
 La estrategia principal de concurrencia del sprint se implementará en el módulo de schedule.
 
