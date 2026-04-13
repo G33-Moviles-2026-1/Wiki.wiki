@@ -35,6 +35,6 @@
 | Event description | The user navigates the schedule offline. |
 | System response | The app serves the requested week from the cache if available, it relies on a local cache containing strictly the current, previous, and next weeks. Because the app silently syncs upon upload, newly created schedules are instantly available offline. If the user requests a week outside this cached window, the app displays the No Connection placeholder instead of falling back to incorrect dates. |
 | Possible antipatterns | • 4.5: Failing to proactively pre-warm the cache after an upload leaving the user with an empty screen if they lose connection shortly after.<br>• 8.1: Using fuzzy logic to return a different cached week when the requested week is not found instead of strictly returning null.<br>• 5.4: Displaying an empty list or generic error instead of the informative No Connection placeholder when a specific week is missing. |
-| Caching and retrieving strategy | 3 & 6 |
+| Caching and retrieving strategy | 3 and 6 |
 | Storage type | 1.e |
 | Stored data type | Key-value pairs <string, string> |
