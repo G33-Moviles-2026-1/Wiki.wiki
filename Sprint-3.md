@@ -26,6 +26,7 @@ Eventos de analítica [Near By and Schedule](se mandan apenas se recupera conexi
 Please check the [Managed Eventual Conectivity Scenarios](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Eventual-Scenarios).
 
 # Local Storage Strategies
+[Local Storage/Cache Strategies for Schedule and Authentication]()
 * Gabriel: DataStore Preferences. The app uses DataStore Preferences with a single JSON blob (via Gson) because it is enough to persist the room list in a simple, stable way across sessions without a relational database.
 *Datos de los salones favoritos (Toca implementar favoritos). (Juanes y Gabriel)
 * Horario del Usuario. (Mateo y Daniel)
