@@ -20,6 +20,15 @@
 
 # Managed Eventual Connectivity Scenarios:
 
+| Title | Informative Feedback on Transient Network Failure |
+| :--- | :--- |
+| Event description | The user attempts an action that requires a network connection (e.g., uploading a manual class, creating a booking, or applying a search filter) while offline, or the device passively loses its connection. |
+| System response | The system intercepts the network exception, aborts the action without crashing, preserves the user's current UI state, and displays a dismissible Snackbar alerting the user of the failure (e.g., "No internet connection. Viewing stored information."). |
+| Possible antipatterns | • 5.1: Failing silently, which causes the user to repeatedly tap buttons because they assume the app didn't register their input.<br>• 6.1: Using an intrusive, blocking modal dialog that interrupts the user and prevents them from reading the cached data already on the screen.<br>• 1.2: Allowing the application to crash completely due to an unhandled `UnknownHostException` or server timeout. |
+| Caching and retrieving strategy | 3 |
+| Storage type | 1.c |
+| Stored data type | Transient UI State / Event streams (StateFlow/Channel) managing the Snackbar host. |
+
 | Title | Cache then Network for User Session (Cookies) |
 | :--- | :--- |
 | Event description | The user opens the application or attempts to navigate the app while the device has no active internet connection, or the backend server is temporarily unreachable. |
