@@ -30,7 +30,7 @@
 | Stored data type | Key-value pairs <string, string> |
 
 
-| Title | Network falling back to cache for Weekly Schedule Triad |
+| Title | Network falling back to cache for Weekly Schedule |
 | :--- | :--- |
 | Event description | The user navigates the schedule offline. The system relies on a local cache containing strictly the current, previous, and next weeks, which is proactively populated in the background immediately after the user creates or uploads a schedule. |
 | System response | The app serves the requested week from the triad cache if available. Because the app silently syncs the triad upon upload, newly created schedules are instantly available offline. If the user requests a week outside this cached window, the displays the No Connection placeholder instead of falling back to incorrect dates. |
