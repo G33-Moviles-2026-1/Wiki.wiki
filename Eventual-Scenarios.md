@@ -29,11 +29,12 @@
 | Storage type | 1.e |
 | Stored data type | Key-value pairs <string, string> |
 
-| Title | Network falling back to cache for Weekly Schedule |
+
+| Title | Network falling back to cache for Weekly Schedule Triad |
 | :--- | :--- |
-| Event description | The user navigates to the Schedule screen to view their weekly timetable while the device lacks an active internet connection. |
-| System response | The app attempts to fetch the requested week schedule from the backend server. If the request fails due to a network error or timeout, the app falls back to the local cache. It attempts to load the exact date requested, falling back to the current week, or finally the most recently saved schedule. A snackbar informs the user they are viewing stored information. |
-| Possible antipatterns | • 4.3: Kicking the user to the upload schedule screen because the exact requested date was not in the cache instead of showing a previously saved week.<br>• 3.3: Treating a network timeout as an authentication error  and telling the user their session expired. (Because Schedule is an authenticated feature)<br>• 5.4: Displaying the cached schedule without showing the snackbar alert leaving the user unaware that the network request failed and the data might be outdated. |
+| Event description | The user navigates the schedule offline. The system relies on a local cache containing strictly the current, previous, and next weeks, which is proactively populated in the background immediately after the user creates or uploads a schedule. |
+| System response | The app serves the requested week from the triad cache if available. Because the app silently syncs the triad upon upload, newly created schedules are instantly available offline. If the user requests a week outside this cached window, the displays the No Connection placeholder instead of falling back to incorrect dates. |
+| Possible antipatterns | • 4.5: Failing to proactively pre-warm the cache after an upload leaving the user with an empty screen if they lose connection shortly after.<br>• 8.1: Using fuzzy logic to return a different cached week when the requested week is not found instead of strictly returning null.<br>• 5.4: Displaying an empty list or generic error instead of the informative No Connection placeholder when a specific week is missing. |
 | Caching and retrieving strategy | 3 |
 | Storage type | 1.e |
 | Stored data type | Key-value pairs <string, string> |
