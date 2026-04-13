@@ -13,6 +13,7 @@
 | **Type 2** | What are the most suitable rooms for a specific user, based on its favorites rooms, bookings history and uploaded schedule? | Daniel | Mateo |
 | **Type 1** | What are the most favorited rooms by the users? | — | Gabriel |
 | — | *Pending Assignment* | Juanes | — |
+
 # Eventual Conectivity Strategies
 
 * Gabriel: Memory Queue. Events that cannot be sent are held in an in-memory queue and retried when the system reports that a network with Internet is available through a NetworkCallback.
@@ -26,7 +27,6 @@ Eventos de analítica [Near By and Schedule](se mandan apenas se recupera conexi
 Please check the [Managed Eventual Conectivity Scenarios](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Eventual-Scenarios).
 
 # Local Storage Strategies
-[Local Storage/Cache Strategies for Schedule and Authentication]()
 * Gabriel: DataStore Preferences. The app uses DataStore Preferences with a single JSON blob (via Gson) because it is enough to persist the room list in a simple, stable way across sessions without a relational database.
 *Datos de los salones favoritos (Toca implementar favoritos). (Juanes y Gabriel)
 * Horario del Usuario. (Mateo y Daniel)
@@ -45,3 +45,4 @@ Please check the [Managed Eventual Conectivity Scenarios](https://github.com/G33
 
 * Gabriel: Network-first with in-memory page cache. Each page of results returned by the backend is stored in an in-memory map keyed by page number so it can be reused when paging or shown when the request fails and the search parameters are unchanged.
 
+[SPRINT 3 Strategies for Schedule and Authentication](https://github.com/G33-Moviles-2026-1/Wiki/wiki/SPRINT-3-STRATEGIES-%E2%80%90-Schedule-and-Auth)
