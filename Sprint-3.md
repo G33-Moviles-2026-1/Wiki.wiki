@@ -18,7 +18,7 @@
 
 * Gabriel: Memory Queue. Events that cannot be sent are held in an in-memory queue and retried when the system reports that a network with Internet is available through a NetworkCallback.
 
-Búsqueda de salones (Se guarde la query y se mande cuando se recupera conexión) (Cesar y Roa)
+* Roa/Cesar: Bookings can be eliminated even without connectivity and as when the device has connection again it sends the delete to the back and informs the user that the deletion was effective.
 
 Sign In, Login y 3 pantallas de Schedule (Daniel y Mateo)
 
