@@ -46,8 +46,8 @@
 | System response | Analytics events are instantly intercepted and saved into a local persistent database queue instead of attempting a failed network call. When the background sync manager detects a restored connection, it sequentially flushes the queue and sends all stored analytics payloads to the backend while pruning old records to manage disk space. |
 | Possible antipatterns | • 4.6: Losing the analytics payload completely because the app drops the event instead of saving it to the local database queue.<br>• 5.2: Failing to flush the queue when internet returns but leaving no internal trace or log that the background upload failed.<br>• 5.3: Successfully uploading the analytics queue but failing to clear the local database because the success response was not handled.<br>• 9: Firing hundreds of queued analytics requests simultaneously the second the internet connects, causing a massive network spike that slows down the app. |
 | Caching and retrieving strategy | 2 |
-| Storage type | 1.b |
-| Stored data type | JSON formatted payload strings and timestamps |
+| Storage type | Kotlin: 1.b |
+| Stored data type | Kotlin: JSON formatted payload strings and timestamps |
 
 <br>
 
@@ -57,5 +57,5 @@
 | System response | The application immediately updates the local schedule file cache to reflect the user actions and displays the updated schedule. Simultaneously, the specific sync actions are logged into a persistent database queue. Upon network restoration, the sync manager pushes the queued mutation actions to the backend sequentially, resolves any duplicate ids, and finally fetches the authoritative schedule to ensure synchronization with backend. |
 | Possible antipatterns | • 4.6: The user creates a new manual class offline, but it disappears into the void because the app failed to write it to the JSON cache.<br>• 5.2: The app fails to upload the pending class when internet is restored but stays completely silent, leaving the user unaware their schedule is out of sync.<br>• 7: A class deletion fails while offline, and the class becomes permanently locked and undeletable even after the user reconnects to the internet.<br>• 8.1: Adding a class offline sometimes safely queues the action, but other times simply throws a network exception randomly.<br>• 9: The user taps the save button multiple times offline, queuing redundant classes that all duplicate on the backend upon reconnection. |
 | Caching and retrieving strategy | 5 |
-| Storage type | 1.b, 1.d |
-| Stored data type | JSON formatted class payloads and action type strings |
+| Storage type | Kotlin: 1.b, 1.d |
+| Stored data type | Kotlin: JSON formatted class payloads and action type strings |
