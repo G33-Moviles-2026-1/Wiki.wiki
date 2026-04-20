@@ -45,7 +45,7 @@
 | Event description | The user navigates the app or performs tracked actions while the device lacks an active internet connection. |
 | System response | Analytics events are instantly intercepted and saved into a local persistent database queue instead of attempting a failed network call. When the background sync manager detects a restored connection, it sequentially flushes the queue and sends all stored analytics payloads to the backend while pruning old records to manage disk space. |
 | Possible antipatterns | • 4.6: Losing the analytics payload completely because the app drops the event instead of saving it to the local database queue.<br>• 5.2: Failing to flush the queue when internet returns but leaving no internal trace or log that the background upload failed.<br>• 5.3: Successfully uploading the analytics queue but failing to clear the local database because the success response was not handled.<br>• 9: Firing hundreds of queued analytics requests simultaneously the second the internet connects, causing a massive network spike that slows down the app. |
-| Caching and retrieving strategy | 6 |
+| Caching and retrieving strategy | 2 |
 | Storage type | 1.b |
 | Stored data type | JSON formatted payload strings and timestamps |
 
