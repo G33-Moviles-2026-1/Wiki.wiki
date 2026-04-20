@@ -35,8 +35,8 @@
 | System response | The application detects the offline state via the network supervisor and displays a persistent offline banner above the bottom navigation bar. Subsequent outgoing network requests are halted or immediately discarded to prevent timeouts, while the supervisor continuously monitors for the connection to be restored. |
 | Possible antipatterns | • 1.1: The app crashes entirely when trying to halt network requests or update the offline UI state.<br>• 1.2: The app UI freezes for several seconds while the network supervisor attempts to intercept and cancel an ongoing request before recovering.<br>• 2: Showing a persistent loading spinner in the center of the screen instead of a non-intrusive offline banner when requests are halted.<br>• 3.1: Displaying a generic toast saying "An error occurred" instead of clearly stating that the app is offline and requests are paused.<br>• 5.4: Halting the network requests silently and showing an empty screen without displaying the offline banner to explain why nothing is loading. |
 | Caching and retrieving strategy | 2 |
-| Storage type | 1.e |
-| Stored data type | Boolean network state variables |
+| Storage type | Kotlin: 1.e |
+| Stored data type | Kotlin: Boolean network state variables |
 
 <br>
 
