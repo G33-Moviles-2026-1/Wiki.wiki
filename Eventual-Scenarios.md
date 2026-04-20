@@ -20,13 +20,6 @@
 
 # Managed Eventual Connectivity Scenarios:
 
-| Title | Informative Feedback on Transient Network Failure |
-| :--- | :--- |
-| Event description | The user attempts an action that requires a network connection (e.g., uploading a manual class, creating a booking, or applying a search filter) while offline, or the device passively loses its connection. |
-| System response | The system intercepts the network exception, aborts the action without crashing, preserves the user's current UI state, and displays a dismissible Snackbar alerting the user of the failure (e.g., "No internet connection. Viewing stored information."). The system continues to monitor the network state in the background and, upon detecting that the connection has been restored, displays a positive Snackbar notification (e.g., "Connection established.") to indicate that online actions can resume. |
-| Possible antipatterns | • 5.1: Failing silently, which causes the user to repeatedly tap buttons because they assume the app didn't register their input.<br>• 6.1: Using an intrusive, blocking modal dialog that interrupts the user and prevents them from reading the cached data already on the screen.<br>• 1.2: Allowing the application to crash completely due to an unhandled `UnknownHostException` or server timeout. |
-| Caching and retrieving strategy | 6 |
-
 | Title | Cache then Network for User Session (Cookies) |
 | :--- | :--- |
 | Event description | The user opens the application or attempts to navigate the app while the device has no active internet connection, or the backend server is temporarily unreachable. |
@@ -36,12 +29,29 @@
 | Storage type | 1.e |
 | Stored data type | Key-value pairs <string, string> |
 
-
-| Title | Network falling back to cache for Weekly Schedule |
+| Title | Offline Network State Monitoring and Request Halting |
 | :--- | :--- |
-| Event description | The user navigates the schedule offline. |
-| System response | The app serves the requested week from the cache if available, it relies on a local cache containing strictly the current, previous, and next weeks. Because the app silently syncs upon upload, newly created schedules are instantly available offline. If the user requests a week outside this cached window, the app displays the No Connection placeholder instead of falling back to incorrect dates. |
-| Possible antipatterns | • 4.5: Failing to proactively pre-warm the cache after an upload leaving the user with an empty screen if they lose connection shortly after.<br>• 8.1: Using fuzzy logic to return a different cached week when the requested week is not found instead of strictly returning null.<br>• 5.4: Displaying an empty list or generic error instead of the informative No Connection placeholder when a specific week is missing. |
-| Caching and retrieving strategy | 3 and 6 |
+| Event description | A user attempts to trigger an action requiring a network request while the device is offline, or the connection drops during operation. |
+| System response | The application detects the offline state via the network supervisor and displays a persistent offline banner above the bottom navigation bar. Subsequent outgoing network requests are halted or immediately discarded to prevent timeouts, while the supervisor continuously monitors for the connection to be restored. |
+| Possible antipatterns | 1.1, 1.2, 2, 3.1, 5.4 |
+| Caching and retrieving strategy | 2 |
 | Storage type | 1.e |
-| Stored data type | Key-value pairs <string, string> |
+| Stored data type | Boolean network state variables |
+
+| Title | Opportunistic Analytics Event Queueing |
+| :--- | :--- |
+| Event description | The user navigates the app or performs tracked actions while the device lacks an active internet connection. |
+| System response | Analytics events are instantly intercepted and saved into a local persistent database queue instead of attempting a failed network call. When the background sync manager detects a restored connection, it sequentially flushes the queue and sends all stored analytics payloads to the backend while pruning old records to manage disk space. |
+| Possible antipatterns | 4.6, 5.2, 5.3, 9 |
+| Caching and retrieving strategy | 6 |
+| Storage type | 1.b |
+| Stored data type | JSON formatted payload strings and timestamps |
+
+| Title | Offline-First Schedule Editing and Synchronization |
+| :--- | :--- |
+| Event description | The user edits, adds, or deletes classes from their schedule while the device is completely offline. |
+| System response | The application immediately updates the local schedule file cache to reflect the user actions and displays the updated schedule. Simultaneously, the specific mutation actions are logged into a persistent database queue. Upon network restoration, the sync manager pushes the queued mutation actions to the backend sequentially, resolves any duplicate ids, and finally fetches the authoritative schedule to ensure perfect alignment. |
+| Possible antipatterns | 4.6, 5.2, 7, 8.1, 9 |
+| Caching and retrieving strategy | 5 |
+| Storage type | 1.b, 1.d |
+| Stored data type | JSON formatted class payloads and action type strings |
