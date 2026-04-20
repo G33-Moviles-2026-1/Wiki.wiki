@@ -3,8 +3,6 @@
 - Favoritos (Pantalla) -> BQ tipo 4 (Cuales son los salones mas favoritos entre todos los estudiantes?) (Gabriel y Juanes se la tienen que pelear)
 - User Based Recomendations (Filtro) -> BQ tipo 2 & Smart Feature. (Daniel y Mateo)
 - Near me + instrucciones de navegación -> BQ tipo 2 + Instrucciones de navegación. Cesar y Roa
-- Implementar Report Room (Mateo dice NO)
-- Implemetar Google Calender (Mateo dice NO)
 
 # Implemented BQs (Sprint 3 only)
 | Type of Question | Question | Assignee Flutter | Assignee Kotlin |
