@@ -35,7 +35,7 @@ Please check the [Managed Eventual Conectivity Scenarios](https://github.com/G33
 
 # Caching Strategies
 
-* Instrucciones de navegación que escoge el usuario de los últimos 2 salones. (Cesar y Roa)
+* Instrucciones de navegación que escoge el usuario pide. (Cesar y Roa)
 
 * Guardar los últimos resultados de buscar salones (Paginación). (Gabriel y Juanes)
 
