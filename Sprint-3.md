@@ -1,4 +1,4 @@
-# List of all Features Implemented (Sprint 2 and Sprint 3)
+# [List of all Features Implemented (Sprint 2 and Sprint 3)](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Implemented-Features-Sprint-3)
 
 - Favoritos (Pantalla) -> BQ tipo 4 (Cuales son los salones mas favoritos entre todos los estudiantes?) (Gabriel y Juanes se la tienen que pelear)
 - User Based Recomendations (Filtro) -> BQ tipo 2 & Smart Feature. (Daniel y Mateo)
