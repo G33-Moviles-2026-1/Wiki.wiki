@@ -1,0 +1,71 @@
+# Sprint 2:
+
+## Auth: Daniel Ortiz (flutter) & Mateo Rubio (kotlin)
+
+Login / logout.
+
+Auth-gated screens.
+
+## Rooms: 
+
+- Juan Esteban Alvarez (flutter) & Gabriel Aristizabal (kotlin):
+
+Home search — filter by date, time, capacity, building 
+
+- Cesar Avellaneda (flutter) & Juan David Roa (kotlin):
+
+Results list.
+
+Home search — filter by nearby.
+
+Room detail — availability slots by date, utilities grid, date picker.
+
+
+## Bookings: Juan Esteban Alvarez (flutter) & Gabriel Aristizabal (kotlin).
+
+View my bookings
+
+Create booking — date picker, time slot selector, purpose selector
+
+Delete booking
+
+
+# Sprint 3:
+
+## Auth: Daniel Ortiz (flutter) & Mateo Rubio (kotlin)
+
+Session cookie persistence (Dio + CookieJar)
+
+## Rooms: Juan Esteban Alvarez (flutter) & Gabriel Aristizabal (kotlin).
+
+In-memory LRU cache for search results (RoomSearchMemoryCache)
+
+## Bookings: Cesar Avellaneda (flutter) & Juan David Roa (kotlin):
+
+Local Storage Active Bookings 
+
+Eventual connectivity for create + delete — queued offline, flushed on reconnect
+
+## Favorites Juan Esteban Alvarez (flutter) & Gabriel Aristizabal (kotlin).
+
+Toggle favorite from search results / room detail
+
+Favorite list view
+
+Eventual connectivity for add/remove favorites (mutation queue in Drift)
+
+Local Storage Favorites
+
+## Navigation (Paths) Cesar Avellaneda (flutter) & Juan David Roa (kotlin):
+
+Paths screen.
+
+GPS locate origin (nearest node from coordinates)
+
+Step-by-step directions as scrollable cards with estimated duration
+
+Caching paths
+
+LRU Local Storage paths
+
+
