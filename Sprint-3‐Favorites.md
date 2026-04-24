@@ -2,7 +2,7 @@
 
 ### Favorites — Flutter
 
-The current Flutter favorites implementation does **not** use a dedicated cache layer for favorites retrieval (no in-memory page cache, no cache-then-network list strategy specific to favorites). Instead, it relies on local SQLite persistence for room snapshots and pending mutations, which supports optimistic UI updates and eventual synchronization, but should be documented separately under **Local Storage** rather than as a standalone caching strategy.
+The current Flutter favorites implementation does not use a dedicated cache layer for favorites retrieval. Instead, it relies on local SQLite persistence for room snapshots and pending mutations, which supports optimistic UI updates and eventual synchronization.
 
 ---
 
