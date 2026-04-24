@@ -10,7 +10,7 @@ This is a **SparseArray-style** cache in the sense that it stores a small sparse
 - page 2
 - page 3
 
-It is **not** LRU, because it does not keep multiple historical searches and does not evict by recency. It is **not** persistent storage either — it lives only in memory during the current app session.
+It is **not** LRU, because it does not keep multiple historical searches and does not evict by recency. It is **not** persistent storage either. It lives only in memory during the current app session.
 
 **Behavior summary:**
 - Cache is created only after a successful page-1 search response.
