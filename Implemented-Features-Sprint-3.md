@@ -73,16 +73,12 @@ Eventual connectivity for add/remove favorites (mutation queue in Drift)
 
 Local Storage Favorites
 
-## Navigation (Paths) Cesar Avellaneda (flutter) & Juan David Roa (kotlin):
+## Navigation (Paths) 
 
-Paths screen.
+These features were implemented by Cesar Avellaneda (flutter) & Juan David Roa (kotlin):
 
-GPS locate origin (nearest node from coordinates)
+- Paths screen.
 
-Step-by-step directions as scrollable cards with estimated duration
+- GPS locate origin (nearest node from coordinates)
 
-Caching paths
-
-LRU Local Storage paths
-
-
+- Step-by-step directions as scrollable cards with estimated duration
