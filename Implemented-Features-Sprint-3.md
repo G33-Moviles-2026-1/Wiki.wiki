@@ -25,6 +25,7 @@ Room detail — availability slots by date, utilities grid, date picker.
 
 
 ## Bookings: 
+
 These features were implemented by Juan Esteban Alvarez (flutter) & Gabriel Aristizabal (kotlin).
 
 View my bookings
@@ -47,13 +48,17 @@ Juan Esteban Alvarez (flutter) & Gabriel Aristizabal (kotlin).
 
 In-memory LRU cache for search results (RoomSearchMemoryCache)
 
-## Bookings: Cesar Avellaneda (flutter) & Juan David Roa (kotlin):
+## Bookings:
+
+These features were implemented by Cesar Avellaneda (flutter) & Juan David Roa (kotlin):
 
 Local Storage Active Bookings 
 
 Eventual connectivity for create + delete — queued offline, flushed on reconnect
 
-## Favorites Juan Esteban Alvarez (flutter) & Gabriel Aristizabal (kotlin).
+## Favorites
+
+These features were implemented by Juan Esteban Alvarez (flutter) & Gabriel Aristizabal (kotlin).
 
 Toggle favorite from search results / room detail
 
