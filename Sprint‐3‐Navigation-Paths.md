@@ -2,5 +2,4 @@
 
 # Eventual Connectivity Scenarios:
 
-
 # Local Storage:
