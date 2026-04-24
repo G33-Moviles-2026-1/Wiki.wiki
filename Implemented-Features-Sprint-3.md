@@ -35,6 +35,13 @@ These features were implemented by Juan Esteban Alvarez (flutter) & Gabriel Aris
 - Delete booking
 
 
+## Global: 
+
+These features were implemented by Juan Esteban Alvarez (flutter) & Gabriel Aristizabal (kotlin).
+
+- Aware sensor for automatic dark/light theme toggle
+
+
 # Sprint 3:
 
 ## Auth & Network:
@@ -46,7 +53,9 @@ These features were implemented by Daniel Ortiz (flutter) & Mateo Rubio (kotlin)
 
 ## Rooms:
 Juan Esteban Alvarez (flutter) & Gabriel Aristizabal (kotlin).
-- In-memory LRU cache for search results (RoomSearchMemoryCache)
+- In-memory Map cache for search results (RoomSearchMemoryCache)
+- In-memory Map cache for search parameters in homepage
+- Eventual connectivity fallback for uncached results
 
 ## Bookings:
 
@@ -59,7 +68,7 @@ Juan Esteban Alvarez (flutter) & Gabriel Aristizabal (kotlin).
 - These features were implemented by Juan Esteban Alvarez (flutter) & Gabriel Aristizabal (kotlin).
 - Toggle favorite from search results / room detail
 - Favorite list view
-- Eventual connectivity for add/remove favorites (mutation queue in Drift)
+- Eventual connectivity for add/remove favorites in results screen, detail screen and favorites screen (mutation queue in Drift)
 - Local Storage Favorites
 
 ## Navigation (Paths) 
@@ -69,3 +78,10 @@ These features were implemented by Cesar Avellaneda (flutter) & Juan David Roa (
 - Paths screen.
 - GPS locate origin (nearest node from coordinates)
 - Step-by-step directions as scrollable cards with estimated duration
+
+
+## Global: 
+
+These features were implemented by Juan Esteban Alvarez (flutter) & Gabriel Aristizabal (kotlin).
+
+- Local storage for theme preferences
