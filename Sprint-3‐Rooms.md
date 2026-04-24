@@ -72,18 +72,18 @@ This cache is also **memory-only** and tied to the current Flutter app session.
 | Possible antipatterns | • 4.6: The previously available search results disappear completely because the app ignores the in-memory fallback.<br>• 5.4: The app shows an empty results state or stays on home with no explanation when the request fails and no cache is available.<br>• 3.2: A raw network/Dio exception is shown instead of a user-friendly offline explanation.<br>• 8.1: The same offline home search sometimes opens cached results and other times fails silently under identical conditions. |
 | Caching and retrieving strategy | 4, 6 - Cached on network response and Generic Fallback |
 | Storage type | Both: Other |
-| Stored data type | Flutter: In-memory room search snapshot (base query + cached result pages 1–3) Kotlin: Kotlin: In-memory room search snapshot (last successful query context + cached result pages 1-3) |
+| Stored data type | Flutter: In-memory room search snapshot (base query + cached result pages 1–3) ,Kotlin: In-memory room search snapshot (last successful query context + cached result pages 1-3) |
 
 <br>
 
 | Title | Offline Paging Fallback for Cached Results |
 | :--- | :--- |
 | Event description | The user is already viewing room search results in Flutter, loses connectivity, and continues paginating through the result set. |
-| System response | If the user requests page 1, 2, or 3 and that page is present in the in-memory cached snapshot of the last successful search, the application shows the cached page and informs the user that cached results are being displayed. If the user attempts to navigate to page 4 or beyond while offline, the application does not fabricate more pages and instead redirects the user to the dedicated **No Internet** screen. |
+| System response | Flutter: If the user requests page 1, 2, or 3 and that page is present in the in-memory cached snapshot of the last successful search, the application shows the cached page and informs the user that cached results are being displayed. If the user attempts to navigate to page 4 or beyond while offline, the application does not fabricate more pages and instead redirects the user to the dedicated **No Internet** screen.<br><br>Kotlin: If the user requests page 1, 2, or 3 and that page is present in the in-memory cached snapshot of the last successful search, the application shows the cached page and informs the user that cached results are being displayed. If the user attempts to navigate to page 4 or beyond while offline, the application does not fabricate additional pages and instead shows an offline-required message/placeholder for that navigation attempt.|
 | Possible antipatterns | • 4.6: Cached pages are discarded and the results screen becomes blank after connectivity is lost.<br>• 5.5: The user reaches the cache boundary but receives no indication that internet is required to continue.<br>• 3.3: The app says there are “no more rooms” when the real problem is lack of connectivity beyond the cached page window.<br>• 8.2: Repeated offline page navigation produces inconsistent transitions between cached pages and failure screens. |
 | Caching and retrieving strategy | 4, 6 - Cached on network response and Generic Fallback |
-| Storage type | Flutter: Other |
-| Stored data type | Flutter: In-memory cached room result pages indexed by page number (1, 2, 3) |
+| Storage type | Both: Other |
+| Stored data type | Flutter: In-memory cached room result pages indexed by page number (1, 2, 3), Kotlin: Kotlin: In-memory cached room result pages indexed by page number (1, 2, 3)|
 
 ---
 
