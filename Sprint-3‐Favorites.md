@@ -1,11 +1,11 @@
-# Caching Strategies:
+</p><h2>Caching Strategies:</h2><h3>Favorites — Flutter</h3><p>The current Flutter favorites implementation does <strong>not</strong> use a dedicated cache layer for favorites retrieval (no in-memory page cache, no cache-then-network list strategy specific to favorites). Instead, it relies on local SQLite persistence for room snapshots and pending mutations, which supports optimistic UI updates and eventual synchronization, but should be documented separately under <strong>Local Storage</strong> rather than as a standalone caching strategy.</p><hr><h2>Eventual Connectivity Scenarios:</h2>
+Title | Offline Add/Remove Favorite from Results Screen
+-- | --
+Event description | The user taps the favorite icon on a room card in the results screen while the device has no active internet connection or the backend is temporarily unreachable.
+System response | The application applies the favorite change optimistically in Flutter local state and persists the mutation in local SQLite. If the room was not previously a favorite, a room snapshot is stored locally with syncState = pending_add and an add mutation row is inserted. If the room was already a favorite, the local row is marked pending_remove and a remove mutation row is inserted. A background sync attempt is triggered immediately; if it still fails, the mutation remains pending and is retried the next time favorites are loaded or another sync-triggering favorites action occurs.
+Possible antipatterns | • 4.6: The favorite change is lost because the app waits for the backend and discards the user action offline.• 5.2: The sync failure happens silently and the pending mutation is never retried.• 8.1: Tapping the same favorite icon offline sometimes updates the UI optimistically and other times leaves the icon unchanged.• 3.2: A raw Dio/network exception is shown instead of preserving the optimistic local state.
+Caching and retrieving strategy | 2 Network only
+Storage type | Flutter: SQLite / Android: "TODO"
+Stored data type | Flutter: Favorite room snapshot (roomId, buildingCode, buildingName, roomNumber, capacity, reliability, utilities, syncState, savedAt, updatedAt, lastError) + favorite mutation (opId, roomId, operation, attemptCount, lastError, createdAt, updatedAt) / Android: "TODO"
 
-* Gabriel: Network-first with in-memory page cache. Each page of results returned by the backend is stored in an in-memory map keyed by page number so it can be reused when paging or shown when the request fails and the search parameters are unchanged.
-
-# Eventual Connectivity Scenarios:
-
-
-# Local Storage:
-
-
-Gabriel: DataStore Preferences. The app uses DataStore Preferences with a single JSON blob (via Gson) because it is enough to persist the room list in a simple, stable way across sessions without a relational database.
+<p><strong>Lifecycle:</strong> Inserted whenever Flutter records an optimistic add or remove that still needs backend synchronization. Mutation rows are deleted after successful sync, updated with <code inline="">attemptCount + 1</code> and <code inline="">lastError</code> on failed sync attempts, and may be cleared immediately if a pending add is undone locally before ever reaching the backend.</p><h3>Kotlin: TODO</h3><p>If you want, I can also convert this into an even more copy-paste-ready version that matches the exact spacing and <code inline="">&lt;br&gt;</code> usage of your Bookings page line by line.</p></body></html>
