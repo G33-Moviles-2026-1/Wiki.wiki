@@ -5,6 +5,15 @@
 
 # Eventual Connectivity Scenarios:
 
+| Title | Offline-First Bookings List Loading |
+| :--- | :--- |
+| Event description | The user opens the bookings tab while the device is offline or the backend is unreachable. |
+| System response | The application immediately loads and displays the last known bookings from the local SQLite cache, giving the user instant visual feedback. In the background, it attempts a network refresh. If the network call fails due to lack of connectivity, the cached list remains visible and no error disrupts the UI. The cache write failure is also non-fatal — if saving to the local database fails after a successful network refresh, the fresh data is still shown to the user. |
+| Possible antipatterns | • 4.6: Showing a blank bookings list because the app discarded the local cache before the network call completed.<br>• 5.4: Displaying an empty screen with no message when the network fails and no local cache exists yet.<br>• 2: Showing a stuck loading spinner if the network request hangs indefinitely instead of falling back to the cache.<br>• 3.3: Showing "No bookings found" when the user actually has bookings but the device is offline and the local cache was not read. |
+| Caching and retrieving strategy | 5 |
+| Storage type | Flutter: 2.a / Android: 1.b |
+| Stored data type | Flutter: Booking records (id, roomId, date, startTime, endTime, purpose, status) / Android: Booking records (id, roomId, date, startTime, endTime, purpose, status) |
+
 | Title | Offline Create Booking with Eventual Sync |
 | :--- | :--- |
 | Event description | The user attempts to create a room booking while the device has no active internet connection. |
