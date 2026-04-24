@@ -4,7 +4,7 @@ The navigation paths feature allows users to find a walking route between any tw
 
 ## Caching Strategies:
 
-### Navigation Paths — LRU Cache (In-Memory + Persistent)
+### Flutter — LRU Cache (In-Memory + Persistent)
 
 The navigation path feature uses an LRU (Least Recently Used) cache with a capacity of 10 routes, backed by a local SQLite table for persistence across app restarts. When the user queries a route that was previously fetched, the result is returned instantly from the in-memory LRU without any network call. The LRU order is persisted to the local database after every query and every history navigation, so on the next app launch the cache is restored in the correct eviction order and the most recently queried route is displayed immediately.
 
@@ -12,7 +12,7 @@ This strategy was chosen to avoid redundant network calls for repeated route que
 
 ## Local Storage:
 
-### Navigation Paths SQLite Table
+### Flutter - Navigation Paths SQLite Table
 
 Stores up to 10 previously fetched routes in LRU order to restore the in-memory cache across app restarts. Fully replaced on every cache write.
 
