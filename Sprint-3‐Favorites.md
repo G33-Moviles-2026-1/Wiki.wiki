@@ -83,4 +83,45 @@ Stores favorite room snapshots locally in SQLite so the favorites list can be re
 
 **Lifecycle:** Inserted whenever Flutter records an optimistic add or remove that still needs backend synchronization. Mutation rows are deleted after successful sync, updated with `attemptCount + 1` and `lastError` on failed sync attempts, and may be cleared immediately if a pending add is undone locally before ever reaching the backend.
 
-### Kotlin: TODO
+### Kotlin:
+
+Stores favorite room snapshots locally in Room (SQLite) so the favorites list can be rendered from persisted data, and stores pending add/remove mutations in a shared Room sync table so offline favorite actions can be retried later by the favorites repository sync path. Favorite snapshots preserve room metadata and utilities for favorites list rendering and room-detail navigation.
+
+#### Table: `favorite_rooms`
+<html>
+<body>
+<!--StartFragment-->
+Column | Type | Description
+-- | -- | --
+id | INTEGER (PK, autogen) | Internal local row id
+userKey | TEXT | User/session scope key for favorites partitioning
+roomId | TEXT | Unique room identifier per user scope (with userKey, unique index)
+name | TEXT nullable | Room display name
+building | TEXT nullable | Human-readable building name
+buildingCode | TEXT nullable | Building code used for display/detail
+capacity | INTEGER nullable | Cached room capacity
+utilitiesJson | TEXT | JSON-encoded array of utility identifiers
+
+<!--EndFragment-->
+</body>
+</html>
+
+Lifecycle: Inserted on optimistic add and on successful favorites refresh persistence. Deleted on optimistic remove. During refresh persistence, Kotlin clears all favorites for the current userKey and inserts the new merged set saved by the repository.
+
+#### Table: `pending_sync_actions`
+
+<html>
+<body>
+<!--StartFragment-->
+Column | Type | Description
+-- | -- | --
+id | INTEGER (PK, autogen) | Internal queued action id
+actionType | TEXT | Pending action type (ADD_FAVORITE or DELETE_FAVORITE)
+payload | TEXT | Serialized request payload (ADD) or roomId (DELETE)
+localClassId | TEXT nullable | Mutation key (userKey::roomId) used to coalesce latest intent
+
+<!--EndFragment-->
+</body>
+</html>
+
+Lifecycle: Inserted whenever Kotlin records an optimistic add/remove that still needs backend synchronization (offline or request failure). Before insert, existing favorite actions for the same mutation key are deleted, so only the latest pending intent remains. Queued rows are deleted after successful sync; if sync fails due to connectivity/server issues, they remain pending for later retries. Invalid queued actions are dropped defensively during sync processing.
