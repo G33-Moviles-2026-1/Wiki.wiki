@@ -1,9 +1,5 @@
 # [List of all Features Implemented (Sprint 2 and Sprint 3)](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Implemented-Features-Sprint-3)
 
-- Favoritos (Pantalla) -> BQ tipo 4 (Cuales son los salones mas favoritos entre todos los estudiantes?) (Gabriel y Juanes se la tienen que pelear)
-- User Based Recomendations (Filtro) -> BQ tipo 2 & Smart Feature. (Daniel y Mateo)
-- Near me + instrucciones de navegación -> BQ tipo 2 + Instrucciones de navegación. Cesar y Roa
-
 # Implemented BQs (Sprint 3 only)
 | Type of Question | Question | Assignee Flutter | Assignee Kotlin |
 | :--- | :--- | :--- | :--- |
@@ -11,6 +7,14 @@
 | **Type 2** | What are the most suitable rooms for a specific user, based on its favorites rooms, bookings history and uploaded schedule? | Daniel | Mateo |
 | **Type 1** | What are the most favorited rooms by the users? | — | Gabriel |
 | — | *Pending Assignment* | Juanes | — |
+
+
+# [Auth]()
+# [Bookings]()
+# [Navigation/Paths]()
+# [Rooms]()
+# [Favorites]()
+# [Schedule]()
 
 # [Eventual Conectivity Strategies](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Eventual-Scenarios)
 
