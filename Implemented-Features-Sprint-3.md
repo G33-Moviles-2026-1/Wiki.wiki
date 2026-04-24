@@ -6,33 +6,38 @@ These features were implemented by Daniel Ortiz (flutter) & Mateo Rubio (kotlin)
 
 - Login / logout.
 - Auth, Auth-gated screens.
-- Upload, Edit and Remove Schedule 
+
+
+## Schedule: 
+These features were implemented by Daniel Ortiz (flutter) & Mateo Rubio (kotlin)
+- Upload Schedule Manually/ICS
+- Edit and Remove Schedule 
 - Find recommended classrooms by Schedule
 
 ## Rooms: 
 
-- These features were implemented by Juan Esteban Alvarez (flutter) & Gabriel Aristizabal (kotlin):
+These features were implemented by Juan Esteban Alvarez (flutter) & Gabriel Aristizabal (kotlin):
 
-Home search — filter by date, time, capacity, building 
+- Home search — filter by date, time, capacity, building 
 
-- These features were implemented by Cesar Avellaneda (flutter) & Juan David Roa (kotlin):
+These features were implemented by Cesar Avellaneda (flutter) & Juan David Roa (kotlin):
 
-Results list.
+- Results list.
 
-Home search — filter by nearby.
+- Home search — filter by nearby.
 
-Room detail — availability slots by date, utilities grid, date picker.
+- Room detail — availability slots by date, utilities grid, date picker.
 
 
 ## Bookings: 
 
 These features were implemented by Juan Esteban Alvarez (flutter) & Gabriel Aristizabal (kotlin).
 
-View my bookings
+- View my bookings
 
-Create booking — date picker, time slot selector, purpose selector
+- Create booking — date picker, time slot selector, purpose selector
 
-Delete booking
+- Delete booking
 
 
 # Sprint 3:
