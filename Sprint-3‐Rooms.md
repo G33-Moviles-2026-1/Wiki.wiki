@@ -6,7 +6,7 @@ The Flutter rooms search flow uses a bounded in-memory cache for the **last succ
 
 ### Search Results Paging Cache — Kotlin
 
-he Kotlin rooms search flow uses a bounded in-memory snapshot cache for the last successful search only. After page 1 is fetched successfully from backend, it stores page 1 in memory and silently prefetches pages 2 and 3 in background. Cached pages are indexed by page number and reused only for that same last successful search snapshot.
+The Kotlin rooms search flow uses a bounded in-memory snapshot cache for the last successful search only. After page 1 is fetched successfully from backend, it stores page 1 in memory and silently prefetches pages 2 and 3 in background. Cached pages are indexed by page number and reused only for that same last successful search snapshot.
 
 
 This is a **SparseArray-style** cache in the sense that it stores a small sparse subset of integer-indexed result pages (BOTH):
@@ -47,7 +47,19 @@ If no cached snapshot exists yet, the home screen falls back to its built-in def
 
 This cache is also **memory-only** and tied to the current Flutter app session.
 
----
+### Home Search Parameters Cache — Kotlin
+
+Kotlin home search also keeps a memory-only snapshot of the latest search configuration so reopening home can restore prior inputs instead of always hard-resetting immediately.
+
+This is implemented as an **ArrayMap-style** cache because it stores a small fixed set of named key-value parameters:
+
+- room input text (classroom)
+- selected utilities (utilityDisplayNames)
+- selected date
+- since time
+- until time
+
+This cache is also **memory-only** and tied to the current Flutter app session.
 
 ## Eventual Connectivity Scenarios:
 
