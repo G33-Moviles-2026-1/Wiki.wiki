@@ -18,7 +18,7 @@
 > 4. Cached on network response
 > 5. Cache then network
 > 6. Generic fallback
-* Remember the Storage Options numeration while reading the connectivity scenarios:
+* Please take into account the Storage Options while reading the connectivity scenarios:
 
 > | 1. Android  | 2. Flutter |
 > |-------|-----|
