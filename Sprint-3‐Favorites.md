@@ -1,5 +1,7 @@
 # Caching Strategies:
 
+* Gabriel: Network-first with in-memory page cache. Each page of results returned by the backend is stored in an in-memory map keyed by page number so it can be reused when paging or shown when the request fails and the search parameters are unchanged.
+
 # Eventual Connectivity Scenarios:
 
 
