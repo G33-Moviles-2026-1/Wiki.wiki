@@ -4,6 +4,10 @@
 
 The current Flutter favorites implementation does not use a dedicated cache layer for favorites retrieval. Instead, it relies on local SQLite persistence for room snapshots and pending mutations, which supports optimistic UI updates and eventual synchronization.
 
+### Favorites - Kotlin
+
+The current Kotlin favorites implementation does not use a network-only favorites flow. Instead, it relies on local Room persistence for favorite room snapshots and pending mutations, which supports optimistic UI updates and eventual synchronization.
+
 ---
 
 ## Eventual Connectivity Scenarios:
