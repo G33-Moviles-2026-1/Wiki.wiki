@@ -53,7 +53,7 @@ This cache is also **memory-only** and tied to the current Flutter app session.
 | Possible antipatterns | • 4.6: The previously available search results disappear completely because the app ignores the in-memory fallback.<br>• 5.4: The app shows an empty results state or stays on home with no explanation when the request fails and no cache is available.<br>• 3.2: A raw network/Dio exception is shown instead of a user-friendly offline explanation.<br>• 8.1: The same offline home search sometimes opens cached results and other times fails silently under identical conditions. |
 | Caching and retrieving strategy | 3 - Network falling back to cache |
 | Storage type | Flutter: Other |
-| Stored data type | Flutter: In-memory room search snapshot (base query + cached result pages 1–3) / Android: "TODO" |
+| Stored data type | Flutter: In-memory room search snapshot (base query + cached result pages 1–3) |
 
 <br>
 
@@ -64,7 +64,7 @@ This cache is also **memory-only** and tied to the current Flutter app session.
 | Possible antipatterns | • 4.6: Cached pages are discarded and the results screen becomes blank after connectivity is lost.<br>• 5.5: The user reaches the cache boundary but receives no indication that internet is required to continue.<br>• 3.3: The app says there are “no more rooms” when the real problem is lack of connectivity beyond the cached page window.<br>• 8.2: Repeated offline page navigation produces inconsistent transitions between cached pages and failure screens. |
 | Caching and retrieving strategy | 3 - Network falling back to cache |
 | Storage type | Flutter: Other |
-| Stored data type | Flutter: In-memory cached room result pages indexed by page number (1, 2, 3) / Android: "TODO" |
+| Stored data type | Flutter: In-memory cached room result pages indexed by page number (1, 2, 3) |
 
 ---
 
