@@ -9,7 +9,7 @@
 | — | *Pending Assignment* | Juanes | — |
 
 
-# [Auth]()
+# [Auth](http://github.com/G33-Moviles-2026-1/Wiki/wiki/Sprint-3%E2%80%90Auth)
 # [Bookings]()
 # [Navigation/Paths]()
 # [Rooms]()
