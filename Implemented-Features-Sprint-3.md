@@ -7,7 +7,6 @@ These features were implemented by Daniel Ortiz (flutter) & Mateo Rubio (kotlin)
 - Login / logout.
 - Auth, Auth-gated screens.
 
-
 ## Schedule: 
 These features were implemented by Daniel Ortiz (flutter) & Mateo Rubio (kotlin)
 - Upload Schedule Manually/ICS
@@ -42,11 +41,12 @@ These features were implemented by Juan Esteban Alvarez (flutter) & Gabriel Aris
 
 # Sprint 3:
 
-## Auth:
+## Auth & Network:
 
 These features were implemented by Daniel Ortiz (flutter) & Mateo Rubio (kotlin)
 
-- Session cookie persistence (Dio + CookieJar)
+- Session cookie persistence
+- Offline Network Guard
 
 ## Rooms:
 Juan Esteban Alvarez (flutter) & Gabriel Aristizabal (kotlin).
