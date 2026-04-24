@@ -89,10 +89,8 @@ This cache is also **memory-only** and tied to the current Flutter app session.
 
 ## Local Storage:
 
-### Flutter:
+### Both:
 
 None.
 
-The current Flutter rooms implementation does not use persistent local storage for room search results or home search parameters. Both the search-results cache and the home-parameters cache are memory-only and are discarded when the app process/provider container is destroyed.
-
-### Kotlin: TODO
+The current Flutter and kotlin rooms implementation does not use persistent local storage for room search results or home search parameters. Both the search-results cache and the home-parameters cache are memory-only and are discarded when the app process/provider container is destroyed.
