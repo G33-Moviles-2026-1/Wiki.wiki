@@ -1,6 +1,8 @@
 # Sprint 2:
 
-## Auth: Daniel Ortiz (flutter) & Mateo Rubio (kotlin)
+## Auth:
+
+These features were implemented by Daniel Ortiz (flutter) & Mateo Rubio (kotlin)
 
 - Login / logout.
 - Auth, Auth-gated screens.
@@ -9,11 +11,11 @@
 
 ## Rooms: 
 
-- Juan Esteban Alvarez (flutter) & Gabriel Aristizabal (kotlin):
+- These features were implemented by Juan Esteban Alvarez (flutter) & Gabriel Aristizabal (kotlin):
 
 Home search — filter by date, time, capacity, building 
 
-- Cesar Avellaneda (flutter) & Juan David Roa (kotlin):
+- These features were implemented by Cesar Avellaneda (flutter) & Juan David Roa (kotlin):
 
 Results list.
 
@@ -22,7 +24,8 @@ Home search — filter by nearby.
 Room detail — availability slots by date, utilities grid, date picker.
 
 
-## Bookings: Juan Esteban Alvarez (flutter) & Gabriel Aristizabal (kotlin).
+## Bookings: 
+These features were implemented by Juan Esteban Alvarez (flutter) & Gabriel Aristizabal (kotlin).
 
 View my bookings
 
@@ -33,11 +36,14 @@ Delete booking
 
 # Sprint 3:
 
-## Auth: Daniel Ortiz (flutter) & Mateo Rubio (kotlin)
+## Auth:
+
+These features were implemented by Daniel Ortiz (flutter) & Mateo Rubio (kotlin)
 
 Session cookie persistence (Dio + CookieJar)
 
-## Rooms: Juan Esteban Alvarez (flutter) & Gabriel Aristizabal (kotlin).
+## Rooms:
+Juan Esteban Alvarez (flutter) & Gabriel Aristizabal (kotlin).
 
 In-memory LRU cache for search results (RoomSearchMemoryCache)
 
