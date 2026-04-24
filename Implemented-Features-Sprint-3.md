@@ -17,7 +17,7 @@ These features were implemented by Daniel Ortiz (flutter) & Mateo Rubio (kotlin)
 
 These features were implemented by Juan Esteban Alvarez (flutter) & Gabriel Aristizabal (kotlin):
 
-- Home search — filter by date, time, capacity, building 
+- Home search — filter by date, time, room utilities, building, floor
 
 These features were implemented by Cesar Avellaneda (flutter) & Juan David Roa (kotlin):
 
