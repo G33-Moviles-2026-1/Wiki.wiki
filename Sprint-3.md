@@ -38,7 +38,7 @@
 
 # Multi-threading Strategies
 
-## [Flutter](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Multi%E2%80%90threading-Strategies-Flutter)
+##  - [Flutter](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Multi%E2%80%90threading-Strategies-Flutter)
 
-## [Kotlin](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Multi%E2%80%90threading-Strategies-Kotlin)
+## - [Kotlin](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Multi%E2%80%90threading-Strategies-Kotlin)
 
