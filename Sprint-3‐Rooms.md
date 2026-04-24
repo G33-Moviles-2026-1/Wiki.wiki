@@ -4,6 +4,11 @@
 
 The Flutter rooms search flow uses a bounded in-memory cache for the **last successful search only**. After page 1 is fetched successfully from the backend, the app stores that page in memory and then silently prefetches pages 2 and 3 in the background. The cached pages are indexed by page number and reused only for that same last successful search snapshot.
 
+### Search Results Paging Cache — Kotlin
+
+he Kotlin rooms search flow uses a bounded in-memory snapshot cache for the last successful search only. After page 1 is fetched successfully from backend, it stores page 1 in memory and silently prefetches pages 2 and 3 in background. Cached pages are indexed by page number and reused only for that same last successful search snapshot.
+
+
 This is a **SparseArray-style** cache in the sense that it stores a small sparse subset of integer-indexed result pages:
 
 - page 1
@@ -18,25 +23,6 @@ It is **not** LRU, because it does not keep multiple historical searches and doe
 - Prefetch failures are silent and never block the UI.
 - A new successful search replaces the old cached snapshot entirely.
 - Only the first 3 pages are eligible for offline fallback.
-
-### Search Results Paging Cache — Kotlin
-
-he Kotlin rooms search flow uses a bounded in-memory snapshot cache for the last successful search only. After page 1 is fetched successfully from backend, it stores page 1 in memory and silently prefetches pages 2 and 3 in background. Cached pages are indexed by page number and reused only for that same last successful search snapshot.
-
-This is effectively the same SparseArray-style idea (small sparse subset of integer-indexed pages):
-
-page 1
-page 2
-page 3
-It is not LRU (does not keep multiple historical searches, no recency-based eviction) and not persistent storage (memory-only during current app process/session).
-
-Behavior summary (same as Flutter):
-
-Cache is created only after a successful page-1 search response.
-Pages 2 and 3 are prefetched in the background.
-Prefetch failures are silent and never block the UI.
-A new successful search replaces the old cached snapshot entirely.
-Only the first 3 pages are eligible for offline fallback.
 
 ### Home Search Parameters Cache — Flutter
 
