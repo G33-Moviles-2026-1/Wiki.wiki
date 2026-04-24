@@ -12,17 +12,7 @@
 | **Type 1** | What are the most favorited rooms by the users? | — | Gabriel |
 | — | *Pending Assignment* | Juanes | — |
 
-# Eventual Conectivity Strategies
-
-* Gabriel: Memory Queue. Events that cannot be sent are held in an in-memory queue and retried when the system reports that a network with Internet is available through a NetworkCallback.
-
-* Roa/Cesar: Bookings can be eliminated or created even without connectivity and when the device has connection again it sends the petition to the back and informs the user that the petition was effective.
-
-Sign In, Login y 3 pantallas de Schedule (Daniel y Mateo)
-
-Eventos de analítica [Near By and Schedule](se mandan apenas se recupera conexion) (Juanes y Gabriel)
-
-Please check the [Managed Eventual Conectivity Scenarios](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Eventual-Scenarios).
+# [Eventual Conectivity Strategies](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Eventual-Scenarios)
 
 # Local Storage Strategies
 * Gabriel: DataStore Preferences. The app uses DataStore Preferences with a single JSON blob (via Gson) because it is enough to persist the room list in a simple, stable way across sessions without a relational database.
