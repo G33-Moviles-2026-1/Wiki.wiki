@@ -27,12 +27,12 @@
 > | c. SQLite | c. Preferences |
 > | d. Files | d. Other |
 > | e. Other | NA | 
-# [Auth & Network](http://github.com/G33-Moviles-2026-1/Wiki/wiki/Sprint-3%E2%80%90Auth-&-Network)
-# [Bookings](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Sprint-3%E2%80%90Bookings)
-# [Navigation/Paths](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Sprint%E2%80%903%E2%80%90Navigation-Paths)
-# [Rooms](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Sprint-3%E2%80%90Rooms)
-# [Favorites](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Sprint-3%E2%80%90Favorites)
-# [Schedule](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Sprint%E2%80%903%E2%80%90Schedule)
+## [Auth & Network](http://github.com/G33-Moviles-2026-1/Wiki/wiki/Sprint-3%E2%80%90Auth-&-Network)
+## [Bookings](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Sprint-3%E2%80%90Bookings)
+## [Navigation/Paths](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Sprint%E2%80%903%E2%80%90Navigation-Paths)
+## [Rooms](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Sprint-3%E2%80%90Rooms)
+## [Favorites](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Sprint-3%E2%80%90Favorites)
+## [Schedule](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Sprint%E2%80%903%E2%80%90Schedule)
 
 # Multi-threading Strategies
 
