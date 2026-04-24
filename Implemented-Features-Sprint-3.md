@@ -46,8 +46,7 @@ These features were implemented by Daniel Ortiz (flutter) & Mateo Rubio (kotlin)
 
 ## Rooms:
 Juan Esteban Alvarez (flutter) & Gabriel Aristizabal (kotlin).
-
-In-memory LRU cache for search results (RoomSearchMemoryCache)
+- In-memory LRU cache for search results (RoomSearchMemoryCache)
 
 ## Bookings:
 
