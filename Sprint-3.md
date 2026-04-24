@@ -5,8 +5,8 @@
 | :--- | :--- | :--- | :--- |
 | **Type 2** | Given a location and a room, what is the path to get to that room? | Cesar | Roa |
 | **Type 2** | What are the most suitable rooms for a specific user, based on its favorites rooms, bookings history and uploaded schedule? | Daniel | Mateo |
-| **Type 1** | What are the most favorited rooms by the users? | — | Gabriel |
-| **Type 4** | What are the most popular room specifications suggested by the use-based recomendation system? | Juanes | — |
+| **Type 1** | What are the most favorited rooms by the users given a specific date range? | — | Gabriel |
+| **Type 4** | What are the most popular room specifications suggested by the use-based recomendation system given a specific date range? | Juanes | — |
 
 
 # Before reading Eventual Connectivity Scenarios:
