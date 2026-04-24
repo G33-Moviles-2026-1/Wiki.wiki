@@ -2,9 +2,10 @@
 
 ## Auth: Daniel Ortiz (flutter) & Mateo Rubio (kotlin)
 
-Login / logout.
-
-Auth-gated screens.
+- Login / logout.
+- Auth, Auth-gated screens.
+- Upload, Edit and Remove Schedule 
+- Find recommended classrooms by Schedule
 
 ## Rooms: 
 
