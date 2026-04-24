@@ -15,7 +15,7 @@ The current Flutter favorites implementation does not use a dedicated cache laye
 | Possible antipatterns | • 4.6: The favorite change is lost because the app waits for the backend and discards the user action offline.<br>• 5.2: The sync failure happens silently and the pending mutation is never retried.<br>• 8.1: Tapping the same favorite icon offline sometimes updates the UI optimistically and other times leaves the icon unchanged.<br>• 3.2: A raw Dio/network exception is shown instead of preserving the optimistic local state. |
 | Caching and retrieving strategy | 2 Network only |
 | Storage type | Flutter: SQLite |
-| Stored data type | Flutter: Favorite room snapshot (`roomId`, `buildingCode`, `buildingName`, `roomNumber`, `capacity`, `reliability`, `utilities`, `syncState`, `savedAt`, `updatedAt`, `lastError`) + favorite mutation (`opId`, `roomId`, `operation`, `attemptCount`, `lastError`, `createdAt`, `updatedAt`) / Android: "TODO" |
+| Stored data type | Flutter: Favorite room snapshot (`roomId`, `buildingCode`, `buildingName`, `roomNumber`, `capacity`, `reliability`, `utilities`, `syncState`, `savedAt`, `updatedAt`, `lastError`) + favorite mutation (`opId`, `roomId`, `operation`, `attemptCount`, `lastError`, `createdAt`, `updatedAt`) |
 
 <br>
 
