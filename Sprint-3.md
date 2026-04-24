@@ -24,8 +24,8 @@
 > |-------|-----|
 > | a. Shared Preferences | a. SQLite |
 > | b. Room   | b. Cache Manager |
-> | c. SQLite | c. Other |
-> | d. Files | NA |
+> | c. SQLite | c. Preferences |
+> | d. Files | d. Other |
 > | e. Other | NA | 
 # [Auth & Network](http://github.com/G33-Moviles-2026-1/Wiki/wiki/Sprint-3%E2%80%90Auth-&-Network)
 # [Bookings](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Sprint-3%E2%80%90Bookings)
