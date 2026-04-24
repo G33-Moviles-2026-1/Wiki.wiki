@@ -59,6 +59,8 @@ This is implemented as an **ArrayMap-style** cache because it stores a small fix
 - since time
 - until time
 
+If no cached snapshot exists yet, the home screen falls back to its built-in defaults that are the same as in Flutter:
+
 This cache is also **memory-only** and tied to the current Flutter app session.
 
 ## Eventual Connectivity Scenarios:
