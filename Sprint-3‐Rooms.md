@@ -9,7 +9,7 @@ The Flutter rooms search flow uses a bounded in-memory cache for the **last succ
 he Kotlin rooms search flow uses a bounded in-memory snapshot cache for the last successful search only. After page 1 is fetched successfully from backend, it stores page 1 in memory and silently prefetches pages 2 and 3 in background. Cached pages are indexed by page number and reused only for that same last successful search snapshot.
 
 
-This is a **SparseArray-style** cache in the sense that it stores a small sparse subset of integer-indexed result pages:
+This is a **SparseArray-style** cache in the sense that it stores a small sparse subset of integer-indexed result pages (BOTH):
 
 - page 1
 - page 2
@@ -17,7 +17,7 @@ This is a **SparseArray-style** cache in the sense that it stores a small sparse
 
 It is **not** LRU, because it does not keep multiple historical searches and does not evict by recency. It is **not** persistent storage either. It lives only in memory during the current app session.
 
-**Behavior summary:**
+**Behavior summary: (BOTH)**
 - Cache is created only after a successful page-1 search response.
 - Pages 2 and 3 are prefetched in the background.
 - Prefetch failures are silent and never block the UI.
