@@ -34,8 +34,6 @@
 # [Favorites](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Sprint-3%E2%80%90Favorites)
 # [Schedule](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Sprint%E2%80%903%E2%80%90Schedule)
 
-# [Eventual Conectivity Strategies](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Eventual-Scenarios)
-
 # Multi-threading Strategies
 
 ## [- Flutter](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Multi%E2%80%90threading-Strategies-Flutter)
