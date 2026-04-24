@@ -24,5 +24,3 @@
 
 ## [Kotlin](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Multi%E2%80%90threading-Strategies-Kotlin)
 
-
-[SPRINT 3 Strategies for Schedule and Authentication](https://github.com/G33-Moviles-2026-1/Wiki/wiki/SPRINT-3-STRATEGIES-%E2%80%90-Schedule-and-Auth)
