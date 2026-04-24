@@ -10,7 +10,7 @@
 
 
 # [Auth](http://github.com/G33-Moviles-2026-1/Wiki/wiki/Sprint-3%E2%80%90Auth)
-# [Bookings](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Sprint3%E2%80%90Bookings#eventual-connectivity-scenarios)
+# [Bookings](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Sprint-3%E2%80%90Bookings)
 # [Navigation/Paths](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Sprint%E2%80%903%E2%80%90Navigation-Paths)
 # [Rooms](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Sprint3%E2%80%90Rooms)
 # [Favorites](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Sprint-3%E2%80%90Favorites)
