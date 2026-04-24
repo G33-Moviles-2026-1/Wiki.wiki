@@ -2,17 +2,17 @@
 
 ## 1. `async` / `await` — Non-blocking API Calls
 
-**Protocol:** `Future<T>`, `async`/`await` keywords
+**Protocol:** `async`/`await`
 
 **Where:** All use cases, repositories, notifiers, and widget event handlers.
 
-**Reason:** Every network request suspends the current function at each `await`, returning control to the event loop so the UI keeps rendering at 60fps. Without it, a 300ms API call would freeze the UI for 300ms, dropping ~18 frames and showing a stuck loading indicator.
+**Reason:** Every network request suspends the current function at each `await`, returning control to the event loop so the UI keeps rendering. Without it, a slow API call would freeze the UI, dropping frames and showing a stuck loading indicator.
 
 ---
 
 ## 2. `compute()` — One-shot Background Isolate
 
-**Protocol:** `compute(function, argument)` — Flutter wrapper over `Isolate.run()`
+**Protocol:** `compute(function, argument)`
 
 **Where:** Room availability parsing in the rooms data layer.
 
@@ -26,7 +26,7 @@
 
 **Where:** `PathNotifier.build()`, bookings notifier load.
 
-**Reason:** Riverpod's `build()` must return state synchronously. To kick off async work (SQLite read, network call) without blocking the first frame, the work is scheduled into the microtask queue. Microtasks run after the current event loop turn completes but before the next frame, giving zero-delay first render with async work starting immediately after.
+**Reason:** Some screens need to load data from local storage or the network as soon as they open, but the screen setup runs synchronously — it cannot wait for async work before showing the UI. Scheduling the load as a microtask lets the screen render instantly with an empty or loading state, then update automatically the moment the data is ready, without blocking the first frame.
 
 ---
 
@@ -36,7 +36,7 @@
 
 **Where:** Bookings list, navigation path cache restore on screen open.
 
-**Reason:** Two operations run in sequence — first read local SQLite (instant), emit state so the user sees data immediately; then fetch from network, emit updated state. Each phase is independently non-fatal. User sees data in under 16ms regardless of network conditions.
+**Reason:** Two operations run in sequence — first read local SQLite (instant), emit state so the user sees data immediately; then fetch from network, emit updated state. Each phase is independently non-fatal.
 
 ---
 
@@ -60,26 +60,6 @@
 
 ---
 
-## 7. `addPostFrameCallback` — Post-render Async Trigger
-
-**Protocol:** `WidgetsBinding.instance.addPostFrameCallback(callback)`
-
-**Where:** Room detail body `initState()` — triggers availability load.
-
-**Reason:** Async state mutations cannot safely fire during `initState()` because the widget tree is not yet fully built and `ref` is not ready. Deferring to the first frame callback guarantees the widget is mounted and Riverpod state can be safely mutated.
-
----
-
-## 8. `ref.listen` — Reactive Async Side Effects
-
-**Protocol:** Riverpod `ref.listen(provider, callback)`
-
-**Where:** App-wide sync result dialog, create booking screen, my bookings screen.
-
-**Reason:** Decouples async background work (queue flush, network result) from UI reactions (show dialog, pop screen, show snackbar). The notifier emits state; the widget reacts. No polling, no shared mutable UI references in the business logic layer.
-
----
-
 ## Summary
 
 | Strategy | Protocol | Purpose |
@@ -90,5 +70,3 @@
 | Two-phase cache + network | Sequential `await` with isolated `try`/`catch` | Instant cached UI then background refresh |
 | Connectivity polling | `Stream.periodic` + `asyncMap` | Non-stacking continuous reachability check |
 | Offline queue flush | `await` loop on recovery stream | Order-preserving sequential action replay |
-| Post-render async trigger | `addPostFrameCallback` | Safe async start after widget tree built |
-| Reactive side effects | `ref.listen` | UI reaction to async state without polling |
