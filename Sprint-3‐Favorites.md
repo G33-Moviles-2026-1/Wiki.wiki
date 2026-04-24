@@ -13,7 +13,7 @@ The current Flutter favorites implementation does not use a dedicated cache laye
 | Event description | The user taps the favorite icon on a room card in the results screen while the device has no active internet connection or the backend is temporarily unreachable. |
 | System response | The application applies the favorite change optimistically in Flutter local state and persists the mutation in local SQLite. If the room was not previously a favorite, a room snapshot is stored locally with `syncState = pending_add` and an `add` mutation row is inserted. If the room was already a favorite, the local row is marked `pending_remove` and a `remove` mutation row is inserted. A background sync attempt is triggered immediately; if it still fails, the mutation remains pending and is retried the next time favorites are loaded or another sync-triggering favorites action occurs. |
 | Possible antipatterns | • 4.6: The favorite change is lost because the app waits for the backend and discards the user action offline.<br>• 5.2: The sync failure happens silently and the pending mutation is never retried.<br>• 8.1: Tapping the same favorite icon offline sometimes updates the UI optimistically and other times leaves the icon unchanged.<br>• 3.2: A raw Dio/network exception is shown instead of preserving the optimistic local state. |
-| Caching and retrieving strategy | 2 Network only |
+| Caching and retrieving strategy | 2 - Network only |
 | Storage type | Flutter: SQLite |
 | Stored data type | Flutter: Favorite room snapshot (`roomId`, `buildingCode`, `buildingName`, `roomNumber`, `capacity`, `reliability`, `utilities`, `syncState`, `savedAt`, `updatedAt`, `lastError`) + favorite mutation (`opId`, `roomId`, `operation`, `attemptCount`, `lastError`, `createdAt`, `updatedAt`) |
 
@@ -24,9 +24,9 @@ The current Flutter favorites implementation does not use a dedicated cache laye
 | Event description | The user taps the favorite action from the room detail screen while there is no internet connection or the backend cannot be reached. |
 | System response | The application follows the same Flutter favorites mutation flow used in results: it writes the favorite snapshot locally, marks the row as `pending_add` or `pending_remove`, inserts the corresponding mutation row, and immediately reflects the change in local favorite state. A background sync attempt is launched right away. If that attempt fails because connectivity is still unavailable, the mutation is kept in SQLite and retried later when the favorites repository sync path runs again. |
 | Possible antipatterns | • 4.6: The heart icon changes back after tap because the app depends entirely on immediate server confirmation.<br>• 5.4: The action fails offline but the UI remains silent, leaving the user unsure whether the room was saved or removed.<br>• 8.2: Repeating the same tap sequence offline produces inconsistent local states in detail versus results.<br>• 7: The room stays permanently stuck in a pending state because the retry path is never re-entered after connectivity returns. |
-| Caching and retrieving strategy | 2 Network only |
-| Storage type | Flutter: SQLite / Android: "TODO" |
-| Stored data type | Flutter: Favorite room snapshot (`roomId`, `buildingCode`, `buildingName`, `roomNumber`, `capacity`, `reliability`, `utilities`, `syncState`, `savedAt`, `updatedAt`, `lastError`) + favorite mutation (`opId`, `roomId`, `operation`, `attemptCount`, `lastError`, `createdAt`, `updatedAt`) / Android: "TODO" |
+| Caching and retrieving strategy | 2 - Network only |
+| Storage type | Flutter: SQLite |
+| Stored data type | Flutter: Favorite room snapshot (`roomId`, `buildingCode`, `buildingName`, `roomNumber`, `capacity`, `reliability`, `utilities`, `syncState`, `savedAt`, `updatedAt`, `lastError`) + favorite mutation (`opId`, `roomId`, `operation`, `attemptCount`, `lastError`, `createdAt`, `updatedAt`) |
 
 <br>
 
@@ -35,9 +35,9 @@ The current Flutter favorites implementation does not use a dedicated cache laye
 | Event description | The user removes a room from the favorites screen while offline, and optionally taps **Undo** from the snackbar before it disappears. |
 | System response | The application removes the room from the visible Flutter favorites list immediately by marking it `pending_remove`, then shows a snackbar with an **Undo** action. If the user does nothing, the room remains hidden from the visible favorites list and the pending remove stays stored locally until the next sync attempt. If the user taps **Undo** before the snackbar expires, the room is restored to the list immediately and the notifier issues the inverse local mutation so the room returns to the saved favorites state in Flutter. The background sync attempt remains best-effort: if connectivity is still unavailable, pending mutations stay in SQLite until later synchronization. |
 | Possible antipatterns | • 4.6: The room disappears from favorites with no way to restore it locally.<br>• 5.5: The app removes the room but never tells the user that undo is available.<br>• 8.1: Sometimes the removed room can be undone and other times it cannot, under the same offline conditions.<br>• 3.3: The app reports “No favorites found” without clarifying that the room is only hidden pending sync/removal. |
-| Caching and retrieving strategy | 2 Network only |
-| Storage type | Flutter: SQLite / Android: "TODO" |
-| Stored data type | Flutter: Favorite room snapshot (`roomId`, `buildingCode`, `buildingName`, `roomNumber`, `capacity`, `reliability`, `utilities`, `syncState`, `savedAt`, `updatedAt`, `lastError`) + favorite mutation (`opId`, `roomId`, `operation`, `attemptCount`, `lastError`, `createdAt`, `updatedAt`) + transient snackbar undo UI state / Android: "TODO" |
+| Caching and retrieving strategy | 2 - Network only |
+| Storage type | Flutter: SQLite |
+| Stored data type | Flutter: Favorite room snapshot (`roomId`, `buildingCode`, `buildingName`, `roomNumber`, `capacity`, `reliability`, `utilities`, `syncState`, `savedAt`, `updatedAt`, `lastError`) + favorite mutation (`opId`, `roomId`, `operation`, `attemptCount`, `lastError`, `createdAt`, `updatedAt`) + transient snackbar undo UI state |
 
 ---
 
