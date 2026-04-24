@@ -30,7 +30,7 @@ The current Kotlin favorites implementation does not use a network-only favorite
 | Possible antipatterns | • 4.6: The heart icon changes back after tap because the app depends entirely on immediate server confirmation.<br>• 5.4: The action fails offline but the UI remains silent, leaving the user unsure whether the room was saved or removed.<br>• 8.2: Repeating the same tap sequence offline produces inconsistent local states in detail versus results.<br>• 7: The room stays permanently stuck in a pending state because the retry path is never re-entered after connectivity returns. |
 | Caching and retrieving strategy | 2 - Network only |
 | Storage type | Flutter: SQLite, Kotlin: Room |
-| Stored data type | Flutter: Favorite room snapshot (`roomId`, `buildingCode`, `buildingName`, `roomNumber`, `capacity`, `reliability`, `utilities`, `syncState`, `savedAt`, `updatedAt`, `lastError`) + favorite mutation (`opId`, `roomId`, `operation`, `attemptCount`, `lastError`, `createdAt`, `updatedAt`)<br><br>Favorite room snapshot (userKey, roomId, name, building, buildingCode, capacity, utilitiesJson) + pending favorite mutation (id, actionType=ADD_FAVORITE/DELETE_FAVORITE, payload, localClassId=userKey::roomId) |
+| Stored data type | Flutter: Favorite room snapshot (`roomId`, `buildingCode`, `buildingName`, `roomNumber`, `capacity`, `reliability`, `utilities`, `syncState`, `savedAt`, `updatedAt`, `lastError`) + favorite mutation (`opId`, `roomId`, `operation`, `attemptCount`, `lastError`, `createdAt`, `updatedAt`)<br><br>Kotlin: Favorite room snapshot (userKey, roomId, name, building, buildingCode, capacity, utilitiesJson) + pending favorite mutation (id, actionType=ADD_FAVORITE/DELETE_FAVORITE, payload, localClassId=userKey::roomId) |
 
 <br>
 
@@ -41,7 +41,7 @@ The current Kotlin favorites implementation does not use a network-only favorite
 | Possible antipatterns | • 4.6: The room disappears from favorites with no way to restore it locally.<br>• 5.5: The app removes the room but never tells the user that undo is available.<br>• 8.1: Sometimes the removed room can be undone and other times it cannot, under the same offline conditions.<br>• 3.3: The app reports “No favorites found” without clarifying that the room is only hidden pending sync/removal. |
 | Caching and retrieving strategy | 2 - Network only |
 | Storage type | Flutter: SQLite |
-| Stored data type | Flutter: Favorite room snapshot (`roomId`, `buildingCode`, `buildingName`, `roomNumber`, `capacity`, `reliability`, `utilities`, `syncState`, `savedAt`, `updatedAt`, `lastError`) + favorite mutation (`opId`, `roomId`, `operation`, `attemptCount`, `lastError`, `createdAt`, `updatedAt`) + transient snackbar undo UI state |
+| Stored data type | Flutter: Favorite room snapshot (`roomId`, `buildingCode`, `buildingName`, `roomNumber`, `capacity`, `reliability`, `utilities`, `syncState`, `savedAt`, `updatedAt`, `lastError`) + favorite mutation (`opId`, `roomId`, `operation`, `attemptCount`, `lastError`, `createdAt`, `updatedAt`) + transient snackbar undo UI state<br><br>Kotlin: Favorite room snapshot (userKey, roomId, name, building, buildingCode, capacity, utilitiesJson) + pending favorite mutation (id, actionType=ADD_FAVORITE/DELETE_FAVORITE, payload, localClassId=userKey::roomId) |
 
 ---
 
