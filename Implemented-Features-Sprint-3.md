@@ -46,7 +46,7 @@ These features were implemented by Juan Esteban Alvarez (flutter) & Gabriel Aris
 
 These features were implemented by Daniel Ortiz (flutter) & Mateo Rubio (kotlin)
 
-Session cookie persistence (Dio + CookieJar)
+- Session cookie persistence (Dio + CookieJar)
 
 ## Rooms:
 Juan Esteban Alvarez (flutter) & Gabriel Aristizabal (kotlin).
@@ -55,23 +55,23 @@ In-memory LRU cache for search results (RoomSearchMemoryCache)
 
 ## Bookings:
 
-These features were implemented by Cesar Avellaneda (flutter) & Juan David Roa (kotlin):
+- These features were implemented by Cesar Avellaneda (flutter) & Juan David Roa (kotlin):
 
-Local Storage Active Bookings 
+- Local Storage Active Bookings 
 
-Eventual connectivity for create + delete — queued offline, flushed on reconnect
+- Eventual connectivity for create + delete — queued offline, flushed on reconnect
 
 ## Favorites
 
-These features were implemented by Juan Esteban Alvarez (flutter) & Gabriel Aristizabal (kotlin).
+- These features were implemented by Juan Esteban Alvarez (flutter) & Gabriel Aristizabal (kotlin).
 
-Toggle favorite from search results / room detail
+- Toggle favorite from search results / room detail
 
-Favorite list view
+- Favorite list view
 
-Eventual connectivity for add/remove favorites (mutation queue in Drift)
+- Eventual connectivity for add/remove favorites (mutation queue in Drift)
 
-Local Storage Favorites
+- Local Storage Favorites
 
 ## Navigation (Paths) 
 
