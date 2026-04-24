@@ -18,6 +18,7 @@ These features were implemented by Daniel Ortiz (flutter) & Mateo Rubio (kotlin)
 These features were implemented by Juan Esteban Alvarez (flutter) & Gabriel Aristizabal (kotlin):
 
 - Home search — filter by date, time, room utilities, building, floor
+- Results sorted by active bookings similarity when nearby turned off
 
 These features were implemented by Cesar Avellaneda (flutter) & Juan David Roa (kotlin):
 
