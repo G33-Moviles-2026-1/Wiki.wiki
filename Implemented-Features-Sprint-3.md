@@ -40,6 +40,7 @@ These features were implemented by Daniel Ortiz (flutter) & Mateo Rubio (kotlin)
 - Offline authentication fallback using locally cached user session
 
 ## Schedule:
+These features were implemented by Daniel Ortiz (flutter) & Mateo Rubio (kotlin)
 - Complete offline first schedule experience
 - Caching results for recommended classrooms for schedule dates
 - Local-first schedule loading (weekly schedule resolved from local storage)
