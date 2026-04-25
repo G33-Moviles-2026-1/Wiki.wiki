@@ -9,6 +9,9 @@
 | **Type 4** | What are the most popular room specifications suggested by the use-based recomendation system given a specific date range? | Juanes | — |
 
 
+# [Ethics video](https://docs.google.com/videos/d/1ZYGvbhuF_P7QbErBa1uPHoARrAR5WZ0ibrdOWnDOR0s/edit?usp=sharing)
+
+
 # Before reading Eventual Connectivity Scenarios:
 * Please check the [List of Connectivity Antipatterns](https://github.com/G33-Moviles-2026-1/Wiki/wiki/List-Connectivity-Antipatterns) numeration while reading the connectivity scenarios
 * Please take into account the Caching Retrieving Strategy Options while reading the connectivity scenarios:
