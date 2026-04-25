@@ -36,11 +36,14 @@ These features were implemented by Juan Esteban Alvarez (flutter) & Gabriel Aris
 
 ## Auth:
 These features were implemented by Daniel Ortiz (flutter) & Mateo Rubio (kotlin)
-- Session cookie persistence
+- Session persistence using cookies and local storage
+- Offline authentication fallback using locally cached user session
 
 ## Schedule:
 - Complete offline first schedule experience
 - Caching results for recommended classrooms for schedule dates
+- Local-first schedule loading (weekly schedule resolved from local storage)
+- Batched sync feedback for queued offline actions
 
 ## Rooms:
 These features were implemented by Juan Esteban Alvarez (flutter) & Gabriel Aristizabal (kotlin)
