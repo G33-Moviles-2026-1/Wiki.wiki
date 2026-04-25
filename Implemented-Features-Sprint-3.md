@@ -48,7 +48,7 @@ These features were implemented by Juan Esteban Alvarez (flutter) & Gabriel Aris
 - In-memory Map cache for search parameters in homepage
 - Eventual connectivity fallback for uncached results
 
-These features were implemented by Daniel Ortiz (flutter) & Mateo Rubio (kotlin)
+These features were implemented by Mateo Rubio (kotlin)
 - Automatized Room Recommendation based on user favorite rooms, bookings, schedule and real-time swipe feedback (Reinforcement Learning)
 
 ## Bookings:
@@ -74,5 +74,5 @@ These features were implemented by Cesar Avellaneda (flutter) & Juan David Roa (
 These features were implemented by Juan Esteban Alvarez (flutter) & Gabriel Aristizabal (kotlin).
 - Local storage for theme preferences
 
-These features were implemented by Daniel Ortiz (flutter) & Mateo Rubio (kotlin)
+These features were implemented by Mateo Rubio (kotlin)
 - Seamless offline fallback that serves locally cached rooms during network drops and automatically syncs queued user actions once connectivity returns.
