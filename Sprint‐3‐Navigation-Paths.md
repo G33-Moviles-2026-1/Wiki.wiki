@@ -12,6 +12,7 @@ This strategy was chosen to avoid redundant network calls for repeated route que
 
 ### Kotlin — LRU Cache (In-Memory + DataStore Persistence)
 The navigation feature implements a least recently used caching strategy with a capacity of 10 routes, utilizing a linked hash map structure to manage in-memory access and eviction. This memory-based cache is backed by a persistent key-value store that saves a serialized snapshot of the entire navigation state—including the cached routes, the path history, and the current history index—whenever the state changes. When a user requests a route, the system first queries the in-memory structure; if the data is present, it is returned instantly and its access order is updated. If the route is not found, it is fetched from the network and added to the cache, triggering the eviction of the oldest entry if the maximum capacity has been reached.
+
 This persistence mechanism ensures that both the cached routes and the user's navigation history are fully restored when the app restarts. By serializing the state into a JSON format and saving it to local storage, the application avoids redundant network calls for previously calculated paths and preserves the user's exact position within their navigation history. This strategy was chosen to provide a seamless, responsive experience that maintains continuity across sessions while strictly bounding memory usage through a defined eviction policy.
 
 ## Local Storage:
