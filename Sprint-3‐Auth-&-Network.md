@@ -1,7 +1,6 @@
 # Caching Strategies:
 
-
-
+In this case we didnt implement any strategy that uses temporary cache for doing connectivity scenarios for Auth & Network.
 
 # Eventual Connectivity Scenarios:
 
