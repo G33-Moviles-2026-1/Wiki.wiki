@@ -1,9 +1,7 @@
 # Sprint 2:
 
 ## Auth:
-
 These features were implemented by Daniel Ortiz (flutter) & Mateo Rubio (kotlin)
-
 - Login / logout.
 - Auth, Auth-gated screens.
 
@@ -14,75 +12,58 @@ These features were implemented by Daniel Ortiz (flutter) & Mateo Rubio (kotlin)
 - Find recommended classrooms by Schedule
 
 ## Rooms: 
-
 These features were implemented by Juan Esteban Alvarez (flutter) & Gabriel Aristizabal (kotlin):
-
 - Home search — filter by date, time, room utilities, building, floor
 - Results sorted by active bookings similarity when nearby turned off
 
 These features were implemented by Cesar Avellaneda (flutter) & Juan David Roa (kotlin):
-
 - Results list.
 - Home search — filter by nearby.
 - Room detail — availability slots by date, utilities grid, date picker.
 
 
 ## Bookings: 
-
 These features were implemented by Juan Esteban Alvarez (flutter) & Gabriel Aristizabal (kotlin).
-
 - View my bookings
 - Create booking — date picker, time slot selector, purpose selector
 - Delete booking
 
-
 ## Global: 
-
 These features were implemented by Juan Esteban Alvarez (flutter) & Gabriel Aristizabal (kotlin).
-
 - Aware sensor for automatic dark/light theme toggle
-
 
 # Sprint 3:
 
 ## Auth & Network:
-
 These features were implemented by Daniel Ortiz (flutter) & Mateo Rubio (kotlin)
-
 - Session cookie persistence
 - Offline Network Guard
 
 ## Rooms:
-Juan Esteban Alvarez (flutter) & Gabriel Aristizabal (kotlin).
+These features were implemented by Juan Esteban Alvarez (flutter) & Gabriel Aristizabal (kotlin).
 - In-memory Map cache for search results (RoomSearchMemoryCache)
 - In-memory Map cache for search parameters in homepage
 - Eventual connectivity fallback for uncached results
 
 ## Bookings:
-
-- These features were implemented by Cesar Avellaneda (flutter) & Juan David Roa (kotlin):
+These features were implemented by Cesar Avellaneda (flutter) & Juan David Roa (kotlin):
 - Local Storage Active Bookings 
 - Eventual connectivity for create + delete — queued offline, flushed on reconnect
 
 ## Favorites
-
-- These features were implemented by Juan Esteban Alvarez (flutter) & Gabriel Aristizabal (kotlin).
+These features were implemented by Juan Esteban Alvarez (flutter) & Gabriel Aristizabal (kotlin).
 - Toggle favorite from search results / room detail
 - Favorite list view
 - Eventual connectivity for add/remove favorites in results screen, detail screen and favorites screen (mutation queue in Drift)
 - Local Storage Favorites
 
 ## Navigation (Paths) 
-
 These features were implemented by Cesar Avellaneda (flutter) & Juan David Roa (kotlin):
-
 - Paths screen.
 - GPS locate origin (nearest node from coordinates)
 - Step-by-step directions as scrollable cards with estimated duration
 
 
 ## Global: 
-
 These features were implemented by Juan Esteban Alvarez (flutter) & Gabriel Aristizabal (kotlin).
-
 - Local storage for theme preferences
