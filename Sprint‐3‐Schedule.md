@@ -20,37 +20,10 @@ When the application fetches automated room recommendations based on a user's sp
 
 # Local Storage:
 
-To guarantee a seamless offline experience and prevent data loss, UI freezing, or duplicate entries, the architecture utilizes a **Dual-Storage Approach**. This splits the responsibility between reading data for the UI and writing data for the server.
+The offline local storage strategies are applied when a user modifies their schedule, such as adding or deleting a class, while their device has no internet connection. In this situation, the application must immediately update the screen so the user sees their changes, while also securely saving those actions to be sent to the server once the connection is restored.
 
-## 1. The Read-Optimized Snapshot (The UI Cache)
-This layer acts as the immediate source of truth for the user interface, enabling Optimistic UI updates.
+To handle this smoothly, the schedule feature uses two main storage strategies.
 
-* **Storage Type:** File System (JSON) or Android `DataStore`.
-* **Data Format:** Serialized JSON representation of the user's complete schedule.
-* **Primary Purpose:** To provide immediate visual feedback. When a user adds or deletes a class offline, the app rewrites this file instantly. The UI observes this file and renders the changes in milliseconds.
-* **Antipatterns Prevented:** * *4.6 (Data Void):* The class doesn't disappear; it is safely written to the local file.
-    * *8.1 (Random Exceptions):* The UI doesn't rely on network calls to render, eliminating timeout crashes.
+The first strategy is a local JSON file cache. This file stores a complete, serialized copy of the user's current schedule. When the user makes a change offline, the app instantly overwrites this JSON file. The user interface constantly reads from this file, meaning the screen updates immediately without needing to wait for a network response. This prevents the app from freezing or losing the newly added class while offline.
 
-## 2. The Write-Optimized Action Queue (The Event Ledger)
-This layer acts as a secure, persistent ledger of every mutation the user makes while offline. 
-
-* **Storage Type:** SQLite Database (via Android `Room` library).
-* **Data Format:** Relational table (`OfflineAction`).
-* **Primary Purpose:** To securely log intent and guarantee delivery. Every action (Create, Update, Delete) is saved as an individual row.
-* **Entity Structure:**
-    * `id`: Locally generated UUID (crucial for idempotency).
-    * `action_type`: `CREATE`, `UPDATE`, or `DELETE`.
-    * `payload`: The JSON string of the specific class modified.
-    * `timestamp`: Epoch time to ensure actions are replayed in the exact order they occurred.
-    * `status`: `PENDING`, `SYNCING`, or `FAILED`.
-* **Antipatterns Prevented:**
-    * *9 (Redundant Duplicates):* If a user taps "Save" 5 times offline, the database performs an `UPSERT` using the same UUID. Only one action is queued.
-
-## The Recovery Protocol (Sync Manager)
-When the OS detects that internet connectivity has been restored, a background service (like Android `WorkManager`) executes the reconciliation process:
-
-1.  **Sequential Execution:** It reads the `OfflineAction` table, ordered strictly by `timestamp`.
-2.  **Queue Flushing:** It attempts to push each payload to the backend API sequentially. 
-3.  **Graceful Degradation:** * If an upload fails due to server error, the item remains `PENDING` in the database, and the user is subtly notified. *(Prevents Antipattern 5.2 - Silent Failure)*
-    * If a deletion fails, the status reverts, allowing the user to try again later. *(Prevents Antipattern 7 - Permanent Lock)*
-4.  **Authoritative Override:** Once the SQLite queue is completely empty, the app makes one final `GET` request to the backend. It takes this fresh, authoritative schedule and overwrites the Read-Optimized JSON file, guaranteeing 100% alignment between the phone and the cloud.
+The second strategy is a local database queue, typically built with SQLite. Instead of storing the whole schedule, this database acts as a ledger that records each specific action the user takes. Every time a class is added or deleted offline, a new row is created containing the action type, the class details, and a timestamp. When the device regains internet access, a background process reads this database queue sequentially and sends each action to the server. Once the queue is fully synced, the app downloads the final, authoritative schedule from the server and updates the JSON file cache to ensure everything is perfectly aligned.
