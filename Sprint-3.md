@@ -1,3 +1,5 @@
+# [Ethics video](https://docs.google.com/videos/d/1ZYGvbhuF_P7QbErBa1uPHoARrAR5WZ0ibrdOWnDOR0s/edit?usp=sharing)
+
 # [List of all Features Implemented (Sprint 2 and Sprint 3)](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Implemented-Features-Sprint-3)
 
 # Implemented BQs (Sprint 3 only)
@@ -7,9 +9,6 @@
 | **Type 2** | What are the most suitable rooms for a specific user, based on its favorites rooms, bookings history and uploaded schedule? | Daniel | Mateo |
 | **Type 1** | What are the most favorited rooms by the users given a specific date range? | — | Gabriel |
 | **Type 4** | What are the most popular room specifications suggested by the use-based recomendation system given a specific date range? | Juanes | — |
-
-
-# [Ethics video](https://docs.google.com/videos/d/1ZYGvbhuF_P7QbErBa1uPHoARrAR5WZ0ibrdOWnDOR0s/edit?usp=sharing)
 
 
 # Before reading Eventual Connectivity Scenarios:
