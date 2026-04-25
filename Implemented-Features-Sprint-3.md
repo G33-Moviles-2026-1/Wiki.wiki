@@ -9,7 +9,7 @@ These features were implemented by Daniel Ortiz (flutter) & Mateo Rubio (kotlin)
 These features were implemented by Daniel Ortiz (flutter) & Mateo Rubio (kotlin)
 - Upload Schedule Manually/ICS
 - Edit and Remove Schedule 
-- Find recommended classrooms by Schedule
+- Smart recommendations of available classrooms perfectly tailored to the user's free time blocks.
 
 ## Rooms: 
 These features were implemented by Juan Esteban Alvarez (flutter) & Gabriel Aristizabal (kotlin):
@@ -49,8 +49,7 @@ These features were implemented by Juan Esteban Alvarez (flutter) & Gabriel Aris
 - Eventual connectivity fallback for uncached results
 
 These features were implemented by Daniel Ortiz (flutter) & Mateo Rubio (kotlin)
-- Automatized Room Recommendation based on user favorite rooms, bookings, schedule and real-time swipe feedback (Reinforcement Learning).
-- 
+- Automatized Room Recommendation based on user favorite rooms, bookings, schedule and real-time swipe feedback (Reinforcement Learning)
 
 ## Bookings:
 These features were implemented by Cesar Avellaneda (flutter) & Juan David Roa (kotlin):
@@ -74,5 +73,6 @@ These features were implemented by Cesar Avellaneda (flutter) & Juan David Roa (
 ## Global: 
 These features were implemented by Juan Esteban Alvarez (flutter) & Gabriel Aristizabal (kotlin).
 - Local storage for theme preferences
+
 These features were implemented by Daniel Ortiz (flutter) & Mateo Rubio (kotlin)
-- Offline Network Guard
+- Seamless offline fallback that serves locally cached rooms during network drops and automatically syncs queued user actions once connectivity returns.
