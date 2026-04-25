@@ -34,16 +34,22 @@ These features were implemented by Juan Esteban Alvarez (flutter) & Gabriel Aris
 
 # Sprint 3:
 
-## Auth & Network:
+## Auth:
 These features were implemented by Daniel Ortiz (flutter) & Mateo Rubio (kotlin)
 - Session cookie persistence
-- Offline Network Guard
+
+## Schedule:
+- Complete offline first schedule experience
+- Caching results for recommended classrooms for schedule dates
 
 ## Rooms:
-These features were implemented by Juan Esteban Alvarez (flutter) & Gabriel Aristizabal (kotlin).
+These features were implemented by Juan Esteban Alvarez (flutter) & Gabriel Aristizabal (kotlin)
 - In-memory Map cache for search results (RoomSearchMemoryCache)
 - In-memory Map cache for search parameters in homepage
 - Eventual connectivity fallback for uncached results
+
+These features were implemented by Daniel Ortiz (flutter) & Mateo Rubio (kotlin)
+- User based quick rooms recommendations
 
 ## Bookings:
 These features were implemented by Cesar Avellaneda (flutter) & Juan David Roa (kotlin):
@@ -67,3 +73,5 @@ These features were implemented by Cesar Avellaneda (flutter) & Juan David Roa (
 ## Global: 
 These features were implemented by Juan Esteban Alvarez (flutter) & Gabriel Aristizabal (kotlin).
 - Local storage for theme preferences
+These features were implemented by Daniel Ortiz (flutter) & Mateo Rubio (kotlin)
+- Offline Network Guard
