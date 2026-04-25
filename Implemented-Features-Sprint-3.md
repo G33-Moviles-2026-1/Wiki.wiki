@@ -49,7 +49,7 @@ These features were implemented by Juan Esteban Alvarez (flutter) & Gabriel Aris
 - Eventual connectivity fallback for uncached results
 
 These features were implemented by Daniel Ortiz (flutter) & Mateo Rubio (kotlin)
-- User based quick rooms recommendations
+- User based automatic rooms search
 
 ## Bookings:
 These features were implemented by Cesar Avellaneda (flutter) & Juan David Roa (kotlin):
