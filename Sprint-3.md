@@ -1,4 +1,4 @@
-# [Ethics video](https://docs.google.com/videos/d/1ZYGvbhuF_P7QbErBa1uPHoARrAR5WZ0ibrdOWnDOR0s/edit?usp=sharing)
+# [Ethics video](https://youtu.be/EyFbhMylA70)
 
 # [List of all Features Implemented (Sprint 2 and Sprint 3)](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Implemented-Features-Sprint-3)
 
