@@ -78,5 +78,5 @@ These features were implemented by Cesar Avellaneda (flutter) & Juan David Roa (
 These features were implemented by Juan Esteban Alvarez (flutter) & Gabriel Aristizabal (kotlin).
 - Local storage for theme preferences
 
-These features were implemented by Mateo Rubio (kotlin)
+These features were implemented by Daniel Ortiz & Mateo Rubio (kotlin)
 - Seamless offline fallback that serves locally cached rooms during network drops and automatically syncs queued user actions once connectivity returns.
