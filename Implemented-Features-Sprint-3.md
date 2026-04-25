@@ -49,7 +49,8 @@ These features were implemented by Juan Esteban Alvarez (flutter) & Gabriel Aris
 - Eventual connectivity fallback for uncached results
 
 These features were implemented by Daniel Ortiz (flutter) & Mateo Rubio (kotlin)
-- Automatized Room Recommendation based on user favorite rooms, bookings, schedule and app interaction
+- Automatized Room Recommendation based on user favorite rooms, bookings, schedule and real-time swipe feedback (Reinforcement Learning).
+- 
 
 ## Bookings:
 These features were implemented by Cesar Avellaneda (flutter) & Juan David Roa (kotlin):
