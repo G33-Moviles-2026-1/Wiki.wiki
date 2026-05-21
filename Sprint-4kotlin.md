@@ -12,7 +12,7 @@ One Wi‑Fi blip can cause many HTTP calls and DB writes in parallel (schedule f
 ## 2. Booking sync: full table wipe + O(n²) duplicate matching
 
 ### Where
-BookingRepository.refreshBookings() — nested pendingCreates × remoteBookings.find { ... }, then bookingDao.clearAll(), two insertAll() calls. BookingsViewModel also observes repository.bookings Flow, so every refresh rebuilds the list and recomposes the bookings UI.
+BookingRepository.refreshBookings()  nested pendingCreates × remoteBookings.find { ... }, then bookingDao.clearAll(), two insertAll() calls. BookingsViewModel also observes repository.bookings Flow, so every refresh rebuilds the list and recomposes the bookings UI.
 
 ### Design
 Build a HashSet of keys (roomId, date, startTime prefix, endTime prefix) from remote bookings for O(n) duplicate detection. Replace clearAll() + bulk insert with upsert by id and delete only rows missing from server (keep PENDING_CREATE / PENDING_DELETE in SQL). Move PENDING_DELETE filter into BookingDao query instead of .filter in the Flow mapper.
@@ -23,7 +23,7 @@ For n bookings you do O(n²) comparisons, then delete and re-insert every row, w
 ## 3. Friends snapshot: four DB queries + redundant full refresh
 
 ### Where
-FriendsRepository.loadLocalSnapshot() — four getFriendsByRole() calls plus filterVisibleSuggestions(). FriendsViewModel.refreshAll() calls loadLocalSnapshot() twice per cycle; actions like accept/send often call applyLocalSnapshot() and refreshAll() (extra network + DB).
+FriendsRepository.loadLocalSnapshot()  four getFriendsByRole() calls plus filterVisibleSuggestions(). FriendsViewModel.refreshAll() calls loadLocalSnapshot() twice per cycle; actions like accept/send often call applyLocalSnapshot() and refreshAll() (extra network + DB).
 
 ### Design
 One DAO query: SELECT * FROM cached_friends WHERE userKey = :userKey, partition into roles in memory once. After local-only mutations (accept, send, delete), update FriendsUiState from the in-memory change or a single loadLocalSnapshot(); call refreshAllParallel() only on screen open, pull-to-refresh, or after reconnect debounce. Optionally expose Flow from Room so the UI does not manually reload.
@@ -34,7 +34,7 @@ Opening or updating friends does 4× disk reads and often 3× network round-trip
 ## 4. Results list: Compose items without stable keys
 
 ### Where
-ResultsScreen.kt — LazyColumn uses itemsIndexed(rooms) without key = { ... }. Pagination updates rooms in ResultsViewModel; favorite toggles may change favoriteIds and recompose cards.
+ResultsScreen.kt  LazyColumn uses itemsIndexed(rooms) without key = { ... }. Pagination updates rooms in ResultsViewModel; favorite toggles may change favoriteIds and recompose cards.
 
 ### Design
 Use items(rooms, key = { it.id }) { room -> ... } (or itemsIndexed with key = { _, room -> room.id }). Keep RoomCard parameters stable; consider remember(room.id) for heavy sub-composables.
@@ -45,7 +45,7 @@ Without keys, Compose cannot match old items to new ones when the list changes. 
 ## 5. NetworkMonitor health ping + duplicate “online” work
 
 ### Where
-NetworkMonitor.checkHealthWithRetries() — up to 3 HTTP GETs with delays after onAvailable / onCapabilitiesChanged. Successful API calls can also call reportNetworkSuccess(), but ping still runs independently. Every true on isOnline retriggers all collectors in §1.
+NetworkMonitor.checkHealthWithRetries()  up to 3 HTTP GETs with delays after onAvailable / onCapabilitiesChanged. Successful API calls can also call reportNetworkSuccess(), but ping still runs independently. Every true on isOnline retriggers all collectors in §1.
 
 ### Design
 Use HEAD or a tiny /health endpoint with 1–2 s timeouts; skip ping if a recent API call succeeded (timestamp last success). Debounce publishing isOnline = true until one check passes. Coalesce pingJob so overlapping callbacks do not start parallel jobs.
