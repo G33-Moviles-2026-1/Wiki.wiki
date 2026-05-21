@@ -5,7 +5,7 @@
 1. 
 
 # Micro-Optimizations:
-## [Flutter]()
+## [Flutter](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Optimizations-Flutter)
 ## [Kotlin](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Sprint-4kotlin)
 
 # Implemented Features (with eventual connectivity, local storage, multithreading and caching):
