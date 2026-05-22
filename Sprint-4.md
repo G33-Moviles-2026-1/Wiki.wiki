@@ -66,7 +66,7 @@
 
 | Type of Question | Question  | Assignee Flutter | Assignee Kotlin |
 |-------|-----|-------|-------|
-| **Type ** | What is the most common way users upload/import their schedule (ICS/PDF file, manual), and which method has the highest drop-off by step? | Roa | - | 
+| **Type** | What is the most common way users upload/import their schedule (ICS/PDF file, manual), and which method has the highest drop-off by step? | Roa | - | 
 | **Type** | Which filters (place, time, utilities, close to me) are applied most often? | - | Gabriel  | 
 | **Type 3** | Where in the app do students spend the most time browsing?| - | Mateo | 
 
