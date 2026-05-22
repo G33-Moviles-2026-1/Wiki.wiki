@@ -82,53 +82,51 @@ These features were implemented by Daniel Ortiz & Mateo Rubio (kotlin)
 - Seamless offline fallback that serves locally cached rooms during network drops and automatically syncs queued user actions once connectivity returns.
 
 
-### Previous text:
-## Sprint 2: 
-``- Create/delete booking ``
-``- Add/delete favorites``
-``- Home page, header and footer``
-``- Results page.``
-``- Room Detail page.``
-``- Near me filter.``
+Sprint 2: 
+- Create/delete booking 
+- Add/delete favorites 
+- Home page, header and footer 
+- Results page. 
+- Room Detail page. 
+- Near me filter. 
 
-``## Sprint 3: ``
-``### Local storage``
-``- Favorites``
-``- Theme``
-``- Bookings``
-``- Navigation Paths (Cesar y Juan David)``
+Sprint 3: 
+Local storage 
+- Favorites 
+- Theme 
+- Bookings 
+- Navigation Paths (Cesar y Juan David) 
 
-``### Eventual connectivity``
-``- Add/delete favorites``
-``- Offline-First Bookings List Loading (Cesar y Juan David)``
-``- Offline Create Booking with Eventual Sync (Cesar y Juan David)``
-``- Offline Delete Booking with Eventual Sync (Cesar y Juan David)``
+Eventual connectivity 
+- Add/delete favorites 
+- Offline-First Bookings List Loading (Cesar y Juan David) 
+- Offline Create Booking with Eventual Sync (Cesar y Juan David) 
+- Offline Delete Booking with Eventual Sync (Cesar y Juan David) 
 
+Cache 
+- Home page search 
+- Results fallback 
+- First 3 pages of results 
+- Bookings List — Cache Then Network (Cesar y Juan David) 
+- Navigation Paths - LRU Cache (Cesar y Juan David) 
 
-``### Cache``
-``- Home page search``
-``- Results fallback``
-``- First 3 pages of results``
-``- Bookings List — Cache Then Network (Cesar y Juan David)``
-``- Navigation Paths - LRU Cache (Cesar y Juan David)``
+Multithreading 
+- Analytic events 
 
-``### Multithreading ``
-``- Analytic events``
+Sprint 4: 
+- Add/Delete friends 
+- Edit Profile 
+- Notifications 
 
-``## Sprint 4:``
-``- Add/Delete friends``
-``- Edit Profile``
-``- Notifications``
+Local storage 
+- Friends 
+- Status 
 
-``### Local storage``
-``- Friends``
-``- Status``
+Eventual connectivity 
+- Friends 
 
-``### Eventual connectivity``
-``- Friends``
+Cache 
+- Send request 
 
-``### Cache``
-``- Send request``
-
-``### Multithreading ``
+Multithreading
 
