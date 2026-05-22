@@ -14,6 +14,9 @@
 - Create/delete booking 
 - Add/delete favorites
 - Home page, header and footer
+- Results page.
+- Room Detail page.
+- Near me filter.
 
 ## Sprint 3: 
 ### Local storage
@@ -41,6 +44,8 @@
 
 ## Sprint 4:
 - Add/Delete friends
+- Edit Profile
+- Notifications
 
 ### Local storage
 - Friends
