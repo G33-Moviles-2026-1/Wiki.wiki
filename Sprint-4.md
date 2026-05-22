@@ -10,18 +10,18 @@
 
 # Implemented Features (with eventual connectivity, local storage, multithreading and caching):
 
-Sprint 2:
+Sprint 2: Create/delete booking, add/delete favorites, home page, header, footer,
 
-Sprint 3:
+Sprint 3: Local storage favorites, Eventual connectivity add/delete favorites, cache home page search, resoulds fallback, multhithreading for analytic events, cache first 3 pages of results, local storage Theme,
 
-Sprint 4:
+Sprint 4: Add/Delete friends, local storage friends, eventual connectivity friends, local storage status, cache send request,
 
 
 # Implemented Business Questions:
 
-Sprint 2:
+Sprint 2: Which filters (place, time, utilities, close to me) are applied most often?,
 
-Sprint 3:
+Sprint 3: What are the most favorited rooms by the users given a specific date range?,
 
-Sprint 4:
+Sprint 4: How dense is the overall friendship network?,
 
