@@ -64,15 +64,22 @@
 
 ## Sprint 2: 
 
-| Question | Type of Question | Kotlin Developer | Flutter Developer |
+| Type of Question | Question  | Assignee Flutter | Assignee Kotlin |
 |-------|-----|-------|-------|
-| What is the most common way users upload/import their schedule (ICS/PDF file, manual), and which method has the highest drop-off by step? | Type | Juan David Roa | Flutter Developer | 
-| Which filters (place, time, utilities, close to me) are applied most often? | Type | Juan David Roa | Flutter Developer | 
-| Where in the app do students spend the most time browsing?. | 3 | Mateo Rubio | Flutter Developer | 
+| **Type ** | What is the most common way users upload/import their schedule (ICS/PDF file, manual), and which method has the highest drop-off by step? | Roa | - | 
+| **Type** | Which filters (place, time, utilities, close to me) are applied most often? | - | Gabriel  | 
+| **Type 3** | Where in the app do students spend the most time browsing?| - | Mateo | 
+
 
 ## Sprint 3: 
-- What are the most favorited rooms by the users given a specific date range?
-- Given a location and a room, what is the path to get to that room? (Cesar y Juan David)
+
+| Type of Question | Question | Assignee Flutter | Assignee Kotlin |
+| :--- | :--- | :--- | :--- |
+| **Type 2** | Given a location and a room, what is the path to get to that room? | Cesar | Roa |
+| **Type 2** | What are the most suitable rooms for a specific user, based on its favorites rooms, bookings history and uploaded schedule? | Daniel | Mateo |
+| **Type 1** | What are the most favorited rooms by the users given a specific date range? | — | Gabriel |
+| **Type 4** | What are the most popular room specifications suggested by the use-based recomendation system given a specific date range? | Juanes | — |
+
 
 ## Sprint 4: 
 - How dense is the overall friendship network? Density is calculated as the ratio between existing accepted friendships and all possible friendships among users.
