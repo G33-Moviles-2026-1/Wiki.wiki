@@ -10,12 +10,12 @@
 
 # Implemented Features (with eventual connectivity, local storage, multithreading and caching):
 
-Sprint 2: 
+## Sprint 2: 
 - Create/delete booking 
 - Add/delete favorites
 - Home page, header and footer
 
-Sprint 3: 
+## Sprint 3: 
 ### Local storage
 - Favorites
 - Theme
@@ -28,7 +28,16 @@ Sprint 3:
 ### multithreading 
 - Analytic events
 
-Sprint 4: Add/Delete friends, local storage friends, eventual connectivity friends, local storage status, cache send request,
+## Sprint 4: 
+- Add/Delete friends
+### Local storage
+- Friends
+- Status
+### Eventual connectivity
+- Friends
+### Cache
+- send request
+### multithreading 
 
 
 # Implemented Business Questions:
