@@ -23,5 +23,5 @@ Sprint 2: Which filters (place, time, utilities, close to me) are applied most o
 
 Sprint 3: What are the most favorited rooms by the users given a specific date range?,
 
-Sprint 4: How dense is the overall friendship network?,
+Sprint 4: How dense is the overall friendship network? Density is calculated as the ratio between existing accepted friendships and all possible friendships among users,
 
