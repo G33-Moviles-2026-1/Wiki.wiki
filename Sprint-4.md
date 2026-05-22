@@ -8,57 +8,7 @@
 ## [Flutter](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Optimizations-Flutter)
 ## [Kotlin](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Sprint-4kotlin)
 
-# [Implemented Features (with eventual connectivity, local storage, multithreading and caching)](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Implemented-Features-Sprint-4):
-
-## Sprint 2: 
-- Create/delete booking 
-- Add/delete favorites
-- Home page, header and footer
-- Results page.
-- Room Detail page.
-- Near me filter.
-
-## Sprint 3: 
-### Local storage
-- Favorites
-- Theme
-- Bookings
-- Navigation Paths (Cesar y Juan David)
-
-### Eventual connectivity
-- Add/delete favorites
-- Offline-First Bookings List Loading (Cesar y Juan David)
-- Offline Create Booking with Eventual Sync (Cesar y Juan David)
-- Offline Delete Booking with Eventual Sync (Cesar y Juan David)
-
-
-### Cache
-- Home page search
-- Results fallback
-- First 3 pages of results
-- Bookings List — Cache Then Network (Cesar y Juan David)
-- Navigation Paths - LRU Cache (Cesar y Juan David)
-
-### Multithreading 
-- Analytic events
-
-## Sprint 4:
-- Add/Delete friends
-- Edit Profile
-- Notifications
-
-### Local storage
-- Friends
-- Status
-
-### Eventual connectivity
-- Friends
-
-### Cache
-- Send request
-
-### Multithreading 
-
+# [Implemented Features (with eventual connectivity, local storage, multithreading and caching)](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Implemented-Features-Sprint-4)
 
 # Implemented Business Questions:
 
