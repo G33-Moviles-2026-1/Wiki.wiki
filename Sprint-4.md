@@ -63,7 +63,7 @@
 
 ## Sprint 3: 
 - What are the most favorited rooms by the users given a specific date range?
-- Given a location and a room, what is the path to get to that room? (Cesar y Juan David
+- Given a location and a room, what is the path to get to that room? (Cesar y Juan David)
 
 ## Sprint 4: 
 - How dense is the overall friendship network? Density is calculated as the ratio between existing accepted friendships and all possible friendships among users.
