@@ -39,7 +39,7 @@
 ### Multithreading 
 - Analytic events
 
-## Sprint 4: 
+## Sprint 4:
 - Add/Delete friends
 
 ### Local storage
