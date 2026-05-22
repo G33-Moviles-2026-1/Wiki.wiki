@@ -19,25 +19,38 @@
 ### Local storage
 - Favorites
 - Theme
+- Bookings
+
 ### Eventual connectivity
 - Add/delete favorites
+- Offline-First Bookings List Loading (Cesar y Juan David)
+- Offline Create Booking with Eventual Sync (Cesar y Juan David)
+- Offline Delete Booking with Eventual Sync (Cesar y Juan David)
+
+
 ### Cache
-- home page search
-- results fallback
-- first 3 pages of results
-### multithreading 
+- Home page search
+- Results fallback
+- First 3 pages of results
+- Bookings List — Cache Then Network (Cesar y Juan David)
+
+### Multithreading 
 - Analytic events
 
 ## Sprint 4: 
 - Add/Delete friends
+
 ### Local storage
 - Friends
 - Status
+
 ### Eventual connectivity
 - Friends
+
 ### Cache
-- send request
-### multithreading 
+- Send request
+
+### Multithreading 
 
 
 # Implemented Business Questions:
