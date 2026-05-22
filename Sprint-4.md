@@ -64,7 +64,8 @@
 
 ## Sprint 2: 
 
-| BQ | Type | Kotlin Developer | Flutter Developer |
+| Question | Type of Question | Kotlin Developer | Flutter Developer |
+|-------|-----|-------|-------|
 | What is the most common way users upload/import their schedule (ICS/PDF file, manual), and which method has the highest drop-off by step? | Type | Juan David Roa | Flutter Developer | 
 | Which filters (place, time, utilities, close to me) are applied most often? | Type | Juan David Roa | Flutter Developer | 
 | Where in the app do students spend the most time browsing?. | 3 | Mateo Rubio | Flutter Developer | 
