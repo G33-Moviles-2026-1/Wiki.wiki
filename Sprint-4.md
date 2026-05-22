@@ -20,6 +20,7 @@
 - Favorites
 - Theme
 - Bookings
+- Navigation Paths (Cesar y Juan David)
 
 ### Eventual connectivity
 - Add/delete favorites
@@ -33,6 +34,7 @@
 - Results fallback
 - First 3 pages of results
 - Bookings List — Cache Then Network (Cesar y Juan David)
+- Navigation Paths - LRU Cache (Cesar y Juan David)
 
 ### Multithreading 
 - Analytic events
