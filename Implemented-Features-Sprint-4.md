@@ -81,7 +81,7 @@ These features were implemented by Juan Esteban Alvarez (flutter) & Gabriel Aris
 These features were implemented by Daniel Ortiz & Mateo Rubio (kotlin)
 - Seamless offline fallback that serves locally cached rooms during network drops and automatically syncs queued user actions once connectivity returns.
 
-
+# Previous text: 
 Sprint 2: 
 - Create/delete booking 
 - Add/delete favorites 
