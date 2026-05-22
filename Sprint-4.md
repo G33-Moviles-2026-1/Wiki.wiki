@@ -39,3 +39,12 @@
 | **Type 2** | For a specific date, what rooms are available for the user and his friends based on their schedules spaces? | Daniel | Mateo |
 | **Type 2** | Which of my friends have done a reservation lately | Cesar | Roa |
 
+
+# Sprint 4 Implemented Views:
+
+| View Name | Assignee Flutter | Assignee Kotlin |
+| :--- | :--- | :--- | :--- |
+| View Friend's Schedule | Daniel | Mateo |
+| View Recommended Classrooms based on Friend's Schedule | Daniel | Mateo |
+
+
