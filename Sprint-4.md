@@ -42,15 +42,15 @@
 
 # Implemented Business Questions:
 
-Sprint 2: 
+## Sprint 2: 
 - What is the most common way users upload/import their schedule (ICS/PDF file, manual), and which method has the highest drop-off by step? (Juan David)
 - Which filters (place, time, utilities, close to me) are applied most often?
 
-Sprint 3: 
+## Sprint 3: 
 - What are the most favorited rooms by the users given a specific date range?
 - Given a location and a room, what is the path to get to that room? (Cesar y Juan David
 
-Sprint 4: 
+## Sprint 4: 
 - How dense is the overall friendship network? Density is calculated as the ratio between existing accepted friendships and all possible friendships among users.
 
 
