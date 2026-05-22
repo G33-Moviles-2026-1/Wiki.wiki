@@ -37,4 +37,5 @@
 | :--- | :--- | :--- | :--- |
 | **Type 3** | How dense is the overall friendship network? Density is calculated as the ratio between existing accepted friendships and all possible friendships among users| - | Gabriel |
 | **Type 2** | For a specific date, what rooms are available for the user and his friends based on their schedules spaces? | Daniel | Mateo |
+| **Type 2** | Which of my friends have done a reservation lately | Cesar | Roa |
 
