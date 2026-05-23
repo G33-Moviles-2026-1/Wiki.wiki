@@ -72,6 +72,9 @@ One DAO query: SELECT * FROM cached_friends WHERE userKey = :userKey, partition 
 ### Why it's a problem
 Opening or updating friends does 4× disk reads and often 3× network round-trips for one tap. On a slow device that feels like lag; it also keeps the IO dispatcher busy for no user-visible benefit when cache is already correct.
 
+<img width="1220" height="824" alt="image" src="https://github.com/user-attachments/assets/18fa31c5-e9f7-4a6f-89a2-172c706ea08f" />
+
+
 ## 4. Results list: Compose items without stable keys
 
 ### Where
