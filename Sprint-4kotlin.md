@@ -81,6 +81,8 @@ Opening or updating friends does 4× disk reads and often 3× network round-trip
 ResultsScreen.kt  LazyColumn uses itemsIndexed(rooms) without key = { ... }. Pagination updates rooms in ResultsViewModel; favorite toggles may change favoriteIds and recompose cards.
 
 <img width="1021" height="471" alt="image" src="https://github.com/user-attachments/assets/098a54c4-e88e-48e0-8187-126a35d53c89" />
+<img width="1225" height="770" alt="image" src="https://github.com/user-attachments/assets/62077424-5276-46fe-9b2d-d12ed97f1b30" />
+
 
 ### Design
 Use items(rooms, key = { it.id }) { room -> ... } (or itemsIndexed with key = { _, room -> room.id }). Keep RoomCard parameters stable; consider remember(room.id) for heavy sub-composables.
