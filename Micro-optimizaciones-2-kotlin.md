@@ -102,9 +102,10 @@
 4. Detener grabacion. Anotar tiempo y conteos.
 5. Iniciar **Java/Kotlin Allocations**.
 6. Repetir el refresh. Detener y anotar bytes/objetos asignados.
-7. Iniciar **System Trace**.
-8. Ejecutar otro `refreshBookings()`.
-9. Detener traza. En el panel de Compose, contar secciones de recomposicion de `BookingCard`/contenedor de la lista.
+7. Actualizar un booking desde el back
+8. Iniciar **System Trace**.
+9. Ejecutar otro `refreshBookings()`.
+10. Detener traza. En el panel de Compose, contar secciones de recomposicion de `BookingCard`/contenedor de la lista.
 
 ### Metricas
 
@@ -207,15 +208,12 @@ Completar tras correr todos los escenarios en ambas ramas (`beforeMicropt` vs `m
 |---|---|---|---|---|---|
 | 1 | Invocaciones `refreshBookings` por reconexion | Method Recording | | | |
 | 1 | Pico CPU (%) | Live Telemetry | | | |
-| 2 | Tiempo `refreshBookings` x 50 items (ms) | Method Recording | | | |
+| 2 | Tiempo `refreshBookings` x 2 items (ms) | Method Recording | | | |
 | 2 | Bytes asignados por refresh | Java/Kotlin Allocations | | | |
 | 2 | Recomposiciones al cambiar 1 booking | System Trace + Composition Tracing | | | |
 | 3 | Invocaciones `getFriendsByRole` por snapshot | Method Recording | | | |
-| 3 | Tiempo tap "Aceptar" -> UI actualizada (ms) | System Trace | | | |
 | 4 | Recomposiciones al togglear 1 favorito | System Trace + Composition Tracing | | | |
 | 4 | Jank frames en scroll | System Trace | | | |
-| 5 | Duracion worst-case del job de ping (s) | System Trace | | | |
-| 5 | Pings tras API success reciente | Method Recording | | | |
 
 ## Evidencia a adjuntar por escenario
 
