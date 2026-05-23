@@ -92,6 +92,8 @@ Use items(rooms, key = { it.id }) { room -> ... } (or itemsIndexed with key = { 
 
 ### Why it's a problem
 Without keys, Compose cannot match old items to new ones when the list changes. It may recompose or relayout more rows than necessary, wasting CPU on scroll and page changes even when data is mostly the same.
+<img width="1220" height="828" alt="image" src="https://github.com/user-attachments/assets/07d8706b-687d-475f-a75f-18adb2a18d01" />
+
 
 ## 5. NetworkMonitor health ping + duplicate “online” work
 
