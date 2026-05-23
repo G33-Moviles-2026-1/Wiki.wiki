@@ -96,4 +96,4 @@ These features were implemented by Juan Esteban Alvarez (flutter) & Gabriel Aris
 
 ## Global:
 These features were implemented by Juan Esteban Alvarez (flutter) & Gabriel Aristizabal (kotlin).
-- Change username
+- Change username (Cesar Avellaneda Flutter)
