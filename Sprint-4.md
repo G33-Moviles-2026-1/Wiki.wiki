@@ -56,5 +56,3 @@
 # Micro-Optimizations:
 - ## [Flutter](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Optimizations-Flutter)
 - ## [Kotlin](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Sprint-4kotlin)
-
-# [Ethics Video](https://youtu.be/CbWhDNd3DCY)
