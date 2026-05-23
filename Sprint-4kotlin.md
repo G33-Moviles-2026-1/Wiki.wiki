@@ -59,6 +59,8 @@ FriendsRepository.loadLocalSnapshot()  four getFriendsByRole() calls plus filter
 <img width="1051" height="584" alt="image" src="https://github.com/user-attachments/assets/491ecd53-8115-4832-9d9e-37c1ed0112c3" />
 <img width="1035" height="309" alt="image" src="https://github.com/user-attachments/assets/e57be642-822b-4be2-8f76-25539cf8134e" />
 <img width="1029" height="436" alt="image" src="https://github.com/user-attachments/assets/87dfdf61-d116-4f02-877b-d1a6a1562ef9" />
+<img width="1223" height="809" alt="image" src="https://github.com/user-attachments/assets/9241d952-15fb-4318-a0e2-6873f924316d" />
+
 
 ### Design
 One DAO query: SELECT * FROM cached_friends WHERE userKey = :userKey, partition into roles in memory once. After local-only mutations (accept, send, delete), update FriendsUiState from the in-memory change or a single loadLocalSnapshot(); call refreshAllParallel() only on screen open, pull-to-refresh, or after reconnect debounce. Optionally expose Flow from Room so the UI does not manually reload.
