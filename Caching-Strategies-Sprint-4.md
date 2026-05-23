@@ -2,7 +2,7 @@
 In this case we implemented a lightweight caching strategy for Auth using local storage to persist the user's session state. While no temporary cache is used for network requests, the application relies on persistent storage to maintain access when connectivity is lost.
 
 # Header Global
-None. The current Flutter and kotlin rooms implementation does not use cashing strategies.
+None. The current Flutter and kotlin implementation does not use caching strategies.
 
 # Bookings
 Bookings List — Cache Then Network
