@@ -49,5 +49,5 @@
 | View recommended classrooms based on my schedule and friends' one | Daniel | Mateo |
 
 # Micro-Optimizations:
-= ## [Flutter](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Optimizations-Flutter)
+- ## [Flutter](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Optimizations-Flutter)
 - ## [Kotlin](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Sprint-4kotlin)
