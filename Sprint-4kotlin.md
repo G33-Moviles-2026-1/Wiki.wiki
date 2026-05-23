@@ -48,6 +48,9 @@ Build a HashSet of keys (roomId, date, startTime prefix, endTime prefix) from re
 ### Why it's a problem
 For n bookings you do O(n²) comparisons, then delete and re-insert every row, which invalidates Room’s Flow, triggers DTO mapping for the full list, and forces Compose to treat the whole list as new even when one booking changed.
 
+<img width="1406" height="635" alt="image" src="https://github.com/user-attachments/assets/d9e9a23c-ca9c-4f8a-81af-97ab896de74f" />
+
+
 ## 3. Friends snapshot: four DB queries + redundant full refresh
 
 ### Where
