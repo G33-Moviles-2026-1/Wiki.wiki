@@ -95,7 +95,8 @@ These features were implemented by Juan Esteban Alvarez (flutter) & Gabriel Aris
 - View recommended friends based on my friends' friends
 - Local storage for friends and status
 - Cache for add friend search bar
-- Eventual Connectivity for deleting friends and status
+- Eventual Connectivity for deleting friends
+- Eventual Connectivity for changing status
 
 These features were implemented by Cesar Avellaneda (flutter) & Juan David Roa (kotlin).
 - See notifications of friends requests and booking of friends
