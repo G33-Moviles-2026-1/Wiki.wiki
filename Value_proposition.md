@@ -42,3 +42,15 @@ This information can support operational and infrastructure decisions, such as:
 - Detecting demand peaks
 - Improving room allocation strategies
 - Optimizing campus flow and signage
+
+## 5. Revenue model
+The business model monetizes the app through **two main streams**:
+
+1. **In-app advertising (primary stream)**
+   - Ads shown inside the app (e.g., banners or native placements in discovery screens).
+   - Likely advertisers: campus-relevant businesses (cafés, food, tutoring, stationery) and university-adjacent services.
+   - Scales with daily usage during academic weeks.
+
+2. **B2B analytics / insights from aggregated app data (secondary stream)**
+   - The app generates **aggregated, anonymized insights** (search patterns, demand peaks, popular areas, route flow trends).
+   - These insights can be sold as monthly subscriptions or reports to approved stakeholders (e.g., campus operations, student services), supporting decisions on scheduling, signage, and space planning—while protecting individual privacy through aggregation.
