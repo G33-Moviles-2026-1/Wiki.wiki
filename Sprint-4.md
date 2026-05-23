@@ -1,16 +1,12 @@
 # [Value Proposition](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Value_proposition)
 
-# Micro-Optimizations:
-## [Flutter](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Optimizations-Flutter)
-## [Kotlin](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Sprint-4kotlin)
 # [Implemented Features](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Implemented-Features-Sprint-4)
 # [Eventual Connectivity Strategies](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Eventual-Connectivity-Sprint-4)
 # [Local Storage Strategies](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Local-Storage-Sprint-4)
+# [Caching Strategies](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Caching-Strategies-Sprint-4)
 # Multithreading Strategies
 ## [Flutter](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Multithreading-Sprint-4-Flutter)
 ## [Kotlin](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Multithreading-Sprint-4-Kotlin)
-# [Caching Strategies](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Caching-Strategies-Sprint-4)
-
 # Implemented Business Questions:
 
 ## Sprint 2: 
@@ -52,4 +48,6 @@
 | View Friend's Schedule | Daniel | Mateo |
 | View recommended classrooms based on my schedule and friends' one | Daniel | Mateo |
 
-
+# Micro-Optimizations:
+## [Flutter](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Optimizations-Flutter)
+## [Kotlin](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Sprint-4kotlin)
