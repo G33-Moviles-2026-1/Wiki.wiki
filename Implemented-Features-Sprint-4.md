@@ -100,5 +100,5 @@ These features were implemented by Cesar Avellaneda (flutter) & Juan David Roa (
 - Change password and username
 
 ## Global:
-These features were implemented by Juan Esteban Alvarez (flutter) & Gabriel Aristizabal (kotlin).
-- Change username (Cesar Avellaneda Flutter)
+These features were implemented by Cesar Avellaneda (flutter) & Juan David Roa (kotlin).
+- Change username
