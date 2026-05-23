@@ -93,12 +93,11 @@ These features were implemented by Juan Esteban Alvarez (flutter) & Gabriel Aris
 - Add/Remove friends
 - Change status
 - View recommended friends based on my friends' friends
+- Local storage for friends and status
+- Cache for add friend search bar
+- Eventual Connectivity for deleting friends and status
 
 These features were implemented by Cesar Avellaneda (flutter) & Juan David Roa (kotlin).
 - See notifications of friends requests and booking of friends
 - View of the user profile
 - Change password and username
-
-## Global:
-These features were implemented by Cesar Avellaneda (flutter) & Juan David Roa (kotlin).
-- Change username
