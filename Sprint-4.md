@@ -14,7 +14,7 @@
 # Multithreading Strategies
 ## [Flutter](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Multithreading-Sprint-4-Flutter)
 ## [Kotlin](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Multithreading-Sprint-4-Kotlin)
-## [Caching Strategies](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Caching-Strategies-Sprint-4)
+# [Caching Strategies](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Caching-Strategies-Sprint-4)
 
 # Implemented Business Questions:
 
