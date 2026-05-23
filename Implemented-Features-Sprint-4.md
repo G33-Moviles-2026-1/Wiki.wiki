@@ -80,3 +80,11 @@ These features were implemented by Juan Esteban Alvarez (flutter) & Gabriel Aris
 
 These features were implemented by Daniel Ortiz & Mateo Rubio (kotlin)
 - Seamless offline fallback that serves locally cached rooms during network drops and automatically syncs queued user actions once connectivity returns.
+
+# Sprint 4:
+## Friends:
+These features were implemented by Daniel Ortiz (flutter) & Mateo Rubio (kotlin)
+- See friends' schedule
+- Change schedule visibility: private or public
+- Find for a user and his selected friends available classrooms that match with their schedule shared free slots. 
+
