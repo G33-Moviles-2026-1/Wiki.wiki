@@ -80,20 +80,3 @@ These features were implemented by Juan Esteban Alvarez (flutter) & Gabriel Aris
 
 These features were implemented by Daniel Ortiz & Mateo Rubio (kotlin)
 - Seamless offline fallback that serves locally cached rooms during network drops and automatically syncs queued user actions once connectivity returns.
-
-# Sprint 4:
-
-## Friends
-These features were implemented by Juan Esteban Alvarez (flutter) & Gabriel Aristizabal (kotlin)
-- Friends and add friends screens
-- Add and delete friends
-- Cancel pending friend requests
-- Update user status
-- Local storage for friends list and user status
-- Eventual connectivity for friends list and user status
-- Cache for friend request search bar
-
-## Global: 
-These features were implemented by Juan Esteban Alvarez (flutter) & Gabriel Aristizabal (kotlin)
-- Change username
-
