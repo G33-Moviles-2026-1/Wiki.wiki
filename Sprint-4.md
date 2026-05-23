@@ -49,6 +49,8 @@
 | View recommended friends based on my friends' friends | Juan Esteban | Gabriel |
 | View Friend's Schedule | Daniel | Mateo |
 | View recommended classrooms based on my schedule and friends' one | Daniel | Mateo |
+| View notifications (bookings and friends) | Cesar | Juan David |
+| View profile | Cesar | Juan David |
 
 # Micro-Optimizations:
 - ## [Flutter](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Optimizations-Flutter)
