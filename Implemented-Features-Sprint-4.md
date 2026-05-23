@@ -84,15 +84,15 @@ These features were implemented by Daniel Ortiz & Mateo Rubio (kotlin)
 # Sprint 4:
 
 ## Friends
-These feature were implemented by Juan Esteban Alvarez (flutter) & Gabriel Aristizabal (kotlin).
-- Add or delete a friend
-- Cancel pending friend request
-- Update your status
-- Local storage for friend list and user status
-- Eventual connectivity for friend list and user status
+These features were implemented by Juan Esteban Alvarez (flutter) & Gabriel Aristizabal (kotlin)
+- Add and delete friends
+- Cancel pending friend requests
+- Update user status
+- Local storage for friends list and user status
+- Eventual connectivity for friends list and user status
 - Cache for friend request search bar
 
 ## Global: 
-These features were implemented by Juan Esteban Alvarez (flutter) & Gabriel Aristizabal (kotlin).
+These features were implemented by Juan Esteban Alvarez (flutter) & Gabriel Aristizabal (kotlin)
 - Change username
 
