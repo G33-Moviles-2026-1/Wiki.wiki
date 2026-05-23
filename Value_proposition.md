@@ -26,7 +26,7 @@ Sprint 4 introduced social functionalities that expand the application from an i
 - Recommended classrooms based on shared free time
 - Friend activity tracking
 
-## 4. Data-driven value for institutional stakeholders
+## 4. Collected data value for institutional stakeholders
 
 Beyond student benefits, the application also generates value for university stakeholders through aggregated and anonymized analytics. The collected data includes:
 - Room search behavior
