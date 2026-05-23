@@ -35,7 +35,7 @@ BookingRepository.refreshBookings()  nested pendingCreates × remoteBookings.fin
 <img width="1014" height="488" alt="image" src="https://github.com/user-attachments/assets/240291c1-8315-4a84-a41a-66ebb1d46b3f" />
 <img width="1018" height="335" alt="image" src="https://github.com/user-attachments/assets/d3abf9b6-1109-4476-95cf-3be310063805" />
 
-<img width="2462" height="628" alt="image" src="https://github.com/user-attachments/assets/3b4e5014-8d7a-4164-bb2c-dd2612f0cd7a" />
+<img width="1400" height="569" alt="image" src="https://github.com/user-attachments/assets/570e1fd7-42b7-4072-bc13-7077026082e1" />
 
 
 ### Design
