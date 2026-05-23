@@ -85,6 +85,7 @@ These features were implemented by Daniel Ortiz & Mateo Rubio (kotlin)
 
 ## Friends
 These features were implemented by Juan Esteban Alvarez (flutter) & Gabriel Aristizabal (kotlin)
+- Friends and add friends screens
 - Add and delete friends
 - Cancel pending friend requests
 - Update user status
