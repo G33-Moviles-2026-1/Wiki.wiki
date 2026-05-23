@@ -1,5 +1,5 @@
 ## 1. Reconnect (many refreshes at once)
-<img width="1212" height="506" alt="image" src="https://github.com/user-attachments/assets/86dbae72-83f8-4b8d-b122-093aaf9b6735" />
+
 
 
 ### Where
@@ -8,6 +8,8 @@ NetworkMonitor.kt publishes isOnline; SyncManager.kt listens and on every online
 <img width="838" height="267" alt="image" src="https://github.com/user-attachments/assets/4bb22c11-389d-463e-bda9-b0a64d2af5ac" />
 <img width="1022" height="458" alt="image" src="https://github.com/user-attachments/assets/3d7ddf0f-9aa7-47da-ad8d-d6150fb6f41d" />
 <img width="906" height="230" alt="image" src="https://github.com/user-attachments/assets/b626a3f2-c5f0-4f97-b9a2-8c4b5cd3a098" />
+
+<img width="1212" height="506" alt="image" src="https://github.com/user-attachments/assets/86dbae72-83f8-4b8d-b122-093aaf9b6735" />
 
 ### Design
 Introduce a single reconnect coordinator (or extend SyncManager) with a short debounce (e.g. 300–500 ms), a Mutex so only one “online recovery” runs at a time, and distinctUntilChanged() on connectivity before collectors fire network work. ViewModels should either subscribe to a shared “sync completed” event or skip their own full refresh if SyncManager already refreshed that domain.
@@ -32,6 +34,9 @@ BookingRepository.refreshBookings()  nested pendingCreates × remoteBookings.fin
 <img width="1017" height="204" alt="image" src="https://github.com/user-attachments/assets/3a76540f-82e3-47ec-8e37-6f7aae2f9d2f" />
 <img width="1014" height="488" alt="image" src="https://github.com/user-attachments/assets/240291c1-8315-4a84-a41a-66ebb1d46b3f" />
 <img width="1018" height="335" alt="image" src="https://github.com/user-attachments/assets/d3abf9b6-1109-4476-95cf-3be310063805" />
+
+<img width="2462" height="628" alt="image" src="https://github.com/user-attachments/assets/3b4e5014-8d7a-4164-bb2c-dd2612f0cd7a" />
+
 
 ### Design
 Build a HashSet of keys (roomId, date, startTime prefix, endTime prefix) from remote bookings for O(n) duplicate detection. Replace clearAll() + bulk insert with upsert by id and delete only rows missing from server (keep PENDING_CREATE / PENDING_DELETE in SQL). Move PENDING_DELETE filter into BookingDao query instead of .filter in the Flow mapper.
