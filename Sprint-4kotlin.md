@@ -1,5 +1,6 @@
 ## 1. Reconnect (many refreshes at once)
-<img width="2462" height="681" alt="image" src="https://github.com/user-attachments/assets/c67143d0-42f4-4760-8b6d-9bba131fb3ca" />
+<img width="1212" height="506" alt="image" src="https://github.com/user-attachments/assets/86dbae72-83f8-4b8d-b122-093aaf9b6735" />
+
 
 ### Where
 NetworkMonitor.kt publishes isOnline; SyncManager.kt listens and on every online transition runs flushQueue(), then scheduleRepository.syncEntireScheduleFromBackend() and bookingRepository.refreshBookings(). Separately, BookingsViewModel, FriendsViewModel, NotificationsViewModel, FavoritesViewModel, and AccountViewModel each collect NetworkMonitor.isOnline and trigger their own refresh when the flag becomes true.
