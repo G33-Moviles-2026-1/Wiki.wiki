@@ -21,6 +21,9 @@ Introduce a single reconnect coordinator (or extend SyncManager) with a short de
 ### Why it's a problem
 One Wi‑Fi blip can cause many HTTP calls and DB writes in parallel (schedule full sync + bookings + friends + notifications + favorites). That spikes CPU, battery, and main-thread pressure from parsing JSON and updating Room, often without the user doing anything.
 
+<img width="1219" height="715" alt="image" src="https://github.com/user-attachments/assets/ab2d747d-2b61-40b9-9229-9213fb24a992" />
+
+
 ## 2. Booking sync: full table wipe + O(n²) duplicate matching
 
 ### Where
