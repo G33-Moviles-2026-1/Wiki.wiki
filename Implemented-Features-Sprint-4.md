@@ -94,6 +94,11 @@ These features were implemented by Juan Esteban Alvarez (flutter) & Gabriel Aris
 - Change status
 - View recommended friends based on my friends' friends
 
+These features were implemented by Cesar Avellaneda (flutter) & Juan David Roa (kotlin).
+- See notifications of friends requests and booking of friends
+- View of the user profile
+- Change password and username
+
 ## Global:
 These features were implemented by Juan Esteban Alvarez (flutter) & Gabriel Aristizabal (kotlin).
 - Change username (Cesar Avellaneda Flutter)
