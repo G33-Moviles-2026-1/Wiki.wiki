@@ -1,9 +1,6 @@
 # Auth & Network
 In this case we implemented a lightweight caching strategy for Auth using local storage to persist the user's session state. While no temporary cache is used for network requests, the application relies on persistent storage to maintain access when connectivity is lost.
 
-# Header Global
-None. The current Flutter and kotlin implementation does not use caching strategies.
-
 # Bookings
 Bookings List — Cache Then Network
 The bookings list uses a two-phase load strategy. On screen open, the app immediately reads and displays the last known bookings from the local SQLite database, giving the user instant feedback with zero perceived latency. In parallel, a network request fetches the current bookings from the backend. On success, the local database is updated and the UI refreshes. Both the local read and the local write are wrapped in non-fatal error handling — a cache failure never blocks the user from seeing data.
