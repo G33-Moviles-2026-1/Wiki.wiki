@@ -45,6 +45,6 @@
 | View Name | Assignee Flutter | Assignee Kotlin |
 | :--- | :--- | :--- |
 | View Friend's Schedule | Daniel | Mateo |
-| View Recommended Classrooms based on Friend's Schedule | Daniel | Mateo |
+| View recommended classrooms based on my schedule and friends' one | Daniel | Mateo |
 
 
