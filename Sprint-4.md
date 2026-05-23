@@ -45,10 +45,6 @@ This information can support operational and infrastructure decisions, such as:
 - Improving room allocation strategies
 - Optimizing campus flow and signage
 
-## Overall Value Proposition
-
-AndeSpace transforms the process of finding campus spaces into a fast, personalized, and collaborative experience. By integrating real-time room availability, intelligent recommendations, offline-first architecture, navigation systems, and social coordination features, the platform helps students save time, reduce stress, and improve productivity.
-
 # Micro-Optimizations:
 ## [Flutter](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Optimizations-Flutter)
 ## [Kotlin](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Sprint-4kotlin)
