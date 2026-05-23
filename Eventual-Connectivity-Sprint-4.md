@@ -46,9 +46,6 @@
 | Storage type | Kotlin: 1.b \| Flutter: 2.a |
 | Stored data type | Kotlin: JSON formatted payload strings and timestamps \| Flutter: JSON formatted payload strings and timestamps |
 
-# Header Global
-None. The current Flutter and kotlin rooms implementation does not use eventual connectivity.
-
 # Bookings
 
 | Title | Offline-First Bookings List Loading |
