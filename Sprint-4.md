@@ -51,8 +51,8 @@
 
 | View Name | Assignee Flutter | Assignee Kotlin |
 | :--- | :--- | :--- |
-| View Friends | Juan Esteban | Gabriel |
-| Change status | Juan Esteban | Gabriel |
+| View my Friends | Juan Esteban | Gabriel |
+| Add friends and change status | Juan Esteban | Gabriel |
 | View recommended friends based on my friends' friends | Juan Esteban | Gabriel |
 | View Friend's Schedule | Daniel | Mateo |
 | View recommended classrooms based on my schedule and friends' one | Daniel | Mateo |
