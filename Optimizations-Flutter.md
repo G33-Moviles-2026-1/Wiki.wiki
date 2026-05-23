@@ -26,3 +26,5 @@ After Optimizations:
 
 <img width="921" height="150" alt="image" src="https://github.com/user-attachments/assets/f61aa88d-43ef-4a04-b7e9-4e78e9e64679" />
 
+[Daniel F. Ortiz](https://github.com/G33-Moviles-2026-1/Wiki/wiki/Micro%E2%80%90optimization-Strategy-%E2%80%90-Daniel)
+
