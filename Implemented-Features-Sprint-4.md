@@ -88,3 +88,12 @@ These features were implemented by Daniel Ortiz (flutter) & Mateo Rubio (kotlin)
 - Change schedule visibility: private or public
 - Find for a user and his selected friends available classrooms that match with their schedule shared free slots. 
 
+These features were implemented by Juan Esteban Alvarez (flutter) & Gabriel Aristizabal (kotlin).
+- See users Friends
+- Add/Remove friends
+- Change status
+- View recommended friends based on my friends' friends
+
+## Global:
+These features were implemented by Juan Esteban Alvarez (flutter) & Gabriel Aristizabal (kotlin).
+- Change username
